@@ -1,12 +1,12 @@
 
 
 <!DOCTYPE html>
-<html class="writer-html5" lang="zh-CN" data-content_root="../../../">
+<html data-chip="rk3562" data-release="2.0" class="writer-html5" lang="zh-CN" data-content_root="../../../">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>通信 &mdash; HETOS 开发者指南</title>
+  <title>通信 &mdash; Genius SDK开发手册</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../../../_static/css/theme.css?v=e59714d7" />
       <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=95c83b7e" />
@@ -25,7 +25,9 @@
     <link rel="index" title="索引" href="../../../genindex.html" />
     <link rel="search" title="搜索" href="../../../search.html" />
     <link rel="next" title="加密" href="crypto.html" />
-    <link rel="prev" title="通用类型和定义" href="common.html" /> 
+    <link rel="prev" title="通用类型和定义" href="common.html" />
+  <link rel="stylesheet" href="../../../../_shared/genius.css">
+  <script src="../../../../_shared/genius.js"></script>
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -37,9 +39,10 @@
           
           
           <a href="../../../index.html" class="icon icon-home">
-            HETOS Developer Guide
+            Genius SDK开发手册
               <img src="../../../_static/het_logo.png" class="logo" alt="Logo"/>
           </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3562" selected>RK3562</option><option value="rk3566">RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../../zh-cn/linux/application_sdk/modules/communication.html" selected>v2.0</option><option value="0.1" data-href="../../../../0.1/zh-cn/linux/application_sdk/modules/communication.html">v0.1</option></select></label></div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
     <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
@@ -50,7 +53,12 @@
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
               <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l1" data-kit="rk3562"><a class="reference internal" href="../../../quick_start_guides/rk3562_evk.html">RK3562 开发套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3562_evk.html#solution">开发套件方案</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3562_evk.html#specifications">S3 核心板规格</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3562_evk.html#start">开始应用开发</a></li>
+</ul></li>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
@@ -58,7 +66,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
@@ -66,7 +74,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
@@ -77,6 +85,12 @@
 </ul>
 <p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/het_ide.html">使用HET-IDE快速开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/het_ide.html#install">安装环境和插件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/het_ide.html#project">创建并构建工程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/het_ide.html#deploy">部署应用并查看日志</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/het_ide.html#next-steps">开发界面与调用 API</a></li>
+</ul></li>
 <li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">环境配置</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
@@ -361,77 +375,11 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../sdk_headers_manifest.html">SDK 头文件参考</a></li>
-<li class="toctree-l2 current"><a class="reference internal" href="index.html">模块 API 参考</a><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="backlight.html">背光</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="backlight.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="bt.html">Bluetooth</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="bt.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="camera.html">摄像头</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="common.html">通用类型和定义</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="common.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3 current"><a class="current reference internal" href="#">通信</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="crypto.html">加密</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="crypto.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="deviceinfo.html">设备信息</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="ota.html">OTA</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="ota.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="power.html">电源管理</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="power.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-h">power/het_power.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-types-h">power/het_power_types.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="sensor.html">传感器</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="sensor.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="wlan.html">WLAN</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="wlan.html#exported-headers">导出的头文件</a></li>
-<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
-</ul>
-</li>
-</ul>
-</li>
+<li class="toctree-l2"><a class="reference internal" href="index.html">HET API</a><ul><li class="toctree-l3"><a class="reference internal" href="hal.html">HAL API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="osal.html">OSAL API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="service.html">Service API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="ui.html">UI API</a></li>
+</ul></li>
 <li class="toctree-l2"><a class="reference internal" href="../examples.html">集成示例</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../examples.html#example-directory">示例目录</a></li>
 </ul>
@@ -551,7 +499,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../../../index.html">HETOS Developer Guide</a>
+          <a href="../../../index.html">Genius SDK开发手册</a>
       </nav>
 
       <div class="wy-nav-content">
@@ -560,7 +508,7 @@
   <ul class="wy-breadcrumbs">
     <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
       <li class="breadcrumb-item"><a href="../index.html">HETOS Linux 应用 SDK</a></li>
-      <li class="breadcrumb-item"><a href="index.html">模块 API 参考</a></li>
+      <li class="breadcrumb-item"><a href="index.html">HET API</a></li>
     <li class="breadcrumb-item active">通信</li>
     <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
       

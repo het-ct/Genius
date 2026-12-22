@@ -62,7 +62,7 @@ const _displayItem = (item, searchTerms, highlightTerms) => {
   const docBuilder = DOCUMENTATION_OPTIONS.BUILDER;
   const docFileSuffix = DOCUMENTATION_OPTIONS.FILE_SUFFIX;
   const docLinkSuffix = DOCUMENTATION_OPTIONS.LINK_SUFFIX;
-  const showSearchSummary = DOCUMENTATION_OPTIONS.SHOW_SEARCH_SUMMARY;
+  const showSearchSummary = location.protocol !== "file:" && DOCUMENTATION_OPTIONS.SHOW_SEARCH_SUMMARY;
   const contentRoot = document.documentElement.dataset.content_root;
 
   const [docName, title, anchor, descr, score, _filename, kind] = item;
@@ -88,7 +88,10 @@ const _displayItem = (item, searchTerms, highlightTerms) => {
     linkUrl = docName + docLinkSuffix;
   }
   let linkEl = listItem.appendChild(document.createElement("a"));
-  linkEl.href = linkUrl + anchor;
+  const dest = new URL(linkUrl + anchor, location.href);
+  if (document.documentElement.dataset.chip !== document.documentElement.dataset.defaultChip)
+    dest.searchParams.set('chip', document.documentElement.dataset.chip);
+  linkEl.href = dest.href;
   linkEl.dataset.score = score;
   linkEl.innerHTML = title;
   if (descr) {
@@ -358,7 +361,7 @@ const Search = {
           const score = Math.round(100 * queryLower.length / entry.length);
           const result = [
             docNames[file],
-            titles[file],
+            entry.startsWith("het_") ? titles[file] + " > " + entry : titles[file],
             id ? "#" + id : "",
             null,
             score,
@@ -395,13 +398,16 @@ const Search = {
     // Combine the result groups in (reverse) order.
     // Non-main index entries are typically arbitrary cross-references,
     // so display them after other results.
-    let results = [...nonMainIndexResults, ...normalResults];
+    let results = [...nonMainIndexResults, ...normalResults].filter(([name]) => {
+      const kit = name.match(/^quick_start_guides\/(rk3562|rk3566|mt8365|imx8mm)_evk/);
+      return !kit || kit[1] === document.documentElement.dataset.chip;
+    });
 
     // remove duplicate search results
     // note the reversing of results, so that in the case of duplicates, the highest-scoring entry is kept
     let seen = new Set();
     results = results.reverse().reduce((acc, result) => {
-      let resultStr = result.slice(0, 4).concat([result[5]]).map(v => String(v)).join(',');
+      let resultStr = (queryLower.startsWith('het_') && indexEntries[queryLower]) ? result[0] : result.slice(0, 4).concat([result[5]]).map(v => String(v)).join(',');
       if (!seen.has(resultStr)) {
         acc.push(result);
         seen.add(resultStr);

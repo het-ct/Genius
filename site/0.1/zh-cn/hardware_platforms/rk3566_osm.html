@@ -1,0 +1,2312 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="zh-CN" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RK3566 OSM 板卡 &mdash; Genius SDK开发手册</title>
+      <link rel="stylesheet" type="text/css" href="../../../zh-cn/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../zh-cn/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../zh-cn/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../zh-cn/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../zh-cn/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../zh-cn/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../zh-cn/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=6878f8f7"></script>
+      <script src="../../../zh-cn/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../zh-cn/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../zh-cn/_static/translations.js?v=beaddf03"></script>
+      <script src="../../../zh-cn/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../zh-cn/_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../genindex.html" />
+    <link rel="search" title="搜索" href="../search.html" />
+    <link rel="next" title="IMX8MM OSM 板卡" href="imx8mm_osm.html" />
+    <link rel="prev" title="硬件平台" href="index.html" />
+  <link rel="stylesheet" href="../../../_shared/genius.css">
+  <script src="../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../index.html" class="icon icon-home">
+            Genius SDK开发手册
+              <img src="../../../zh-cn/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../zh-cn/hardware_platforms/rk3566_osm.html">v2.0</option><option value="0.1" data-href="../../zh-cn/hardware_platforms/rk3566_osm.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/environment_setup/index.html">环境配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">建议准备事项</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Android 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Linux 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">验证检查清单</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html">配置工具环境（Windows）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot 和 ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART 配置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">安装串口终端模拟器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../android/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/overview.html#delivery-model">交付模式</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/android_development.html">Android 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/android_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#boot-flow">启动流程</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">启动顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">上电</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux 内核</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#partition-layout">分区布局</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 分区布局</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/avb/overview.html">AVB 概述</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta 镜像布局</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#header">头部</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#authentication-data">认证数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#auxiliary-data">辅助数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor 类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#rsa-public-key">RSA 公钥</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#runtime-verification-sequence">运行时验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#validation-notes">验证说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/kernel_development.html">内核开发</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_bring_up/mt8365.html">MT8365 板级适配</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_bring_up/rk3566.html">RK3566 板级适配</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/modifying_board_assets.html#product-assets">产品资源</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/modifying_board_assets.html#validation">验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/display.html">显示</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/audio.html">音频</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/camera.html">摄像头</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/touch.html">触摸</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/wireless.html">无线连接</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/application_sdk/index.html">Android 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/application_sdk/index.html#planned-structure">规划结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/releases.html#android-images">Android 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../linux/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/overview.html#delivery-model">传递模型</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/linux_development.html">Linux 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/linux_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">下载 NXP Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">添加 HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">下载 MTK Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">下载 RK Buildroot 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot 和内核构建</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">烧录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/faq.html">常见问题</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#build">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#runtime">运行时</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#boot-flow">启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#image-layout">镜像布局</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">启动链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">安全存储</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">固件签名模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#update-strategy">更新策略</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/kernel_development.html">内核开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#kernel-configuration">内核配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#device-tree">设备树</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#driver-validation">驱动验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_bring_up.html#bring-up-order">板级适配顺序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_bring_up.html#required-evidence">所需证据</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/modifying_board_assets.html#build-the-modified-component">构建修改后的组件</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_porting_guide.html#porting-checklist">移植检查清单</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_porting_guide.html#acceptance-criteria">验收标准</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/application_sdk/index.html">HETOS Linux 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/hetosapi.html">SDK 概述</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/hetosapi.html#sdk-documentation-scope">SDK 文档范围</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/layout.html">SDK 软件包结构</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/layout.html#packaging-principles">打包原则</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/sdk_headers_manifest.html">SDK 头文件参考</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/modules/index.html">模块 API 参考</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html">背光</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/camera.html">摄像头</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/common.html">通用类型和定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/communication.html">通信</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html">加密</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html">设备信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/power.html">电源管理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html">传感器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/examples.html">集成示例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/examples.html#example-directory">示例目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/releases.html#linux-images">Linux 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">硬件平台</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">硬件平台</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">RK3566 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#rk3566-soc-functional-block-diagram">RK3566 SoC 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lga662-ball-map">LGA662 焊球图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#osm-rk3566-module-block-diagram">OSM-RK3566 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-edp">eDP 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-lvds">LVDS 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#bring-up-notes">板级适配说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="imx8mm_osm.html">IMX8MM OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="imx8mm_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="imx8mm_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="imx8mm_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="imx8mm_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="imx8mm_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="mt8365_osm.html">MT8365 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#related-evk-and-documents">相关 EVK 和文档</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#pin-definition">引脚定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../tools/index.html">工具</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../tools/index.html#tool-categories">工具分类</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">支持与许可</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../support_license/index.html">支持与许可</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../support_license/index.html#support-workflow">支持流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../support_license/index.html#license">许可</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Genius SDK开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="index.html">硬件平台</a></li>
+    <li class="breadcrumb-item active">RK3566 OSM 板卡</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="选择语言" title="选择语言">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>简体中文</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../en/hardware_platforms/rk3566_osm.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class=""
+       >
+      <span>English</span>
+    </a>
+    <a href="../../zh-cn/hardware_platforms/rk3566_osm.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>简体中文</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="rk3566-osm-board">
+<h1>RK3566 OSM 板卡<a class="headerlink" href="#rk3566-osm-board" title="Link to this heading"></a></h1>
+<section id="product-overview">
+<h2>产品概述<a class="headerlink" href="#product-overview" title="Link to this heading"></a></h2>
+<p>OSM_RK3566 是一款依据 SGeT OSM (Open Standard Modules) V1.1 规范设计的紧凑型核心模块。该模块基于 Rockchip RK3566 平台，集成四核 Arm Cortex-A55 CPU、Mali-G52 GPU 和最高 1 TOPS 算力的 NPU。</p>
+<p>标准配置提供 2 GB LPDDR4 内存和 16 GB eMMC 存储，存储容量可根据产品需求扩展。模块采用 OSM-L 外形规格，尺寸为 45 mm x 45 mm，引出 662 个 LGA 引脚。无连接器 LGA 设计允许将模块直接焊接到载板上，从而提高机械可靠性并减小系统占用空间。</p>
+<p>该模块可搭配不同载板，支持 IoT、AIoT、工业控制、边缘设备以及嵌入式 Linux 或 Android 产品应用场景。</p>
+<table class="rk3566-osm-table rk3566-osm-photos docutils align-default">
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><a class="reference internal image-reference" href="../../../zh-cn/_images/osm_rk3566_photo_top.jpg"><img alt="OSM RK3566 模块顶面" src="../../../zh-cn/_images/osm_rk3566_photo_top.jpg" style="width: 100%;" />
+</a>
+<p>顶面</p>
+</td>
+<td><a class="reference internal image-reference" href="../../../zh-cn/_images/osm_rk3566_photo_bottom.jpg"><img alt="OSM RK3566 模块底面" src="../../../zh-cn/_images/osm_rk3566_photo_bottom.jpg" style="width: 100%;" />
+</a>
+<p>底面</p>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="technical-specifications">
+<h2>技术规格<a class="headerlink" href="#technical-specifications" title="Link to this heading"></a></h2>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 22.0%" />
+<col style="width: 22.0%" />
+<col style="width: 48.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>序号</p></th>
+<th class="head"><p>项目</p></th>
+<th class="head"><p>子项</p></th>
+<th class="head"><p>参数</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>芯片组</p></td>
+<td><p>处理器平台</p></td>
+<td><p>Rockchip RK3566</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>处理器</p></td>
+<td><p>CPU</p></td>
+<td><p>四核 Arm Cortex-A55，最高 1.8 GHz</p></td>
+</tr>
+<tr class="row-even"><td><p>2</p></td>
+<td><p>处理器</p></td>
+<td><p>GPU</p></td>
+<td><p>Arm Mali-G52</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>处理器</p></td>
+<td><p>NPU</p></td>
+<td><p>最高 1 TOPS</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>内存与存储</p></td>
+<td><p>RAM</p></td>
+<td><p>2 GB LPDDR4，可根据项目需求扩展</p></td>
+</tr>
+<tr class="row-odd"><td><p>3</p></td>
+<td><p>内存与存储</p></td>
+<td><p>闪存</p></td>
+<td><p>16 GB eMMC，可根据项目需求扩展</p></td>
+</tr>
+<tr class="row-even"><td><p>4</p></td>
+<td><p>网络连接</p></td>
+<td><p>以太网</p></td>
+<td><p>RGMII 10/100/1000 Mbps</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>网络连接</p></td>
+<td><p>无线连接</p></td>
+<td><p>支持 Wi-Fi 和 Bluetooth 扩展</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>显示输出</p></td>
+<td><p>显示接口</p></td>
+<td><p>支持 MIPI DSI、LVDS、eDP 和 HDMI</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>摄像头输入</p></td>
+<td><p>摄像头接口</p></td>
+<td><p>支持 MIPI CSI 摄像头输入</p></td>
+</tr>
+<tr class="row-even"><td><p>7</p></td>
+<td><p>USB</p></td>
+<td><p>USB 接口</p></td>
+<td><p>1 x USB 2.0 OTG、2 x USB 2.0 Host、1 x USB 3.0 Host</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>扩展接口</p></td>
+<td><p>外设接口</p></td>
+<td><p>GPIO x20、UART x3（含 1 个调试端口）、I2C x3（含 1 路摄像头总线）、I2S x1、PWM x3（含 1 路显示 PWM）、ADC x2、SDIO x2、SPI x1、JTAG x1，并支持 PCIe</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>操作系统</p></td>
+<td><p>默认软件平台</p></td>
+<td><p>Android 11</p></td>
+</tr>
+<tr class="row-odd"><td><p>10</p></td>
+<td><p>认证</p></td>
+<td><p>EMC 与安全</p></td>
+<td><p>CE and FCC</p></td>
+</tr>
+<tr class="row-even"><td><p>11</p></td>
+<td><p>环保合规</p></td>
+<td><p>受限物质</p></td>
+<td><p>RoHS</p></td>
+</tr>
+<tr class="row-odd"><td><p>12</p></td>
+<td><p>电源</p></td>
+<td><p>额定输入电压</p></td>
+<td><p>5 V DC</p></td>
+</tr>
+<tr class="row-even"><td><p>13</p></td>
+<td><p>电源</p></td>
+<td><p>额定功率</p></td>
+<td><p>TBD</p></td>
+</tr>
+<tr class="row-odd"><td><p>14</p></td>
+<td><p>环境条件</p></td>
+<td><p>工作温度</p></td>
+<td><p>0 degC 至 60 degC</p></td>
+</tr>
+<tr class="row-even"><td><p>14</p></td>
+<td><p>环境条件</p></td>
+<td><p>存储温度</p></td>
+<td><p>-20 degC 至 70 degC</p></td>
+</tr>
+<tr class="row-odd"><td><p>14</p></td>
+<td><p>环境条件</p></td>
+<td><p>工作湿度</p></td>
+<td><p>5% 至 85% RH，无冷凝</p></td>
+</tr>
+<tr class="row-even"><td><p>15</p></td>
+<td><p>机械特性</p></td>
+<td><p>尺寸</p></td>
+<td><p>不带屏蔽罩：45.0 x 45.0 x 1.5 mm；带屏蔽罩：45.0 x 45.0 x 4.0 mm；公差：+/-0.2 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>16</p></td>
+<td><p>机械特性</p></td>
+<td><p>封装</p></td>
+<td><p>LGA 662</p></td>
+</tr>
+<tr class="row-even"><td><p>17</p></td>
+<td><p>机械特性</p></td>
+<td><p>重量</p></td>
+<td><p>TBD</p></td>
+</tr>
+<tr class="row-odd"><td><p>18</p></td>
+<td><p>包装方式</p></td>
+<td><p>交付形式</p></td>
+<td><p>卷带或托盘</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="document-figures">
+<h2>文档图示<a class="headerlink" href="#document-figures" title="Link to this heading"></a></h2>
+<p>以下图示展示 RK3566 OSM 模块架构、引脚布局和机械封装，用于平台评估、载板设计和产品早期集成规划。</p>
+<section id="rk3566-soc-functional-block-diagram">
+<h3>RK3566 SoC 功能框图<a class="headerlink" href="#rk3566-soc-functional-block-diagram" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../zh-cn/_images/docx_figure_021.png"><img alt="RK3566 SoC 功能框图" src="../../../zh-cn/_images/docx_figure_021.png" style="width: 80%;" />
+</a>
+</section>
+<section id="lga662-ball-map">
+<h3>LGA662 焊球图<a class="headerlink" href="#lga662-ball-map" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../zh-cn/_images/docx_figure_031.png"><img alt="OSM RK3566 LGA662 焊球图" src="../../../zh-cn/_images/docx_figure_031.png" style="width: 80%;" />
+</a>
+</section>
+<section id="osm-rk3566-module-block-diagram">
+<h3>OSM-RK3566 模块框图<a class="headerlink" href="#osm-rk3566-module-block-diagram" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../zh-cn/_images/docx_figure_051.png"><img alt="OSM RK3566 模块框图" src="../../../zh-cn/_images/docx_figure_051.png" style="width: 80%;" />
+</a>
+</section>
+<section id="module-outline-and-footprint-overview">
+<h3>模块外形与封装概览<a class="headerlink" href="#module-outline-and-footprint-overview" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../zh-cn/_images/docx_figure_081.png"><img alt="OSM RK3566 模块外形与封装概览" src="../../../zh-cn/_images/docx_figure_081.png" style="width: 80%;" />
+</a>
+</section>
+<section id="osm-l-mechanical-dimensions">
+<h3>OSM-L 机械尺寸<a class="headerlink" href="#osm-l-mechanical-dimensions" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../zh-cn/_images/docx_figure_11.png"><img alt="OSM-L 45 mm 机械尺寸与封装" src="../../../zh-cn/_images/docx_figure_11.png" style="width: 80%;" />
+</a>
+</section>
+</section>
+<section id="pin-definition">
+<h2>引脚定义<a class="headerlink" href="#pin-definition" title="Link to this heading"></a></h2>
+<p>以下各表由 OSM_RK3566 模块规格转换而来，保留 OSM 标准引脚名称、OSM 焊球位号和 RK3566 信号定义。</p>
+<section id="pwr-gnd-ctrl">
+<h3>电源、GND 和控制<a class="headerlink" href="#pwr-gnd-ctrl" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>VCC_IN_5V</p></td>
+<td><p>Y17,Y8,Y9,Y10,Y11,AE4,AF4,AG4,AH3,AH4,AJ3,AJ4,AK4,Y25,Y26,Y27,Y28</p></td>
+<td><p>VCC5V0_SYS</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_IN_3V3</p></td>
+<td><p>Y19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>GND</p></td>
+<td><p>D18,E15,E21,F16,F20,J16,J20,L18,M16,M20,P18,R16,R20,V16,V20,Y18,AA14,AA19,AA17,AA22,AB15,AB21,A4,A7,A10,B2,B5,B8,B9,C11,D1,D5,D8,E2,H2,H4,L2,L4,P2,P4,R1,U2,U4,V1,AA1,AA4,AA7,AA8,AA10,AA11,AB3,AB6,AB9,AC4,AC7,AC10,W3,Y2,A26,A29,A32,B27,B28,B30,D34,F33,F35,G34,H32,J33,J35,K34,AA25,AA26,AA27,AA28,AA32,AB28,AB31,AB34,AC27,AC30,AC33,W34,B33,C25,C32,C35,D28,AE2,AE34,AF35,AG3,AH2,AH34,AJ35,AK3,AL2,AL34,AM13,AM16,AM19,AM22,AM35,AN3,AN6,AN9,AN11,AN15,AN18,AN21,AN33,AP2,AP5,AP8,AP13,AP16,AP19,AP22,AP25,AP28,AP31,AP34,AR14,AR17,AR20,AR26,AR29,AR32,M35,N34,T34,</p></td>
+<td><p>GND</p></td>
+</tr>
+<tr class="row-odd"><td><p>V_BAT</p></td>
+<td><p>AB18,AA18</p></td>
+<td><p>V_BAT</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_2_TEST</p></td>
+<td><p>M19</p></td>
+<td><p>VDD_NPU</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_3_TEST</p></td>
+<td><p>Y16</p></td>
+<td><p>VDD_LOGIC</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_4_TEST</p></td>
+<td><p>Y20</p></td>
+<td><p>VCCA1V8_PMU</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_5_TEST</p></td>
+<td><p>Y3</p></td>
+<td><p>VCC_3V3</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_6_TEST</p></td>
+<td><p>C5</p></td>
+<td><p>VCC_DDR</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_7_TEST</p></td>
+<td><p>AA33</p></td>
+<td><p>VDD_GPU</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_8_TEST</p></td>
+<td><p>B29</p></td>
+<td><p>VDDA0V9_PMU</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_OUT_IO</p></td>
+<td><p>U18</p></td>
+<td><p>RSV</p></td>
+</tr>
+<tr class="row-even"><td><p>RTC_PWR</p></td>
+<td><p>W17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWR_BTN#</p></td>
+<td><p>AA9</p></td>
+<td><p>PMIC_PWRON</p></td>
+</tr>
+<tr class="row-even"><td><p>SYS_RST#</p></td>
+<td><p>U17</p></td>
+<td><p>RESETn</p></td>
+</tr>
+<tr class="row-odd"><td><p>CARRIER_PWR_EN</p></td>
+<td><p>V17</p></td>
+<td><p>PMIC_EXT_EN</p></td>
+</tr>
+<tr class="row-even"><td><p>BOOT_SEL0#</p></td>
+<td><p>U19</p></td>
+<td><p>RECOVER</p></td>
+</tr>
+<tr class="row-odd"><td><p>BOOT_SEL1#</p></td>
+<td><p>R18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>FORCE_RECOVERY#</p></td>
+<td><p>T17</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="jtag">
+<h3>JTAG<a class="headerlink" href="#jtag" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>JTAG_TCK(SWCLK)</p></td>
+<td><p>N17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_TMS(SWDIO)</p></td>
+<td><p>N19</p></td>
+<td><p>MCU_JTAG_TCK</p></td>
+</tr>
+<tr class="row-even"><td><p>JTAG_TDI</p></td>
+<td><p>P17</p></td>
+<td><p>MCU_JTAG_TMS</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_RTCK</p></td>
+<td><p>P19</p></td>
+<td><p>MCU_JTAG_TDI</p></td>
+</tr>
+<tr class="row-even"><td><p>TEST_GENERIC</p></td>
+<td><p>C18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_TDO(SWO)</p></td>
+<td><p>R17</p></td>
+<td><p>MCU_JTAG_TDO</p></td>
+</tr>
+<tr class="row-even"><td><p>JTAG_nTRST</p></td>
+<td><p>R19</p></td>
+<td><p>MCU_JTAG_TRSTn</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEBUG_EN</p></td>
+<td><p>AC18</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="pwm">
+<h3>PWM<a class="headerlink" href="#pwm" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PWM_1</p></td>
+<td><p>F18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWM_2</p></td>
+<td><p>G18</p></td>
+<td><p>GPIO4_C5_PWM12_M1</p></td>
+</tr>
+<tr class="row-even"><td><p>PWM_3</p></td>
+<td><p>H18</p></td>
+<td><p>GPIO4_C6_PWM13_M1</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWM_4</p></td>
+<td><p>J18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>PWM_5</p></td>
+<td><p>K18</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="uart">
+<h3>UART<a class="headerlink" href="#uart" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART_A_RX</p></td>
+<td><p>A14</p></td>
+<td><p>UART1_RX_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_A_TX</p></td>
+<td><p>B13</p></td>
+<td><p>UART1_TX_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_A_RTS</p></td>
+<td><p>C13</p></td>
+<td><p>UART1_RTSn_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_A_CTS</p></td>
+<td><p>C14</p></td>
+<td><p>UART1_CTSn_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_B_RX</p></td>
+<td><p>D14</p></td>
+<td><p>GPIO4_A3_UART7_RX_M2</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_B_TX</p></td>
+<td><p>D13</p></td>
+<td><p>GPIO4_A2_UART7_TX_M2</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_B_RTS</p></td>
+<td><p>D15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_B_CTS</p></td>
+<td><p>D16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_C_RX</p></td>
+<td><p>A22</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_C_TX</p></td>
+<td><p>B23</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_D_RX</p></td>
+<td><p>C22</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_D_TX</p></td>
+<td><p>C23</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_CON_RX</p></td>
+<td><p>D22</p></td>
+<td><p>UART2_RX_M0_DEBUG</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_CON_TX</p></td>
+<td><p>D23</p></td>
+<td><p>UART2_TX_M0_DEBUG</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="adc">
+<h3>ADC<a class="headerlink" href="#adc" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>ADC_0</p></td>
+<td><p>M18</p></td>
+<td><p>SARADC_VIN2</p></td>
+</tr>
+<tr class="row-odd"><td><p>ADC_1</p></td>
+<td><p>N18</p></td>
+<td><p>SARADC_VIN3</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="can">
+<h3>CAN<a class="headerlink" href="#can" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>CAN_A_RX</p></td>
+<td><p>AB17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>CAN_A_TX</p></td>
+<td><p>AC17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>CAN_B_RX</p></td>
+<td><p>AB19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>CAN_B_TX</p></td>
+<td><p>AC19</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ethernet">
+<h3>以太网<a class="headerlink" href="#ethernet" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_CRS</p></td>
+<td><p>E16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_COL</p></td>
+<td><p>F15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_TXD0</p></td>
+<td><p>H15</p></td>
+<td><p>GMAC1_TXD0_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_TXD1</p></td>
+<td><p>G15</p></td>
+<td><p>GMAC1_TXD1_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_TXD2</p></td>
+<td><p>H16</p></td>
+<td><p>GMAC1_TXD2_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_TXD3</p></td>
+<td><p>G16</p></td>
+<td><p>GMAC1_TXD3_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_TX_EN(_ER)</p></td>
+<td><p>K16</p></td>
+<td><p>GMAC1_TXEN_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_TX_CLK</p></td>
+<td><p>J15</p></td>
+<td><p>GMAC1_TXCLK_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_RXD0</p></td>
+<td><p>K15</p></td>
+<td><p>GMAC1_RXD0_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_RXD1</p></td>
+<td><p>L15</p></td>
+<td><p>GMAC1_RXD1_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RXD2</p></td>
+<td><p>N15</p></td>
+<td><p>GMAC1_RXD2_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_RXD3</p></td>
+<td><p>P15</p></td>
+<td><p>GMAC1_RXD3_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RX_ER</p></td>
+<td><p>L16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_RX_DV(_ER)</p></td>
+<td><p>M15</p></td>
+<td><p>GMAC1_RXDV_CRS_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RX_CLK</p></td>
+<td><p>R15</p></td>
+<td><p>GMAC1_RXCLK_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_SDP</p></td>
+<td><p>N16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_MDIO</p></td>
+<td><p>T15</p></td>
+<td><p>GMAC1_MDIO_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_MDC</p></td>
+<td><p>T16</p></td>
+<td><p>GMAC1_MDC_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_IOPWR</p></td>
+<td><p>M17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="pcie">
+<h3>PCIE<a class="headerlink" href="#pcie" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PCIe_A_HSI0_P</p></td>
+<td><p>AB1</p></td>
+<td><p>PCIE20_RXP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_HSI0_N</p></td>
+<td><p>AB2</p></td>
+<td><p>PCIE20_RXN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_A_HSO0_P</p></td>
+<td><p>AC2</p></td>
+<td><p>PCIE20_TXP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_HSO0_N</p></td>
+<td><p>AC3</p></td>
+<td><p>PCIE20_TXN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_CLKREQ#</p></td>
+<td><p>W2</p></td>
+<td><p>PCIE20_CLKREQn_M2</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_PERST#</p></td>
+<td><p>V2</p></td>
+<td><p>PCIE20_PERSTn_M2</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_REFCLK_P</p></td>
+<td><p>W1</p></td>
+<td><p>PCIE20_REFCLKP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_REFCLK_N</p></td>
+<td><p>Y1</p></td>
+<td><p>PCIE20_REFCLKN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_WAKE#</p></td>
+<td><p>T2</p></td>
+<td><p>PCIE20_WAKEn_M2</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_SMDAT</p></td>
+<td><p>U1</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_SMCLK</p></td>
+<td><p>T1</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_SM_ALERT#</p></td>
+<td><p>R2</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gpio">
+<h3>GPIO<a class="headerlink" href="#gpio" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>GPIO_A_0</p></td>
+<td><p>D17</p></td>
+<td><p>GPIO0_D4</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_1</p></td>
+<td><p>E17</p></td>
+<td><p>GPIO3_C7</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_2</p></td>
+<td><p>F17</p></td>
+<td><p>GPIO0_B7</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_3</p></td>
+<td><p>G17</p></td>
+<td><p>GPIO2_B7</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_4</p></td>
+<td><p>H17</p></td>
+<td><p>GPIO0_C0</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_5</p></td>
+<td><p>J17</p></td>
+<td><p>GPIO2_C0</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_0</p></td>
+<td><p>D19</p></td>
+<td><p>GPIO0_D6</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_1</p></td>
+<td><p>E19</p></td>
+<td><p>GPIO4_C2</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_2</p></td>
+<td><p>F19</p></td>
+<td><p>GPIO4_C3</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_3</p></td>
+<td><p>G19</p></td>
+<td><p>GPIO3_D1</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_4</p></td>
+<td><p>H19</p></td>
+<td><p>GPIO0_D3</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_5</p></td>
+<td><p>J19</p></td>
+<td><p>GPIO0_B6</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_6</p></td>
+<td><p>K19</p></td>
+<td><p>GPIO0_B5</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_7</p></td>
+<td><p>L19</p></td>
+<td><p>GPIO4_C4</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_C_0</p></td>
+<td><p>D3</p></td>
+<td><p>GPIO3_D2</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_C_1</p></td>
+<td><p>D4</p></td>
+<td><p>GPIO3_D3</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_C_2</p></td>
+<td><p>E3</p></td>
+<td><p>GPIO3_D4</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_C_3</p></td>
+<td><p>E4</p></td>
+<td><p>GPIO3_D5</p></td>
+</tr>
+<tr class="row-even"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sdio">
+<h3>SDIO<a class="headerlink" href="#sdio" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SDIO_A_CLK</p></td>
+<td><p>F21</p></td>
+<td><p>SDMMC1_CLK</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_CMD</p></td>
+<td><p>E20</p></td>
+<td><p>SDMMC1_CMD</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_D0</p></td>
+<td><p>G20</p></td>
+<td><p>SDMMC1_D0</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_D1</p></td>
+<td><p>G21</p></td>
+<td><p>SDMMC1_D1</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_D2</p></td>
+<td><p>H20</p></td>
+<td><p>SDMMC1_D2</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_D3</p></td>
+<td><p>H21</p></td>
+<td><p>SDMMC1_D3</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_CD#</p></td>
+<td><p>J21</p></td>
+<td><p>SDMMC1_DET</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_WP</p></td>
+<td><p>D20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_PWR_EN</p></td>
+<td><p>D21</p></td>
+<td><p>SDMMC1_PWREN</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_IOPWR</p></td>
+<td><p>C20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_CLK</p></td>
+<td><p>K20</p></td>
+<td><p>SDMMC0_CLK</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_CMD</p></td>
+<td><p>K21</p></td>
+<td><p>SDMMC0_CMD</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D0</p></td>
+<td><p>L20</p></td>
+<td><p>SDMMC0_D0</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D1</p></td>
+<td><p>L21</p></td>
+<td><p>SDMMC0_D1</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D2</p></td>
+<td><p>M21</p></td>
+<td><p>SDMMC0_D2</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D3</p></td>
+<td><p>N20</p></td>
+<td><p>SDMMC0_D3</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D4</p></td>
+<td><p>N21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D5</p></td>
+<td><p>P20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D6</p></td>
+<td><p>P21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D7</p></td>
+<td><p>R21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_CD#</p></td>
+<td><p>T21</p></td>
+<td><p>SDMMC0_DET</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_WP</p></td>
+<td><p>U20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_PWR_EN</p></td>
+<td><p>U21</p></td>
+<td><p>SDMMC0_PWREN</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_IOPWR</p></td>
+<td><p>T20</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="spi">
+<h3>SPI<a class="headerlink" href="#spi" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SPI_A_SCK</p></td>
+<td><p>U16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_SDI_(IO0)</p></td>
+<td><p>U15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_A_SDO_(IO1)</p></td>
+<td><p>V15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_/WP_(IO2)</p></td>
+<td><p>W16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_A_/HOLD_(IO3)</p></td>
+<td><p>W15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_CS0#</p></td>
+<td><p>Y15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_6</p></td>
+<td><p>K17</p></td>
+<td><p>GPIO0_B0</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_B_SCK</p></td>
+<td><p>Y21</p></td>
+<td><p>SPI1_CLK_M1</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_B_SDI</p></td>
+<td><p>Y22</p></td>
+<td><p>SPI1_MISO_M1</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_B_SDO</p></td>
+<td><p>Y23</p></td>
+<td><p>SPI1_MOSI_M1</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_B_CS0#</p></td>
+<td><p>AA23</p></td>
+<td><p>SPI1_CS0_M1</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_7</p></td>
+<td><p>L17</p></td>
+<td><p>GPIO0_C7</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_C_SCK</p></td>
+<td><p>D29</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_C_SDI</p></td>
+<td><p>C29</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_C_SDO</p></td>
+<td><p>D30</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_C_CS0#</p></td>
+<td><p>C30</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_D_7</p></td>
+<td><p>Y33</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="i2c">
+<h3>I2C<a class="headerlink" href="#i2c" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I2C_A_SCL</p></td>
+<td><p>AA15</p></td>
+<td><p>I2C3_SCL</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_A_SDA</p></td>
+<td><p>AA16</p></td>
+<td><p>I2C3_SDA</p></td>
+</tr>
+<tr class="row-even"><td><p>I2C_B_SCL</p></td>
+<td><p>AA20</p></td>
+<td><p>I2C4_SCL_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_B_SDA</p></td>
+<td><p>AA21</p></td>
+<td><p>I2C4_SDA_M0</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="i2s">
+<h3>I2S<a class="headerlink" href="#i2s" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I2S_A_DATA_IN</p></td>
+<td><p>V21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_A_DATA_OUT</p></td>
+<td><p>W21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_B_DATA_IN</p></td>
+<td><p>V19</p></td>
+<td><p>I2S2_SDI_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_B_DATA_OUT</p></td>
+<td><p>W19</p></td>
+<td><p>I2S2_SDO_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_MCLK</p></td>
+<td><p>V18</p></td>
+<td><p>I2S2_MCLK_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_LRCLK</p></td>
+<td><p>W18</p></td>
+<td><p>I2S2_LRCK_TX_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_BITCLK</p></td>
+<td><p>W20</p></td>
+<td><p>I2S2_SCLK_TX_M0</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="usb">
+<h3>USB<a class="headerlink" href="#usb" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>USB_A_D_N</p></td>
+<td><p>AB13</p></td>
+<td><p>USB_OTG0_DM</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_D_P</p></td>
+<td><p>AC14</p></td>
+<td><p>USB_OTG0_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_A_ID</p></td>
+<td><p>AB14</p></td>
+<td><p>USB_OTG0_ID</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_OC#</p></td>
+<td><p>AC15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_A_VBUS</p></td>
+<td><p>AB16</p></td>
+<td><p>USB_A_VBUS</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_EN</p></td>
+<td><p>AC16</p></td>
+<td><p>USB_OTG_PWREN_H</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_D_N</p></td>
+<td><p>AB23</p></td>
+<td><p>USB3_HOST1_DM</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_D_P</p></td>
+<td><p>AC22</p></td>
+<td><p>USB3_HOST1_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_ID</p></td>
+<td><p>AB22</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_OC#</p></td>
+<td><p>AC21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_VBUS</p></td>
+<td><p>AB20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_EN</p></td>
+<td><p>AC20</p></td>
+<td><p>GPIO1_A2</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_C_D_N</p></td>
+<td><p>D11</p></td>
+<td><p>USB2_HOST2_DM</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_C_D_P</p></td>
+<td><p>D10</p></td>
+<td><p>USB2_HOST2_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_C_ID</p></td>
+<td><p>D9</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_C_OC#</p></td>
+<td><p>C8</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_C_VBUS</p></td>
+<td><p>C9</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_C_EN</p></td>
+<td><p>C10</p></td>
+<td><p>USB_HOST_PWREN3_H</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_C_SSTX_N</p></td>
+<td><p>A9</p></td>
+<td><p>USB3_HOST1_SSTXN</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_C_SSTX_P</p></td>
+<td><p>A8</p></td>
+<td><p>USB3_HOST1_SSTXP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_C_SSRX_N</p></td>
+<td><p>B11</p></td>
+<td><p>USB3_HOST1_SSRXN</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_C_SSRX_P</p></td>
+<td><p>B10</p></td>
+<td><p>USB3_HOST1_SSRXP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_D_D_N</p></td>
+<td><p>D26</p></td>
+<td><p>USB2_HOST3_DM</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_D_D_P</p></td>
+<td><p>D25</p></td>
+<td><p>USB2_HOST3_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_D_ID</p></td>
+<td><p>D27</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_D_OC#</p></td>
+<td><p>C28</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_D_VBUS</p></td>
+<td><p>C27</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_D_EN</p></td>
+<td><p>C26</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_D_SSTX_N</p></td>
+<td><p>A28</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_D_SSTX_P</p></td>
+<td><p>A27</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_D_SSRX_N</p></td>
+<td><p>B26</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_D_SSRX_P</p></td>
+<td><p>B25</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-common">
+<h3>显示通用信号<a class="headerlink" href="#display-common" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DISP_VDD_EN / GPIO_C_4</p></td>
+<td><p>F3</p></td>
+<td><p>GPIO3_D6</p></td>
+</tr>
+<tr class="row-odd"><td><p>DISP_BL_EN / GPIO_C_5</p></td>
+<td><p>F4</p></td>
+<td><p>GPIO3_D7</p></td>
+</tr>
+<tr class="row-even"><td><p>DISP_BL_PWM / PWM_0</p></td>
+<td><p>E18</p></td>
+<td><p>GPIO0_C6_PWM7_IR</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-mipi-dsi">
+<h3>MIPI DSI 显示<a class="headerlink" href="#display-mipi-dsi" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DSI_DATA0_N</p></td>
+<td><p>AB11</p></td>
+<td><p>MIPI_DSI_TX1_D0N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA0_P</p></td>
+<td><p>AB10</p></td>
+<td><p>MIPI_DSI_TX1_D0P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA1_N</p></td>
+<td><p>AC9</p></td>
+<td><p>MIPI_DSI_TX1_D1N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA1_P</p></td>
+<td><p>AC8</p></td>
+<td><p>MIPI_DSI_TX1_D1P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA2_N</p></td>
+<td><p>AC6</p></td>
+<td><p>MIPI_DSI_TX1_D2N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA2_P</p></td>
+<td><p>AC5</p></td>
+<td><p>MIPI_DSI_TX1_D2P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA3_N</p></td>
+<td><p>AB5</p></td>
+<td><p>MIPI_DSI_TX1_D3N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA3_P</p></td>
+<td><p>AB4</p></td>
+<td><p>MIPI_DSI_TX1_D3P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_CLOCK_N</p></td>
+<td><p>AB8</p></td>
+<td><p>MIPI_DSI_TX1_CLKN</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_CLOCK_P</p></td>
+<td><p>AB7</p></td>
+<td><p>MIPI_DSI_TX1_CLKP</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_TE</p></td>
+<td><p>AA3</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-mipi-csi">
+<h3>MIPI CSI 显示<a class="headerlink" href="#display-mipi-csi" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>CSI_DATA0_N</p></td>
+<td><p>C1</p></td>
+<td><p>MIPI_CSI_RX_D0N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA0_P</p></td>
+<td><p>B1</p></td>
+<td><p>MIPI_CSI_RX_D0P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA1_N</p></td>
+<td><p>A2</p></td>
+<td><p>MIPI_CSI_RX_D1N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA1_P</p></td>
+<td><p>A3</p></td>
+<td><p>MIPI_CSI_RX_D1P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA2_N</p></td>
+<td><p>A5</p></td>
+<td><p>MIPI_CSI_RX_D2N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA2_P</p></td>
+<td><p>A6</p></td>
+<td><p>MIPI_CSI_RX_D2P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA3_N</p></td>
+<td><p>B6</p></td>
+<td><p>MIPI_CSI_RX_D3N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA3_P</p></td>
+<td><p>B7</p></td>
+<td><p>MIPI_CSI_RX_D3P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_CLOCK_N</p></td>
+<td><p>B3</p></td>
+<td><p>MIPI_CSI_RX_CLK0N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_CLOCK_P</p></td>
+<td><p>B4</p></td>
+<td><p>MIPI_CSI_RX_CLK0P</p></td>
+</tr>
+<tr class="row-even"><td><p>CAM_MCK</p></td>
+<td><p>C2</p></td>
+<td><p>MIPI_MCLK_B</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_CAM_SDA / CSI_TX_N</p></td>
+<td><p>C3</p></td>
+<td><p>I2C2_SDA_M1</p></td>
+</tr>
+<tr class="row-even"><td><p>I2C_CAM_SCL / CSI_TX_P</p></td>
+<td><p>C4</p></td>
+<td><p>I2C2_SCL_M1</p></td>
+</tr>
+<tr class="row-odd"><td><p>CAM_PWR / GPIO_C_6</p></td>
+<td><p>G3</p></td>
+<td><p>CAMERAB_PDN_L</p></td>
+</tr>
+<tr class="row-even"><td><p>CAM_RST# / GPIO_C_7</p></td>
+<td><p>G4</p></td>
+<td><p>CAMERAB_RST_L</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-edp">
+<h3>eDP 显示<a class="headerlink" href="#display-edp" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>eDP_A_LANE0_P</p></td>
+<td><p>A30</p></td>
+<td><p>EDP_TX_D0P</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_LANE0_N</p></td>
+<td><p>A31</p></td>
+<td><p>EDP_TX_D0N</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_LANE1_P</p></td>
+<td><p>B31</p></td>
+<td><p>EDP_TX_D1P</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_LANE1_N</p></td>
+<td><p>B32</p></td>
+<td><p>EDP_TX_D1N</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_LANE2_P</p></td>
+<td><p>A33</p></td>
+<td><p>EDP_TX_D2P</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_LANE2_N</p></td>
+<td><p>A34</p></td>
+<td><p>EDP_TX_D2N</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_LANE3_P</p></td>
+<td><p>B34</p></td>
+<td><p>EDP_TX_D3P</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_LANE3_N</p></td>
+<td><p>B35</p></td>
+<td><p>EDP_TX_D3N</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_AUX_P</p></td>
+<td><p>C33</p></td>
+<td><p>EDP_TX_AUXP</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_AUX_N</p></td>
+<td><p>C34</p></td>
+<td><p>EDP_TX_AUXN</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_AUX_SEL</p></td>
+<td><p>D32</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_BL_HPD</p></td>
+<td><p>D33</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>eDP_A_BL_EN</p></td>
+<td><p>D31</p></td>
+<td><p>GPIO3_C6</p></td>
+</tr>
+<tr class="row-odd"><td><p>eDP_A_BL_PWM</p></td>
+<td><p>C31</p></td>
+<td><p>eDP_BL_PWM</p></td>
+</tr>
+<tr class="row-even"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-lvds">
+<h3>LVDS 显示<a class="headerlink" href="#display-lvds" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>LVDS_I2C_CLK</p></td>
+<td><p>AM11</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_I2C_DAT</p></td>
+<td><p>AM12</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_VDD_EN</p></td>
+<td><p>AN14</p></td>
+<td><p>GPIO4_B6</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_BL_PWM</p></td>
+<td><p>AN22</p></td>
+<td><p>LCD_BL_PWM</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_BL_EN</p></td>
+<td><p>AN23</p></td>
+<td><p>GPIO0_D5</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_A_CLK_P</p></td>
+<td><p>AN13</p></td>
+<td><p>LVDS_TX0_CLKP</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_A_CLK_N</p></td>
+<td><p>AN12</p></td>
+<td><p>LVDS_TX0_CLKN</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_A_LANE0_P</p></td>
+<td><p>AP18</p></td>
+<td><p>LVDS_TX0_D0P</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_A_LANE0_N</p></td>
+<td><p>AP17</p></td>
+<td><p>LVDS_TX0_D0N</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_A_LANE1_P</p></td>
+<td><p>AR16</p></td>
+<td><p>LVDS_TX0_D1P</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_A_LANE1_N</p></td>
+<td><p>AR15</p></td>
+<td><p>LVDS_TX0_D1N</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_A_LANE2_P</p></td>
+<td><p>AP15</p></td>
+<td><p>LVDS_TX0_D2P</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_A_LANE2_N</p></td>
+<td><p>AP14</p></td>
+<td><p>LVDS_TX0_D2N</p></td>
+</tr>
+<tr class="row-odd"><td><p>LVDS_A_LANE3_P</p></td>
+<td><p>AP12</p></td>
+<td><p>LVDS_TX0_D3P</p></td>
+</tr>
+<tr class="row-even"><td><p>LVDS_A_LANE3_N</p></td>
+<td><p>AP11</p></td>
+<td><p>LVDS_TX0_D3N</p></td>
+</tr>
+<tr class="row-odd"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="reserved">
+<h3>预留<a class="headerlink" href="#reserved" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>Y13</p></td>
+<td><p>ETH1_REFCLKO_25M_M0</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>Y14</p></td>
+<td><p>GMAC1_MCLKINOUT_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AM7</p></td>
+<td><p>HDMI_TXCLKP_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AM8</p></td>
+<td><p>HDMI_TXCLKN_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AM9</p></td>
+<td><p>HDMI_TX_HPDIN</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AM10</p></td>
+<td><p>HDMI_CEC_M0</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AM23</p></td>
+<td><p>HDMI_TX_SDA</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AM24</p></td>
+<td><p>HDMI_TX_SCL</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AL3</p></td>
+<td><p>HDMI_TX2P_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AL4</p></td>
+<td><p>HDMI_TX2N_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AM3</p></td>
+<td><p>HDMI_TX1P_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AM4</p></td>
+<td><p>HDMI_TX1N_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>预留</p></td>
+<td><p>AM5</p></td>
+<td><p>HDMI_TX0P_PORT</p></td>
+</tr>
+<tr class="row-odd"><td><p>预留</p></td>
+<td><p>AM6</p></td>
+<td><p>HDMI_TX0N_PORT</p></td>
+</tr>
+<tr class="row-even"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="vendor-defined">
+<h3>厂商定义<a class="headerlink" href="#vendor-defined" title="Link to this heading"></a></h3>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>引脚名称（OSM 标准）</p></th>
+<th class="head"><p>焊球位号（OSM 标准）</p></th>
+<th class="head"><p>引脚定义（OSM_RK3566）</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>VDC</p></td>
+<td><p>B22</p></td>
+<td><p>PMIC_32KOUT_WIFI</p></td>
+</tr>
+<tr class="row-odd"><td><p>其他</p></td>
+<td><p>其他</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+<section id="bring-up-notes">
+<h2>板级适配说明<a class="headerlink" href="#bring-up-notes" title="Link to this heading"></a></h2>
+<table class="rk3566-osm-table docutils align-default">
+<colgroup>
+<col style="width: 22.0%" />
+<col style="width: 34.0%" />
+<col style="width: 44.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>模块</p></th>
+<th class="head"><p>相关信号</p></th>
+<th class="head"><p>调试说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART 调试</p></td>
+<td><p>UART_CON_RX / UART_CON_TX</p></td>
+<td><p>使用调试 UART 引脚验证早期启动日志和内核控制台。</p></td>
+</tr>
+<tr class="row-odd"><td><p>以太网</p></td>
+<td><p>GMAC1 RGMII / MDIO / MDC</p></td>
+<td><p>完成载板板级适配后，验证链路状态、DHCP/静态 IP、ping 和吞吐量。</p></td>
+</tr>
+<tr class="row-even"><td><p>USB</p></td>
+<td><p>USB2.0 OTG、USB2.0 Host、USB3.0 Host</p></td>
+<td><p>检查 VBUS 控制、设备枚举和大容量存储，并在适用时检查 ADB。</p></td>
+</tr>
+<tr class="row-odd"><td><p>显示</p></td>
+<td><p>MIPI DSI、LVDS、eDP 和 HDMI 相关预留引脚</p></td>
+<td><p>确认载板上的显示面板供电、背光使能、PWM、时序和连接器映射。</p></td>
+</tr>
+<tr class="row-even"><td><p>摄像头</p></td>
+<td><p>MIPI CSI 和摄像头 I2C/MCLK/控制引脚</p></td>
+<td><p>验证传感器供电、复位、MCLK、I2C 探测和图像帧采集。</p></td>
+</tr>
+<tr class="row-odd"><td><p>存储</p></td>
+<td><p>板载 eMMC，提供 SDIO_A/SDIO_B 接口</p></td>
+<td><p>验证启动存储、可移除存储卡检测和块设备节点。</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="index.html" class="btn btn-neutral float-left" title="硬件平台" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="imx8mm_osm.html" class="btn btn-neutral float-right" title="IMX8MM OSM 板卡" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

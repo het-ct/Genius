@@ -1,12 +1,12 @@
 
 
 <!DOCTYPE html>
-<html class="writer-html5" lang="en" data-content_root="../">
+<html data-chip="rk3562" data-release="2.0" class="writer-html5" lang="en" data-content_root="../">
 <head>
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support and License &mdash; HETOS Developer Guide</title>
+  <title>Support and License &mdash; Genius SDK Development Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="../_static/css/theme.css?v=e59714d7" />
       <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=95c83b7e" />
@@ -23,7 +23,9 @@
     <script src="../_static/js/theme.js"></script>
     <link rel="index" title="Index" href="../genindex.html" />
     <link rel="search" title="Search" href="../search.html" />
-    <link rel="prev" title="Tools" href="../tools/index.html" /> 
+    <link rel="prev" title="Tools" href="../tools/index.html" />
+  <link rel="stylesheet" href="../../_shared/genius.css">
+  <script src="../../_shared/genius.js"></script>
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -35,9 +37,10 @@
           
           
           <a href="../index.html" class="icon icon-home">
-            HETOS Developer Guide
+            Genius SDK Development Manual
               <img src="../_static/het_logo.png" class="logo" alt="Logo"/>
           </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="Select chip"><option value="rk3562" selected>RK3562</option><option value="rk3566">RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="Select documentation version"><option value="2.0" data-href="../../en/support_license/index.html" selected>v2.0</option><option value="0.1" data-href="../../0.1/en/support_license/index.html">v0.1</option></select></label></div>
 <div role="search">
   <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
     <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
@@ -48,7 +51,12 @@
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Quick Start Guides</span></p>
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="../quick_start_guides/mt8365_evk.html">MT8365 Evaluation Kit</a><ul>
+<li class="toctree-l1" data-kit="rk3562"><a class="reference internal" href="../quick_start_guides/rk3562_evk.html">RK3562 Development Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3562_evk.html#solution">Kit overview</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3562_evk.html#specifications">S3 module specifications</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3562_evk.html#start">Start developing</a></li>
+</ul></li>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../quick_start_guides/mt8365_evk.html">MT8365 Evaluation Kit</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android Demo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">Setup PC Environment</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
@@ -56,7 +64,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">Flash the Image</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../quick_start_guides/rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../quick_start_guides/rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 Demo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">Setup PC Environment</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
@@ -64,7 +72,7 @@
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">Flash the Image</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="../quick_start_guides/imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../quick_start_guides/imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM EVK Android Demo</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">Setup PC Environment</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
@@ -75,6 +83,12 @@
 </ul>
 <p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/het_ide.html">Quick Development with HET-IDE</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/het_ide.html#install">Install the environment and extension</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/het_ide.html#project">Create and build a project</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/het_ide.html#deploy">Deploy and check logs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/het_ide.html#next-steps">Build a UI and use APIs</a></li>
+</ul></li>
 <li class="toctree-l1"><a class="reference internal" href="../get_started/environment_setup/index.html">Environment Setup</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html">Setup Build Environment (Linux)</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">Host Requirements</a></li>
@@ -359,77 +373,11 @@
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/sdk_headers_manifest.html">SDK Header Reference</a></li>
-<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/modules/index.html">Module API Reference</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html">Backlight</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/camera.html">Camera</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/common.html">Common Types and Definitions</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/communication.html">Communication</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html">Crypto</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html">Device Information</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/ota.html">OTA</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/power.html">Power Management</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html">Sensor</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
-</ul>
-</li>
-<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#exported-headers">Exported Headers</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
-<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
-</ul>
-</li>
-</ul>
-</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/modules/index.html">HET API</a><ul><li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/hal.html">HAL API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/osal.html">OSAL API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/service.html">Service API</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/ui.html">UI API</a></li>
+</ul></li>
 <li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/examples.html">Integration Examples</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/examples.html#example-directory">Example Directory</a></li>
 </ul>
@@ -549,7 +497,7 @@
 
     <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
           <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
-          <a href="../index.html">HETOS Developer Guide</a>
+          <a href="../index.html">Genius SDK Development Manual</a>
       </nav>
 
       <div class="wy-nav-content">

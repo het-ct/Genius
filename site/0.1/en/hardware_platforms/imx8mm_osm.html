@@ -1,0 +1,1952 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="en" data-content_root="../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IMX8MM OSM Board &mdash; Genius SDK Development Manual</title>
+      <link rel="stylesheet" type="text/css" href="../../../en/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../en/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../en/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../en/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../en/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../en/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../en/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../_static/documentation_options.js?v=3e284ad2"></script>
+      <script src="../../../en/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../en/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../en/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../en/_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="MT8365 OSM Board" href="mt8365_osm.html" />
+    <link rel="prev" title="RK3566 OSM Board" href="rk3566_osm.html" />
+  <link rel="stylesheet" href="../../../_shared/genius.css">
+  <script src="../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../index.html" class="icon icon-home">
+            Genius SDK Development Manual
+              <img src="../../../en/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="Select chip"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="Select documentation version"><option value="2.0" data-href="../../../en/hardware_platforms/imx8mm_osm.html">v2.0</option><option value="0.1" data-href="../../en/hardware_platforms/imx8mm_osm.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Quick Start Guides</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../quick_start_guides/mt8365_evk.html">MT8365 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../quick_start_guides/rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../quick_start_guides/imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../get_started/environment_setup/index.html">Environment Setup</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html">Setup Build Environment (Linux)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">Host Requirements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">Recommended Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Example Android Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Example Linux Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">Validation Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html">Setup Tool Environment (Windows)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot and ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART Setup</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">Install a Serial Terminal Emulator</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../android/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/android_development.html">Android Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/android_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#boot-flow">Boot Flow</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">Boot Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">Power On</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#partition-layout">Partition Layout</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 Partition Layout</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/boot_architecture/avb/overview.html">AVB Overview</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta Image Layout</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#header">Header</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#authentication-data">Authentication Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#auxiliary-data">Auxiliary Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor Types</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#rsa-public-key">RSA Public Key</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#runtime-verification-sequence">Runtime Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#validation-notes">Validation Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../android/boot_architecture/avb/overview.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/kernel_development.html">Kernel Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/board_bring_up.html">Board Bring Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_bring_up/mt8365.html">MT8365 Board Bring Up</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_bring_up/rk3566.html">RK3566 Board Bring Up</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/modifying_board_assets.html#product-assets">Product Assets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/modifying_board_assets.html#validation">Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/display.html">Display</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/audio.html">Audio</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/camera.html">Camera</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/touch.html">Touch</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../android/board_porting_guide/wireless.html">Wireless</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/application_sdk/index.html">Android Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/application_sdk/index.html#planned-structure">Planned Structure</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../android/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../android/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../android/releases.html#android-images">Android Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../android/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../linux/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/linux_development.html">Linux Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/linux_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">Download the NXP Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">Add the HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">Download the MTK Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">Download the RK Buildroot Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot and Kernel Builds</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">Flashing</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/faq.html">FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#build">Build</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#runtime">Runtime</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#boot-flow">Boot Flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#image-layout">Image Layout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">Boot Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">Secure Storage</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">Firmware Signing Model</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/boot_architecture.html#update-strategy">Update Strategy</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/kernel_development.html">Kernel Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#kernel-configuration">Kernel Configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#device-tree">Device Tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/kernel_development.html#driver-validation">Driver Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/board_bring_up.html">Board Bring-Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_bring_up.html#bring-up-order">Bring-Up Order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_bring_up.html#required-evidence">Required Evidence</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/modifying_board_assets.html#build-the-modified-component">Build the Modified Component</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_porting_guide.html#porting-checklist">Porting Checklist</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/board_porting_guide.html#acceptance-criteria">Acceptance Criteria</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/application_sdk/index.html">HETOS Linux Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/hetosapi.html">SDK Overview</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/hetosapi.html#sdk-documentation-scope">SDK Documentation Scope</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/layout.html">SDK Package Structure</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/layout.html#packaging-principles">Packaging Principles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/sdk_headers_manifest.html">SDK Header Reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/modules/index.html">Module API Reference</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html">Backlight</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/camera.html">Camera</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/common.html">Common Types and Definitions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/communication.html">Communication</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html">Crypto</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html">Device Information</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/power.html">Power Management</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html">Sensor</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/application_sdk/examples.html">Integration Examples</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../linux/application_sdk/examples.html#example-directory">Example Directory</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../linux/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../linux/releases.html#linux-images">Linux Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../linux/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Hardware Platforms</span></p>
+<ul class="current">
+<li class="toctree-l1 current"><a class="reference internal" href="index.html">Hardware Platforms</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="rk3566_osm.html">RK3566 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="rk3566_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rk3566_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rk3566_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="rk3566_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#pwr-gnd-ctrl">PWR GND CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#ethernet">Ethernet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#display-common">Display Common</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#display-mipi-dsi">Display MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#display-mipi-csi">Display MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#display-edp">Display eDP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#display-lvds">Display LVDS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#reserved">Reserved</a></li>
+<li class="toctree-l4"><a class="reference internal" href="rk3566_osm.html#vendor-defined">Vendor Defined</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="rk3566_osm.html#bring-up-notes">Bring-Up Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">IMX8MM OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#osm-imx8mm-module-block-diagram">OSM-IMX8MM Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#lga662-ball-map">LGA662 Ball Map</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#pwr-gnd-ctrl">PWR GND  CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#ethernet">ETHERNET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-common">DISPLAY COMMON</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-mipi-dsi">DISPLAY MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#display-mipi-csi">DISPLAY MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#reserved">RESERVED</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#vendor-defined">VENDOR DEFINED</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="mt8365_osm.html">MT8365 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#related-evk-and-documents">Related EVK and Documents</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mt8365_osm.html#pin-definition">Pin Definition</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../tools/index.html">Tools</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../tools/index.html#tool-categories">Tool Categories</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support and License</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../support_license/index.html">Support and License</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../support_license/index.html#support-workflow">Support Workflow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../support_license/index.html#license">License</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../index.html">Genius SDK Development Manual</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="index.html">Hardware Platforms</a></li>
+    <li class="breadcrumb-item active">IMX8MM OSM Board</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="Select language" title="Select language">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>English</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../en/hardware_platforms/imx8mm_osm.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>English</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+    <a href="../../zh-cn/hardware_platforms/imx8mm_osm.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class=""
+       >
+      <span>简体中文</span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="imx8mm-osm-board">
+<h1>IMX8MM OSM Board<a class="headerlink" href="#imx8mm-osm-board" title="Link to this heading"></a></h1>
+<section id="product-overview">
+<h2>Product Overview<a class="headerlink" href="#product-overview" title="Link to this heading"></a></h2>
+<p>The OSM_IMX8MM is a compact core module designed around the SGeT OSM
+(Open Standard Modules) V1.1 specification. It is based on the NXP i.MX 8M
+Mini platform, using the MIMX8MM6CVTKZAA device. The module integrates a
+quad-core Arm Cortex-A53 application processor, a low-power Arm Cortex-M4
+microcontroller, and 3D/2D graphics processing capability.</p>
+<p>The standard configuration provides 2 GB LPDDR4 memory and 16 GB eMMC
+storage, with storage capacity scalable for product requirements. The module
+uses the OSM-L form factor, measures 45 mm x 45 mm, and exposes 662 LGA pins.
+The connectorless LGA package can be soldered directly onto a carrier board,
+helping product teams build compact and reliable embedded systems.</p>
+<p>The module can be paired with different carrier boards to support IoT, AIoT,
+industrial control, edge device, and embedded Linux product scenarios.</p>
+<table class="osm-board-table osm-board-photos docutils align-default">
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 50.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><a class="reference internal image-reference" href="../../../en/_images/docx_figure_03.png"><img alt="OSM IMX8MM module top side 3D rendering" src="../../../en/_images/docx_figure_03.png" style="width: 100%;" />
+</a>
+<p>Top-side 3D rendering</p>
+</td>
+<td><a class="reference internal image-reference" href="../../../en/_images/docx_figure_04.png"><img alt="OSM IMX8MM module bottom side 3D rendering" src="../../../en/_images/docx_figure_04.png" style="width: 100%;" />
+</a>
+<p>Bottom-side 3D rendering</p>
+</td>
+</tr>
+<tr class="row-even"><td><a class="reference internal image-reference" href="../../../en/_images/docx_figure_05.png"><img alt="OSM IMX8MM module physical sample" src="../../../en/_images/docx_figure_05.png" style="width: 100%;" />
+</a>
+<p>Physical sample</p>
+</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="technical-specifications">
+<h2>Technical Specifications<a class="headerlink" href="#technical-specifications" title="Link to this heading"></a></h2>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 8.0%" />
+<col style="width: 22.0%" />
+<col style="width: 22.0%" />
+<col style="width: 48.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>No.</p></th>
+<th class="head"><p>Item</p></th>
+<th class="head"><p>Sub Item</p></th>
+<th class="head"><p>Parameter</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>1</p></td>
+<td><p>Chipset</p></td>
+<td><p>Processor Platform</p></td>
+<td><p>NXP i.MX 8M Mini</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Processor</p></td>
+<td><p>CPU</p></td>
+<td><p>Quad-core Arm Cortex-A53, up to 1.8 GHz</p></td>
+</tr>
+<tr class="row-even"><td><p>2</p></td>
+<td><p>Processor</p></td>
+<td><p>MCU</p></td>
+<td><p>Low-power Arm Cortex-M4 microcontroller</p></td>
+</tr>
+<tr class="row-odd"><td><p>2</p></td>
+<td><p>Processor</p></td>
+<td><p>GPU</p></td>
+<td><p>GC Nano Ultra / GC320 3D and 2D graphics</p></td>
+</tr>
+<tr class="row-even"><td><p>3</p></td>
+<td><p>Memory and Storage</p></td>
+<td><p>RAM</p></td>
+<td><p>2 GB LPDDR4, up to 8 GB by project configuration</p></td>
+</tr>
+<tr class="row-odd"><td><p>3</p></td>
+<td><p>Memory and Storage</p></td>
+<td><p>Flash</p></td>
+<td><p>16 GB eMMC, up to 128 GB by project configuration</p></td>
+</tr>
+<tr class="row-even"><td><p>4</p></td>
+<td><p>Network Connectivity</p></td>
+<td><p>Ethernet</p></td>
+<td><p>RGMII 10/100/1000 Mbps</p></td>
+</tr>
+<tr class="row-odd"><td><p>4</p></td>
+<td><p>Network Connectivity</p></td>
+<td><p>Wireless</p></td>
+<td><p>Wi-Fi and Bluetooth expansion supported</p></td>
+</tr>
+<tr class="row-even"><td><p>5</p></td>
+<td><p>Display Output</p></td>
+<td><p>Display Interfaces</p></td>
+<td><p>MIPI display supported</p></td>
+</tr>
+<tr class="row-odd"><td><p>6</p></td>
+<td><p>Camera Input</p></td>
+<td><p>Camera Interfaces</p></td>
+<td><p>MIPI camera input supported</p></td>
+</tr>
+<tr class="row-even"><td><p>7</p></td>
+<td><p>USB</p></td>
+<td><p>USB Interfaces</p></td>
+<td><p>2 x USB 2.0 OTG</p></td>
+</tr>
+<tr class="row-odd"><td><p>8</p></td>
+<td><p>Expansion Interfaces</p></td>
+<td><p>Peripheral Interfaces</p></td>
+<td><p>GPIO x22, UART x4 including one debug port, I2C x3 including one camera bus, I2S x1, PWM x3 including one display PWM, SDIO x2, SPI x2, JTAG x1, and PCIe support. CAN and ADC are not supported on this module.</p></td>
+</tr>
+<tr class="row-even"><td><p>9</p></td>
+<td><p>Operating System</p></td>
+<td><p>Default Software Platform</p></td>
+<td><p>Yocto Linux</p></td>
+</tr>
+<tr class="row-odd"><td><p>10</p></td>
+<td><p>Certifications</p></td>
+<td><p>EMC and Safety</p></td>
+<td><p>CE and FCC</p></td>
+</tr>
+<tr class="row-even"><td><p>11</p></td>
+<td><p>Environmental Compliance</p></td>
+<td><p>Restricted Substances</p></td>
+<td><p>RoHS</p></td>
+</tr>
+<tr class="row-odd"><td><p>12</p></td>
+<td><p>Power</p></td>
+<td><p>Rated Input Voltage</p></td>
+<td><p>5 V DC</p></td>
+</tr>
+<tr class="row-even"><td><p>13</p></td>
+<td><p>Power</p></td>
+<td><p>Rated Power</p></td>
+<td><p>TBD</p></td>
+</tr>
+<tr class="row-odd"><td><p>14</p></td>
+<td><p>Environmental Conditions</p></td>
+<td><p>Operating Temperature</p></td>
+<td><p>0 degC to 60 degC</p></td>
+</tr>
+<tr class="row-even"><td><p>14</p></td>
+<td><p>Environmental Conditions</p></td>
+<td><p>Storage Temperature</p></td>
+<td><p>-20 degC to 70 degC</p></td>
+</tr>
+<tr class="row-odd"><td><p>14</p></td>
+<td><p>Environmental Conditions</p></td>
+<td><p>Operating Humidity</p></td>
+<td><p>5% to 85% RH, non-condensing</p></td>
+</tr>
+<tr class="row-even"><td><p>15</p></td>
+<td><p>Mechanical</p></td>
+<td><p>Dimensions</p></td>
+<td><p>45.0 x 45.0 x 1.5 mm without shield cover; 45.0 x 45.0 x 4.0 mm with shield cover; tolerance +/-0.2 mm</p></td>
+</tr>
+<tr class="row-odd"><td><p>16</p></td>
+<td><p>Mechanical</p></td>
+<td><p>Package</p></td>
+<td><p>LGA 662</p></td>
+</tr>
+<tr class="row-even"><td><p>17</p></td>
+<td><p>Mechanical</p></td>
+<td><p>Weight</p></td>
+<td><p>TBD</p></td>
+</tr>
+<tr class="row-odd"><td><p>18</p></td>
+<td><p>Packaging</p></td>
+<td><p>Delivery Format</p></td>
+<td><p>Tape and reel or tray</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="document-figures">
+<h2>Document Figures<a class="headerlink" href="#document-figures" title="Link to this heading"></a></h2>
+<p>The following diagrams provide a customer-facing view of the IMX8MM OSM
+module architecture, pin layout, and mechanical footprint. They are intended
+to support platform evaluation, carrier-board design, and early product
+integration planning.</p>
+<section id="module-outline-and-footprint-overview">
+<h3>Module Outline and Footprint Overview<a class="headerlink" href="#module-outline-and-footprint-overview" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../en/_images/docx_figure_01.png"><img alt="OSM IMX8MM module outline and footprint overview" src="../../../en/_images/docx_figure_01.png" style="width: 80%;" />
+</a>
+</section>
+<section id="osm-l-mechanical-dimensions">
+<h3>OSM-L Mechanical Dimensions<a class="headerlink" href="#osm-l-mechanical-dimensions" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../en/_images/docx_figure_02.png"><img alt="OSM-L 45 mm mechanical dimensions and footprint" src="../../../en/_images/docx_figure_02.png" style="width: 80%;" />
+</a>
+</section>
+<section id="i-mx-8m-mini-functional-block-diagram">
+<h3>i.MX 8M Mini Functional Block Diagram<a class="headerlink" href="#i-mx-8m-mini-functional-block-diagram" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../en/_images/docx_figure_07.png"><img alt="i.MX 8M Mini functional block diagram" src="../../../en/_images/docx_figure_07.png" style="width: 80%;" />
+</a>
+</section>
+<section id="osm-imx8mm-module-block-diagram">
+<h3>OSM-IMX8MM Module Block Diagram<a class="headerlink" href="#osm-imx8mm-module-block-diagram" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../en/_images/docx_figure_08.png"><img alt="OSM IMX8MM module block diagram" src="../../../en/_images/docx_figure_08.png" style="width: 80%;" />
+</a>
+</section>
+<section id="lga662-ball-map">
+<h3>LGA662 Ball Map<a class="headerlink" href="#lga662-ball-map" title="Link to this heading"></a></h3>
+<a class="reference internal image-reference" href="../../../en/_images/docx_figure_09.png"><img alt="OSM IMX8MM LGA662 ball map" src="../../../en/_images/docx_figure_09.png" style="width: 80%;" />
+</a>
+</section>
+</section>
+<section id="pin-definition">
+<h2>Pin Definition<a class="headerlink" href="#pin-definition" title="Link to this heading"></a></h2>
+<p>The following tables summarize the OSM standard pin name, OSM ball designator,
+and IMX8MM signal definition for carrier-board design.</p>
+<section id="pwr-gnd-ctrl">
+<h3>PWR GND  CTRL<a class="headerlink" href="#pwr-gnd-ctrl" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>VCC_IN_5V</p></td>
+<td><p>Y17,Y8,Y9,Y10,Y11,AE4,AF4,AG4,AH3, AH4,AJ3,AJ4,AK4,Y25,Y26,Y27,Y28</p></td>
+<td><p>VCC5V0_SYS</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_IN_3V3</p></td>
+<td><p>Y19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>GND</p></td>
+<td><p>D18,E15,E21,F16,F20,J16,J20,L18, M16,M20,P18,R16,R20,V16,V20,Y18, AA14,AA19,AA17,AA22,AB15,AB21,A4, A7,A10,B2,B5,B8,B9,C11,D1, D5,D8,E2,H2,H4,L2,L4,P2,P4,R1, U2,U4,V1,AA1,AA4,AA7,AA8,AA10, AA11,AB3,AB6,AB9,AC4,AC7,AC10, W3,Y2,A26,A29,A32,B27,B28,B30,D34, F33,F35,G34,H32,J33,J35,K34, AA25,AA26,AA27,AA28,AA32, AB28,AB31,AB34,AC27,AC30, AC33,W34,B33,C25,C32,C35, D28,AE2,AE34,AF35,AG3,AH2, AH34,AJ35,AK3,AL2,AL34,AM13, AM16,AM19,AM22,AM35,AN3, AN6,AN9,AN11,AN15,AN18,AN21, AN33,AP2,AP5,AP8,AP13,AP16,AP19, AP22,AP25,AP28,AP31,AP34,AR14, AR17,AR20,AR26,AR29,AR32, M35,N34,T34,</p></td>
+<td><p>GND</p></td>
+</tr>
+<tr class="row-odd"><td><p>V_BAT</p></td>
+<td><p>AB18,AA18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_2_TEST</p></td>
+<td><p>M19</p></td>
+<td><p>NVCC_1V8</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_3_TEST</p></td>
+<td><p>Y16</p></td>
+<td><p>VDD_ARM_0V9</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_4_TEST</p></td>
+<td><p>Y20</p></td>
+<td><p>VDDA_1V8</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_5_TEST</p></td>
+<td><p>Y3</p></td>
+<td><p>NVCC_3V3</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_6_TEST</p></td>
+<td><p>C5</p></td>
+<td><p>NVCC_DRAM_1V1</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_7_TEST</p></td>
+<td><p>AA33</p></td>
+<td><p>VDD_SOC_0V8</p></td>
+</tr>
+<tr class="row-even"><td><p>VCC_8_TEST</p></td>
+<td><p>B29</p></td>
+<td><p>VDD_DRAM&amp;PU_0V9</p></td>
+</tr>
+<tr class="row-odd"><td><p>VCC_OUT_IO</p></td>
+<td><p>U18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>RTC_PWR</p></td>
+<td><p>W17</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWR_BTN#</p></td>
+<td><p>AA9</p></td>
+<td><p>IMX8M_ONOFF</p></td>
+</tr>
+<tr class="row-even"><td><p>SYS_RST#</p></td>
+<td><p>U17</p></td>
+<td><p>SYSRSTB_CPU</p></td>
+</tr>
+<tr class="row-odd"><td><p>CARRIER_PWR_EN</p></td>
+<td><p>V17</p></td>
+<td><p>CARRIER_PWR_EN</p></td>
+</tr>
+<tr class="row-even"><td><p>BOOT_SEL0#</p></td>
+<td><p>U19</p></td>
+<td><p>BOOT_SEL(eMMC/SD)</p></td>
+</tr>
+<tr class="row-odd"><td><p>BOOT_SEL1#</p></td>
+<td><p>R18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>FORCE_RECOVERY#</p></td>
+<td><p>T17</p></td>
+<td><p>To Download mode</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="jtag">
+<h3>JTAG<a class="headerlink" href="#jtag" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>JTAG_TCK(SWCLK)</p></td>
+<td><p>N17</p></td>
+<td><p>JTAG_TCK</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_TMS(SWDIO)</p></td>
+<td><p>N19</p></td>
+<td><p>JTAG_TMS</p></td>
+</tr>
+<tr class="row-even"><td><p>JTAG_TDI</p></td>
+<td><p>P17</p></td>
+<td><p>JTAG_TDI</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_RTCK</p></td>
+<td><p>P19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>TEST_GENERIC</p></td>
+<td><p>C18</p></td>
+<td><p>TEST_MODE</p></td>
+</tr>
+<tr class="row-odd"><td><p>JTAG_TDO(SWO)</p></td>
+<td><p>R17</p></td>
+<td><p>JTAG_TDO</p></td>
+</tr>
+<tr class="row-even"><td><p>JTAG_nTRST</p></td>
+<td><p>R19</p></td>
+<td><p>JTAG_nTRST</p></td>
+</tr>
+<tr class="row-odd"><td><p>DEBUG_EN</p></td>
+<td><p>AC18</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="pwm">
+<h3>PWM<a class="headerlink" href="#pwm" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PWM_1</p></td>
+<td><p>F18</p></td>
+<td><p>PWM_1</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWM_2</p></td>
+<td><p>G18</p></td>
+<td><p>PWM_2</p></td>
+</tr>
+<tr class="row-even"><td><p>PWM_3</p></td>
+<td><p>H18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PWM_4</p></td>
+<td><p>J18</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>PWM_5</p></td>
+<td><p>K18</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="uart">
+<h3>UART<a class="headerlink" href="#uart" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>UART_A_RX</p></td>
+<td><p>A14</p></td>
+<td><p>UART1_RX</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_A_TX</p></td>
+<td><p>B13</p></td>
+<td><p>UART1_TX</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_A_RTS</p></td>
+<td><p>C13</p></td>
+<td><p>UART1_RTS</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_A_CTS</p></td>
+<td><p>C14</p></td>
+<td><p>UART1_CTS</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_B_RX</p></td>
+<td><p>D14</p></td>
+<td><p>UART3_RX</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_B_TX</p></td>
+<td><p>D13</p></td>
+<td><p>UART3_TX</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_B_RTS</p></td>
+<td><p>D15</p></td>
+<td><p>UART3_RTS</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_B_CTS</p></td>
+<td><p>D16</p></td>
+<td><p>UART3_CTS</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_C_RX</p></td>
+<td><p>A22</p></td>
+<td><p>UART4_RX</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_C_TX</p></td>
+<td><p>B23</p></td>
+<td><p>UART4_TX</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_D_RX</p></td>
+<td><p>C22</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_D_TX</p></td>
+<td><p>C23</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>UART_CON_RX</p></td>
+<td><p>D22</p></td>
+<td><p>UART2_RX</p></td>
+</tr>
+<tr class="row-odd"><td><p>UART_CON_TX</p></td>
+<td><p>D23</p></td>
+<td><p>UART2_TX</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="ethernet">
+<h3>ETHERNET<a class="headerlink" href="#ethernet" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_CRS</p></td>
+<td><p>E16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_COL</p></td>
+<td><p>F15</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_TXD0</p></td>
+<td><p>H15</p></td>
+<td><p>ENET_TD0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_TXD1</p></td>
+<td><p>G15</p></td>
+<td><p>ENET_TD1</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_TXD2</p></td>
+<td><p>H16</p></td>
+<td><p>ENET_TD2</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_TXD3</p></td>
+<td><p>G16</p></td>
+<td><p>ENET_TD3</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_TX_EN(_ER)</p></td>
+<td><p>K16</p></td>
+<td><p>ENET_TX_CTL</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_TX_CLK</p></td>
+<td><p>J15</p></td>
+<td><p>ENET_TXC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(S)(R)(G)MII_RXD0</p></td>
+<td><p>K15</p></td>
+<td><p>ENET_RD0</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(S)(R)(G)MII_RXD1</p></td>
+<td><p>L15</p></td>
+<td><p>ENET_RD1</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RXD2</p></td>
+<td><p>N15</p></td>
+<td><p>ENET_RD2</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_RXD3</p></td>
+<td><p>P15</p></td>
+<td><p>ENET_RD3</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RX_ER</p></td>
+<td><p>L16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_(R)(G)MII_RX_DV(_ER)</p></td>
+<td><p>M15</p></td>
+<td><p>ENET_RX_CTL</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_A_(R)(G)MII_RX_CLK</p></td>
+<td><p>R15</p></td>
+<td><p>ENET_RXC</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_A_SDP</p></td>
+<td><p>N16</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_MDIO</p></td>
+<td><p>T15</p></td>
+<td><p>ENET_MDIO</p></td>
+</tr>
+<tr class="row-odd"><td><p>ETH_MDC</p></td>
+<td><p>T16</p></td>
+<td><p>ENET_MDC</p></td>
+</tr>
+<tr class="row-even"><td><p>ETH_IOPWR</p></td>
+<td><p>M17</p></td>
+<td><p>NVCC_ENET</p></td>
+</tr>
+<tr class="row-odd"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="pcie">
+<h3>PCIE<a class="headerlink" href="#pcie" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PCIe_A_HSI0_P</p></td>
+<td><p>AB1</p></td>
+<td><p>PCIE_RXP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_HSI0_N</p></td>
+<td><p>AB2</p></td>
+<td><p>PCIE_RXN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_A_HSO0_P</p></td>
+<td><p>AC2</p></td>
+<td><p>PCIE_TXP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_HSO0_N</p></td>
+<td><p>AC3</p></td>
+<td><p>PCIE_TXN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_CLKREQ#</p></td>
+<td><p>W2</p></td>
+<td><p>SAI2_RXD (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_A_PERST#</p></td>
+<td><p>V2</p></td>
+<td><p>SAI2_RXFS (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_REFCLK_P</p></td>
+<td><p>W1</p></td>
+<td><p>PCIE_CLKP</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_REFCLK_N</p></td>
+<td><p>Y1</p></td>
+<td><p>PCIE_CLKN</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_WAKE#</p></td>
+<td><p>T2</p></td>
+<td><p>SAI2_TXD (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_SMDAT</p></td>
+<td><p>U1</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>PCIe_SMCLK</p></td>
+<td><p>T1</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>PCIe_SM_ALERT#</p></td>
+<td><p>R2</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gpio">
+<h3>GPIO<a class="headerlink" href="#gpio" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>GPIO_A_0</p></td>
+<td><p>D17</p></td>
+<td><p>GPIO1_IO05</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_1</p></td>
+<td><p>E17</p></td>
+<td><p>SD1_RST (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_2</p></td>
+<td><p>F17</p></td>
+<td><p>SD1_D7 (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_3</p></td>
+<td><p>G17</p></td>
+<td><p>SD1_D4 (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_4</p></td>
+<td><p>H17</p></td>
+<td><p>SD1_D5 (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_5</p></td>
+<td><p>J17</p></td>
+<td><p>SD1_D6 (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_0</p></td>
+<td><p>D19</p></td>
+<td><p>SD1_STRB (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_1</p></td>
+<td><p>E19</p></td>
+<td><p>SAI2_RXC (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_2</p></td>
+<td><p>F19</p></td>
+<td><p>GPIO1_IO10 (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_3</p></td>
+<td><p>G19</p></td>
+<td><p>SAI2_TXC (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_4</p></td>
+<td><p>H19</p></td>
+<td><p>SAI2_TXFS (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_5</p></td>
+<td><p>J19</p></td>
+<td><p>SAI2_MCLK (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_B_6</p></td>
+<td><p>K19</p></td>
+<td><p>SAI5_RXD3 (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_B_7</p></td>
+<td><p>L19</p></td>
+<td><p>GPIO1_IO07 (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_C_0</p></td>
+<td><p>D3</p></td>
+<td><p>SAI5_MCLK (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_C_1</p></td>
+<td><p>D4</p></td>
+<td><p>SAI5_RXFS (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_C_2</p></td>
+<td><p>E3</p></td>
+<td><p>SAI5_RXC (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_C_3</p></td>
+<td><p>E4</p></td>
+<td><p>SAI5_RXD0 (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_D_0</p></td>
+<td><p>U32</p></td>
+<td><p>SAI1_RXFS (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_D_1</p></td>
+<td><p>U33</p></td>
+<td><p>SAI1_RXC (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sdio">
+<h3>SDIO<a class="headerlink" href="#sdio" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SDIO_A_CLK</p></td>
+<td><p>F21</p></td>
+<td><p>SD2_CLK</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_CMD</p></td>
+<td><p>E20</p></td>
+<td><p>SD2_CMD</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_D0</p></td>
+<td><p>G20</p></td>
+<td><p>SD2_DATA0</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_D1</p></td>
+<td><p>G21</p></td>
+<td><p>SD2_DATA1</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_D2</p></td>
+<td><p>H20</p></td>
+<td><p>SD2_DATA2</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_D3</p></td>
+<td><p>H21</p></td>
+<td><p>SD2_DATA3</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_CD#</p></td>
+<td><p>J21</p></td>
+<td><p>SD2_nCD</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_WP</p></td>
+<td><p>D20</p></td>
+<td><p>SD2_WP</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_A_PWR_EN</p></td>
+<td><p>D21</p></td>
+<td><p>SD2_nRST</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_A_IOPWR</p></td>
+<td><p>C20</p></td>
+<td><p>NVCC_SD2</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_CLK</p></td>
+<td><p>K20</p></td>
+<td><p>SD1_CLK</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_CMD</p></td>
+<td><p>K21</p></td>
+<td><p>SD1_CMD</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D0</p></td>
+<td><p>L20</p></td>
+<td><p>SD1_DATA0</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D1</p></td>
+<td><p>L21</p></td>
+<td><p>SD1_DATA1</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D2</p></td>
+<td><p>M21</p></td>
+<td><p>SD1_DATA2</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D3</p></td>
+<td><p>N20</p></td>
+<td><p>SD1_DATA3</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D4</p></td>
+<td><p>N21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D5</p></td>
+<td><p>P20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_D6</p></td>
+<td><p>P21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_D7</p></td>
+<td><p>R21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_CD#</p></td>
+<td><p>T21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_WP</p></td>
+<td><p>U20</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SDIO_B_PWR_EN</p></td>
+<td><p>U21</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SDIO_B_IOPWR</p></td>
+<td><p>T20</p></td>
+<td><p>NVCC_1V8</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="spi">
+<h3>SPI<a class="headerlink" href="#spi" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>SPI_A_SCK</p></td>
+<td><p>U16</p></td>
+<td><p>SPI_A_SCK</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_SDI_(IO0)</p></td>
+<td><p>U15</p></td>
+<td><p>SPI_A_IO0</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_A_SDO_(IO1)</p></td>
+<td><p>V15</p></td>
+<td><p>SPI_A_IO1</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_/WP_(IO2)</p></td>
+<td><p>W16</p></td>
+<td><p>SPI_A_IO2</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_A_/HOLD_(IO3)</p></td>
+<td><p>W15</p></td>
+<td><p>SPI_A_IO3</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_A_CS0#</p></td>
+<td><p>Y15</p></td>
+<td><p>SPI_A_CS0#</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_A_6</p></td>
+<td><p>K17</p></td>
+<td><p>GPIO1_IO09</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_B_SCK</p></td>
+<td><p>Y21</p></td>
+<td><p>ECSPI2_SCLK</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_B_SDI</p></td>
+<td><p>Y22</p></td>
+<td><p>ECSPI2_MISO</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_B_SDO</p></td>
+<td><p>Y23</p></td>
+<td><p>ECSPI2_MOSI</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_B_CS0#</p></td>
+<td><p>AA23</p></td>
+<td><p>ECSPI2_SS0</p></td>
+</tr>
+<tr class="row-odd"><td><p>GPIO_A_7</p></td>
+<td><p>L17</p></td>
+<td><p>GPIO1_IO08</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_C_SCK</p></td>
+<td><p>D29</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_C_SDI</p></td>
+<td><p>C29</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>SPI_C_SDO</p></td>
+<td><p>D30</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>SPI_C_CS0#</p></td>
+<td><p>C30</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>GPIO_D_7</p></td>
+<td><p>Y33</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="i2c">
+<h3>I2C<a class="headerlink" href="#i2c" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I2C_A_SCL</p></td>
+<td><p>AA15</p></td>
+<td><p>I2C2_SCL</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_A_SDA</p></td>
+<td><p>AA16</p></td>
+<td><p>I2C2_SDA</p></td>
+</tr>
+<tr class="row-even"><td><p>I2C_B_SCL</p></td>
+<td><p>AA20</p></td>
+<td><p>I2C4_SCL</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_B_SDA</p></td>
+<td><p>AA21</p></td>
+<td><p>I2C4_SDA</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="i2s">
+<h3>I2S<a class="headerlink" href="#i2s" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>I2S_A_DATA_IN</p></td>
+<td><p>V21</p></td>
+<td><p>SAI3_RXD(I2S_DIN)</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_A_DATA_OUT</p></td>
+<td><p>W21</p></td>
+<td><p>SAI3_TXD(I2S_DOUT)</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_B_DATA_IN</p></td>
+<td><p>V19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_B_DATA_OUT</p></td>
+<td><p>W19</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_MCLK</p></td>
+<td><p>V18</p></td>
+<td><p>SAI3_MCLK</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2S_LRCLK</p></td>
+<td><p>W18</p></td>
+<td><p>SAI3_TXFS (I2S_LRCLK)</p></td>
+</tr>
+<tr class="row-even"><td><p>I2S_BITCLK</p></td>
+<td><p>W20</p></td>
+<td><p>SAI3_TXC (I2S_BITCLK)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="usb">
+<h3>USB<a class="headerlink" href="#usb" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>USB_A_D_N</p></td>
+<td><p>AB13</p></td>
+<td><p>USB1_DN</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_D_P</p></td>
+<td><p>AC14</p></td>
+<td><p>USB1_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_A_ID</p></td>
+<td><p>AB14</p></td>
+<td><p>USB1_ID</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_OC#</p></td>
+<td><p>AC15</p></td>
+<td><p>GPIO1_IO13</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_A_VBUS</p></td>
+<td><p>AB16</p></td>
+<td><p>USB1_VBUS</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_A_EN</p></td>
+<td><p>AC16</p></td>
+<td><p>GPIO1_IO12</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_D_N</p></td>
+<td><p>AB23</p></td>
+<td><p>USB2_DN</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_D_P</p></td>
+<td><p>AC22</p></td>
+<td><p>USB2_DP</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_ID</p></td>
+<td><p>AB22</p></td>
+<td><p>USB2_ID</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_OC#</p></td>
+<td><p>AC21</p></td>
+<td><p>GPIO1_IO15</p></td>
+</tr>
+<tr class="row-even"><td><p>USB_B_VBUS</p></td>
+<td><p>AB20</p></td>
+<td><p>USB2_VBUS</p></td>
+</tr>
+<tr class="row-odd"><td><p>USB_B_EN</p></td>
+<td><p>AC20</p></td>
+<td><p>GPIO1_IO01</p></td>
+</tr>
+<tr class="row-even"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-common">
+<h3>DISPLAY COMMON<a class="headerlink" href="#display-common" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DISP_VDD_EN / GPIO_C_4</p></td>
+<td><p>F3</p></td>
+<td><p>SAI5_RXD1 (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>DISP_BL_EN / GPIO_C_5</p></td>
+<td><p>F4</p></td>
+<td><p>SAI5_RXD2 (GPIO)</p></td>
+</tr>
+<tr class="row-even"><td><p>DISP_BL_PWM / PWM_0</p></td>
+<td><p>E18</p></td>
+<td><p>SPDIF_RX (PWM)</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-mipi-dsi">
+<h3>DISPLAY MIPI DSI<a class="headerlink" href="#display-mipi-dsi" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>DSI_DATA0_N</p></td>
+<td><p>AB11</p></td>
+<td><p>DSI_DATA0_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA0_P</p></td>
+<td><p>AB10</p></td>
+<td><p>DSI_DATA0_P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA1_N</p></td>
+<td><p>AC9</p></td>
+<td><p>DSI_DATA1_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA1_P</p></td>
+<td><p>AC8</p></td>
+<td><p>DSI_DATA1_P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA2_N</p></td>
+<td><p>AC6</p></td>
+<td><p>DSI_DATA2_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA2_P</p></td>
+<td><p>AC5</p></td>
+<td><p>DSI_DATA2_P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_DATA3_N</p></td>
+<td><p>AB5</p></td>
+<td><p>DSI_DATA3_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_DATA3_P</p></td>
+<td><p>AB4</p></td>
+<td><p>DSI_DATA3_P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_CLOCK_N</p></td>
+<td><p>AB8</p></td>
+<td><p>DSI_CLOCK_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>DSI_CLOCK_P</p></td>
+<td><p>AB7</p></td>
+<td><p>DSI_CLOCK_P</p></td>
+</tr>
+<tr class="row-even"><td><p>DSI_TE</p></td>
+<td><p>AA3</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="display-mipi-csi">
+<h3>DISPLAY MIPI CSI<a class="headerlink" href="#display-mipi-csi" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>CSI_DATA0_N</p></td>
+<td><p>C1</p></td>
+<td><p>CSI_DATA0_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA0_P</p></td>
+<td><p>B1</p></td>
+<td><p>CSI_DATA0_P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA1_N</p></td>
+<td><p>A2</p></td>
+<td><p>CSI_DATA1_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA1_P</p></td>
+<td><p>A3</p></td>
+<td><p>CSI_DATA1_P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA2_N</p></td>
+<td><p>A5</p></td>
+<td><p>CSI_DATA2_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA2_P</p></td>
+<td><p>A6</p></td>
+<td><p>CSI_DATA2_P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_DATA3_N</p></td>
+<td><p>B6</p></td>
+<td><p>CSI_DATA3_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_DATA3_P</p></td>
+<td><p>B7</p></td>
+<td><p>CSI_DATA3_P</p></td>
+</tr>
+<tr class="row-even"><td><p>CSI_CLOCK_N</p></td>
+<td><p>B3</p></td>
+<td><p>CSI_CLOCK_N</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSI_CLOCK_P</p></td>
+<td><p>B4</p></td>
+<td><p>CSI_CLOCK_P</p></td>
+</tr>
+<tr class="row-even"><td><p>CAM_MCK</p></td>
+<td><p>C2</p></td>
+<td><p>GPIO1_IO14(CAM_MCK)</p></td>
+</tr>
+<tr class="row-odd"><td><p>I2C_CAM_SDA/ CSI_TX_N</p></td>
+<td><p>C3</p></td>
+<td><p>I2C3_SDA</p></td>
+</tr>
+<tr class="row-even"><td><p>I2C_CAM_SCL / CSI_TX_P</p></td>
+<td><p>C4</p></td>
+<td><p>I2C3_SCL</p></td>
+</tr>
+<tr class="row-odd"><td><p>CAM_PWR / GPIO_C_6</p></td>
+<td><p>G3</p></td>
+<td><p>GPIO1_IO11</p></td>
+</tr>
+<tr class="row-even"><td><p>CAM_RST# / GPIO_C_7</p></td>
+<td><p>G4</p></td>
+<td><p>GPIO1_IO06</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="reserved">
+<h3>RESERVED<a class="headerlink" href="#reserved" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>RESERVED</p></td>
+<td><p>T18</p></td>
+<td><p>NAND_RDY (GPIO)</p></td>
+</tr>
+<tr class="row-odd"><td><p>RESERVED</p></td>
+<td><p>T19</p></td>
+<td><p>GPIO1_IO00</p></td>
+</tr>
+<tr class="row-even"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="vendor-defined">
+<h3>VENDOR DEFINED<a class="headerlink" href="#vendor-defined" title="Link to this heading"></a></h3>
+<table class="osm-board-table docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 35.0%" />
+<col style="width: 35.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Pin Name (OSM Standard)</p></th>
+<th class="head"><p>Pin Designator (OSM Standard)</p></th>
+<th class="head"><p>Pin Definition (OSM_IMX8MM)</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>NC</p></td>
+<td><p>NC</p></td>
+<td><p>NC</p></td>
+</tr>
+<tr class="row-odd"><td><p>Others</p></td>
+<td><p>Others</p></td>
+<td><p>NC</p></td>
+</tr>
+</tbody>
+</table>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="rk3566_osm.html" class="btn btn-neutral float-left" title="RK3566 OSM Board" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="mt8365_osm.html" class="btn btn-neutral float-right" title="MT8365 OSM Board" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

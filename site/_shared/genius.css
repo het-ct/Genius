@@ -1,0 +1,62 @@
+/* Navigation shared by the current and archived manuals. */
+html[data-chip="rk3562"] [data-kit]:not([data-kit="rk3562"]),
+html[data-chip="rk3566"] [data-kit]:not([data-kit="rk3566"]),
+html[data-chip="mt8365"] [data-kit]:not([data-kit="mt8365"]),
+html[data-chip="imx8mm"] [data-kit]:not([data-kit="imx8mm"]) {display:none!important}
+.wy-side-nav-search,.wy-nav-top {background:linear-gradient(135deg,#056044,#087f5b)}
+.wy-side-nav-search > a {font-size:16px}
+.wy-side-nav-search a img.logo {margin:8px auto 5px}
+.sdk-doc-selectors {display:flex;gap:7px;margin:4px 0 12px}
+.sdk-navigation-select {position:relative;display:flex;align-items:center;flex:1 1 0;min-width:0;color:#23689b;background:#fff;border:1px solid #ccd6dc;border-radius:5px}
+.sdk-navigation-select .fa {position:absolute;left:10px;pointer-events:none}
+.sdk-navigation-select select {background:transparent;color:inherit;cursor:pointer;border:0;padding:0 2px 0 29px;width:100%;height:32px;min-width:0;font-size:13px}
+.sdk-navigation-select select:focus-visible {outline:2px solid #fed766;outline-offset:2px}
+.wy-menu-vertical li.current>a {border-right:3px solid #087f5b}
+.wy-menu-vertical li.toctree-l4 a {overflow-wrap:anywhere}
+.rst-content .genius-api h1,.rst-content .genius-home h1 {border-bottom:3px solid #087f5b;padding-bottom:12px}
+.rst-content .genius-api h2 {color:#056044;margin-top:1.4em;overflow-wrap:anywhere}
+.rst-content .genius-api .api-list {margin:0 0 24px;padding:0;list-style:none;border-top:1px solid #dce5e4}
+.rst-content .genius-api .api-list li {margin:0;list-style:none;border-bottom:1px solid #dce5e4}
+.rst-content .genius-api .api-list a {display:grid;grid-template-columns:minmax(170px,30%) 1fr;gap:10px;padding:12px 8px;line-height:1.55}
+.rst-content .genius-api .api-list a:hover {background:#eff8f5}
+.rst-content .genius-api .api-list span {color:#394953;overflow-wrap:anywhere}
+.rst-content .genius-api .api-note {background:#eff8f5;border-left:4px solid #087f5b;padding:13px 16px;margin:16px 0 22px}
+.rst-content .genius-api .api-fn {border-top:1px solid #d6e1e0;padding:18px 0 14px;scroll-margin-top:16px}
+.rst-content .genius-api .api-fn h2 {font-size:18px;margin:0 0 10px;font-family:Consolas,monospace}
+.rst-content .genius-api .api-fn p,.rst-content .genius-api .api-fn ul {margin:8px 0 12px}
+.rst-content .genius-api .api-fn pre,.rst-content .genius-api pre {white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.65 Consolas,monospace;color:#23394a;background:#f4f7f8;border:1px solid #dde5e8;padding:13px;margin:12px 0}
+.rst-content .genius-api .api-fn:target {background:#f4faf7}
+.rst-content .genius-api .fn-list {columns:2;column-gap:25px}
+.rst-content .genius-api .fn-list li {overflow-wrap:anywhere;break-inside:avoid}
+.rst-content .genius-api code {white-space:normal;overflow-wrap:anywhere}
+@media(max-width:768px){
+  .rst-content .genius-api .api-list a {grid-template-columns:1fr;gap:3px}
+  .rst-content .genius-api .fn-list {columns:1}
+  .rst-content .genius-api .api-fn {scroll-margin-top:65px}
+  .rst-content .genius-api .api-fn pre {font-size:13px}
+}
+
+.rst-content .genius-api pre code {
+  display:block;
+  font:inherit;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  color:inherit;
+  border:none;
+  padding:0;
+  background:none;
+}
+
+/* Keep the chip and version controls visible when the theme scrolls to a guide. */
+html:has(.genius-guide) .wy-menu li.current > a,
+.wy-menu li.current[data-kit] > a {scroll-margin-top:min(450px,55vh)}
+.rst-content .genius-guide figure {margin:18px auto 24px;text-align:center}
+.rst-content .genius-guide img {max-width:100%;height:auto}
+.rst-content .genius-guide figcaption {font-size:14px;color:#516661;margin-top:6px;line-height:1.6}
+.rst-content .genius-guide section {scroll-margin-top:65px}
+.rst-content .genius-guide details {margin:0 0 24px}
+.rst-content .genius-guide summary {cursor:pointer;color:#056044;font-weight:600}
+.rst-content .genius-guide ol li {margin-bottom:12px;line-height:1.75}
+.rst-content .kit-spec {width:100%;margin-bottom:16px;line-height:1.6}
+.rst-content .kit-spec th,.rst-content .kit-spec td {padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #dce5e4}
+.rst-content .kit-spec th {background:#eff8f5;width:24%;color:#056044}

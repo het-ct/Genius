@@ -1,0 +1,1649 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="zh-CN" data-content_root="../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>传感器 &mdash; Genius SDK开发手册</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../zh-cn/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../zh-cn/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../_static/documentation_options.js?v=6878f8f7"></script>
+      <script src="../../../../../zh-cn/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../zh-cn/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../zh-cn/_static/translations.js?v=beaddf03"></script>
+      <script src="../../../../../zh-cn/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../zh-cn/_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../../genindex.html" />
+    <link rel="search" title="搜索" href="../../../search.html" />
+    <link rel="next" title="WLAN" href="wlan.html" />
+    <link rel="prev" title="电源管理" href="power.html" />
+  <link rel="stylesheet" href="../../../../../_shared/genius.css">
+  <script src="../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../index.html" class="icon icon-home">
+            Genius SDK开发手册
+              <img src="../../../../../zh-cn/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../../../zh-cn/linux/application_sdk/modules/sensor.html">v2.0</option><option value="0.1" data-href="../../../../zh-cn/linux/application_sdk/modules/sensor.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">环境配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">建议准备事项</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Android 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Linux 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">验证检查清单</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html">配置工具环境（Windows）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot 和 ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART 配置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">安装串口终端模拟器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#delivery-model">交付模式</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/android_development.html">Android 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/android_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#boot-flow">启动流程</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">启动顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">上电</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux 内核</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#partition-layout">分区布局</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 分区布局</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html">AVB 概述</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta 镜像布局</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#header">头部</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#authentication-data">认证数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#auxiliary-data">辅助数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor 类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#rsa-public-key">RSA 公钥</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#runtime-verification-sequence">运行时验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#validation-notes">验证说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/kernel_development.html">内核开发</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/mt8365.html">MT8365 板级适配</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/rk3566.html">RK3566 板级适配</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#product-assets">产品资源</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#validation">验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/display.html">显示</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/audio.html">音频</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/camera.html">摄像头</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/touch.html">触摸</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/wireless.html">无线连接</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/application_sdk/index.html">Android 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/application_sdk/index.html#planned-structure">规划结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#android-images">Android 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#delivery-model">传递模型</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux_development.html">Linux 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">下载 NXP Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">添加 HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">下载 MTK Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">下载 RK Buildroot 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot 和内核构建</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">烧录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../faq.html">常见问题</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#build">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#runtime">运行时</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#boot-flow">启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#image-layout">镜像布局</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">启动链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">安全存储</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">固件签名模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#update-strategy">更新策略</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../kernel_development.html">内核开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#kernel-configuration">内核配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#device-tree">设备树</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#driver-validation">驱动验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#bring-up-order">板级适配顺序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#required-evidence">所需证据</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#build-the-modified-component">构建修改后的组件</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#porting-checklist">移植检查清单</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#acceptance-criteria">验收标准</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">HETOS Linux 应用 SDK</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../hetosapi.html">SDK 概述</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../hetosapi.html#sdk-documentation-scope">SDK 文档范围</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../layout.html">SDK 软件包结构</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../layout.html#packaging-principles">打包原则</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../sdk_headers_manifest.html">SDK 头文件参考</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">模块 API 参考</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="backlight.html">背光</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="camera.html">摄像头</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="common.html">通用类型和定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="common.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="communication.html">通信</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="crypto.html">加密</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="deviceinfo.html">设备信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="power.html">电源管理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="power.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">传感器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../examples.html">集成示例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../examples.html#example-directory">示例目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#linux-images">Linux 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">硬件平台</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../hardware_platforms/index.html">硬件平台</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html">RK3566 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-edp">eDP 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-lvds">LVDS 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#bring-up-notes">板级适配说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html">MT8365 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">相关 EVK 和文档</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#pin-definition">引脚定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../tools/index.html">工具</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../tools/index.html#tool-categories">工具分类</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">支持与许可</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../support_license/index.html">支持与许可</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#support-workflow">支持流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#license">许可</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">Genius SDK开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../index.html">HETOS Linux 应用 SDK</a></li>
+      <li class="breadcrumb-item"><a href="index.html">模块 API 参考</a></li>
+    <li class="breadcrumb-item active">传感器</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="选择语言" title="选择语言">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>简体中文</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../en/linux/application_sdk/modules/sensor.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class=""
+       >
+      <span>English</span>
+    </a>
+    <a href="../../../../zh-cn/linux/application_sdk/modules/sensor.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>简体中文</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="sensor">
+<h1>传感器<a class="headerlink" href="#sensor" title="Link to this heading"></a></h1>
+<p>Sensor SDK 提供公共数据类型和客户端接口，用于传感器发现、状态查询、数据报告和事件驱动的传感器用例。</p>
+<p>使用此模块获取平台传感器信息，无需依赖各个传感器驱动的实现。</p>
+<section id="exported-headers">
+<h2>导出的头文件<a class="headerlink" href="#exported-headers" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>SDK 头文件</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor/het_sensor.h</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">sensor/het_sensor_datatype.h</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="sensor-het-sensor-h">
+<h2>sensor/het_sensor.h<a class="headerlink" href="#sensor-het-sensor-h" title="Link to this heading"></a></h2>
+<section id="functions">
+<h3>函数<a class="headerlink" href="#functions" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-init">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_init(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>初始化传感器客户端库。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>典型调用顺序为：1. het_sensor_init() 2. 可选调用 het_sensor_register_event_callback() 3. 查询列表/状态 4. 启用传感器/配置周期/使用数据 5. het_sensor_uninit()。此函数仅准备客户端 D-Bus 和本地流辅助功能，不会启用任何传感器，也不会自行触发传感器事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-uninit">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_uninit(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>反初始化传感器客户端库。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此函数会注销回调、释放缓存的客户端状态，并关闭同一进程中已打开但尚未显式关闭的本地高频流句柄。此函数本身不发出传感器事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-register-event-callback">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_register_event_callback(<a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-eventcallback-t"><span class="std std-ref">HET_SENSOR_EventCallback_t</span></a> callback, void *user_data);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>注册一个传感器事件回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>回调仅接收轻量级服务通知。传感器元数据、运行时状态和载荷值的详细信息仍须通过以下接口显式查询：- het_sensor_get_sensor_list() - het_sensor_get_sensor_state() - het_sensor_get_latest_event()。回调可能收到以下事件类型：- E_HET_SENSOR_EVENT_READY - E_HET_SENSOR_EVENT_SENSOR_LIST_CHANGED - E_HET_SENSOR_EVENT_SENSOR_STATE_CHANGED - E_HET_SENSOR_EVENT_DATA_UPDATED - E_HET_SENSOR_EVENT_FLUSH_COMPLETE - E_HET_SENSOR_EVENT_ERROR。对于此客户端库实例，回调为进程级。注册新回调会替换原回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">callback</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-eventcallback-t"><span class="std std-ref">HET_SENSOR_EventCallback_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>回调函数。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">user_data</span></code></p></td>
+<td><p>void *</p></td>
+<td><p>in</p></td>
+<td><p>传递给回调的不透明用户指针。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-unregister-event-callback">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_unregister_event_callback(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>注销当前传感器事件回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>调用后，客户端不再接收控制面通知。查询 API 和本地高频流 API 仍可正常使用。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-refresh">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_refresh(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>刷新服务持有的传感器 registry。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是控制面管理 API，不用于采集数据。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>此操作会重新运行适配器发现并更新当前传感器列表快照。如果刷新前后能匹配到同一个物理数据源，则保留现有传感器 ID。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>重新匹配到先前发现的传感器时，服务还会保留并重新应用现有客户端持有关系/配置，避免遗留已启用但无持有方的异常状态。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>成功时，如果可见 registry 发生变化，服务可能发出 E_HET_SENSOR_EVENT_SENSOR_LIST_CHANGED。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-get-sensor-list">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_get_sensor_list(<a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-list-t"><span class="std std-ref">HET_SENSOR_List_t</span></a> *list);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取当前传感器描述符列表。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>使用此接口发现：- 传感器 ID - 类型 - 元数据 flags - 单位 - 时间戳来源。这是低频查询 API，本身不触发事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">list</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-list-t"><span class="std std-ref">HET_SENSOR_List_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收服务持有的当前传感器列表快照。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-get-sensor-state">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_get_sensor_state(uint32_t sensor_id, <a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-state-t"><span class="std std-ref">HET_SENSOR_State_t</span></a> *state);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取一个传感器运行时状态快照。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>使用此接口查询由服务持有的单个传感器当前状态，例如：- 可用/已启用 - 实际采样周期 - 实际批量报告延迟 - 最新缓存时间戳。这是低频查询 API，本身不触发事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">state</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-state-t"><span class="std std-ref">HET_SENSOR_State_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收最新运行时状态快照。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-enable">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_enable(uint32_t sensor_id, int enabled);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>启用或禁用一个传感器。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是控制面 API，不直接返回传感器样本。成功后，服务可能在以下情况发出事件：- 实际启用状态变化时发出 E_HET_SENSOR_EVENT_SENSOR_STATE_CHANGED - 新数据开始到达时发出 E_HET_SENSOR_EVENT_DATA_UPDATED。此 API 参与服务内部的多客户端引用语义：只要至少一个客户端保持启用，传感器就会保持实际启用状态。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">enabled</span></code></p></td>
+<td><p>int</p></td>
+<td><p>in</p></td>
+<td><p>非零值表示启用，零表示禁用。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-set-sample-period">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_set_sample_period(uint32_t sensor_id, int64_t sample_period_ns);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设置一个传感器请求的采样周期。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此 API 同时用于：- 低频缓存/最新事件数据获取 - 本地高频流数据获取。此函数本身不返回样本。对于低频流程，请将其与 het_sensor_get_latest_event() 和/或 DATA_UPDATED 通知配合使用。对于高频流程，请将其与 het_sensor_open_stream() 配合使用。对于快照型传感器，服务可能会将过小的请求周期限制为其低频回退下限，避免将 sysfs 风格读取实际用作高频通路。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">sample_period_ns</span></code></p></td>
+<td><p>int64_t</p></td>
+<td><p>in</p></td>
+<td><p>请求的采样周期，单位为纳秒。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>服务会综合活动客户端的请求，得出一个实际周期。当前策略对同一传感器的已启用客户端选择最小请求周期。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>成功时，如果实际运行时状态发生变化，服务可能发出 E_HET_SENSOR_EVENT_SENSOR_STATE_CHANGED。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-set-batch-latency">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_set_batch_latency(uint32_t sensor_id, int64_t batch_report_latency_ns);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设置一个传感器请求的最大批量报告延迟。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是控制面 API。当前框架已提供正式的批量延迟字段，但具体的硬件 FIFO 批处理能力取决于适配器功能。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">batch_report_latency_ns</span></code></p></td>
+<td><p>int64_t</p></td>
+<td><p>in</p></td>
+<td><p>请求的最大报告延迟，单位为纳秒。零表示要求立即传递。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>服务会综合活动客户端的请求，得出一个实际延迟。当前策略对同一传感器的已启用客户端选择最小请求延迟。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>成功时，如果实际运行时状态发生变化，服务可能发出 E_HET_SENSOR_EVENT_SENSOR_STATE_CHANGED。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-flush">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_flush(uint32_t sensor_id);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>刷新一个传感器当前待处理的事件流。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是控制面同步 API，不直接返回已刷新的样本。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>对于不支持硬件 FIFO 批处理的适配器，当前 MVP 会立即完成刷新，并在控制面发出刷新完成事件。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>成功时，服务为目标传感器发出 E_HET_SENSOR_EVENT_FLUSH_COMPLETE。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-get-latest-event">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_get_latest_event(uint32_t sensor_id, <a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-event-t"><span class="std std-ref">HET_SENSOR_Event_t</span></a> *event);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取一个传感器最新缓存的事件快照。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>对于 IMU 类或其他较高频率的连续数据，建议使用：- het_sensor_open_stream() - het_sensor_read_stream_packets()。此 API 本身不发出事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">sensor_id</span></code></p></td>
+<td><p>uint32_t</p></td>
+<td><p>in</p></td>
+<td><p>目标传感器 ID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">event</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-event-t"><span class="std std-ref">HET_SENSOR_Event_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收最新事件快照。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是低频查询通路。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>当调用方仅需要最新值快照时，建议使用此 API，例如：- UI 更新 - 状态显示 - 低频控制逻辑</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>快照型传感器有意保留在低频回退通路上。不要将重复查询最新事件作为本地高频流的替代方案。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-open-stream">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_open_stream(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>打开本地高频传感器流。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>当调用方需要连续的较高频率样本，而不是低频缓存快照时，请使用此 API。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回非负 stream fd，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>此流面向 IMU 类或其他不应通过 D-Bus 传输的高频数据通路。返回的文件描述符使用传感器服务导出的本地 Unix-domain 流路径。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>打开流不会自动启用任何传感器。请先调用 het_sensor_enable()，通常还需调用 het_sensor_set_sample_period()。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>当前实现使用：- 一个本地通知 socket - 一个用于数据包传输的共享内存 ring</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-close-stream">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_close_stream(int stream_fd);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>关闭一个本地高频传感器流。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此操作仅关闭客户端流句柄，不会自动禁用传感器。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">stream_fd</span></code></p></td>
+<td><p>int</p></td>
+<td><p>in</p></td>
+<td><p>由 het_sensor_open_stream() 返回的 stream fd。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-sensor-function-het-sensor-read-stream-packets">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_sensor_read_stream_packets(int stream_fd, <a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-streampacket-t"><span class="std std-ref">HET_SENSOR_StreamPacket_t</span></a> *packets, size_t max_packets, int timeout_ms);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>读取一个或多个高频传感器流数据包。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是较高频率连续流的首选数据面 API。典型用法为：1. het_sensor_enable(sensor_id, 1) 2. het_sensor_set_sample_period(sensor_id, ...) 3. het_sensor_open_stream() 4. 循环调用 het_sensor_read_stream_packets()。返回的数据包独立于控制面回调。回调仍可能发出 E_HET_SENSOR_EVENT_DATA_UPDATED 通知，但流使用方应将流数据包视为权威的高频载荷通路。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">stream_fd</span></code></p></td>
+<td><p>int</p></td>
+<td><p>in</p></td>
+<td><p>由 het_sensor_open_stream() 返回的 stream fd。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">packets</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-sensor-data-type-het-sensor-streampacket-t"><span class="std std-ref">HET_SENSOR_StreamPacket_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收解码后的流数据包。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">max_packets</span></code></p></td>
+<td><p>size_t</p></td>
+<td><p>in</p></td>
+<td><p>&#64;p packets 数组的容量。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">timeout_ms</span></code></p></td>
+<td><p>int</p></td>
+<td><p>in</p></td>
+<td><p>轮询超时时间，单位为毫秒。负值表示无限等待，零表示非阻塞。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回正的数据包数量，EOF 时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="sensor-het-sensor-datatype-h">
+<h2>sensor/het_sensor_datatype.h<a class="headerlink" href="#sensor-het-sensor-datatype-h" title="Link to this heading"></a></h2>
+<section id="data-types">
+<h3>数据类型<a class="headerlink" href="#data-types" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-type-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Type_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_ACCELEROMETER</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_GYROSCOPE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_MAGNETOMETER</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_AMBIENT_LIGHT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_PROXIMITY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_TEMPERATURE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_HUMIDITY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_HALL</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TYPE_CUSTOM</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Type_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>框架公开的公共逻辑传感器类型。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是服务持有的标准化类型，与底层数据源是 IIO、input-event、MCU/SensorHub 还是其他 Linux 后端无关。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-accuracy-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Accuracy_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_ACCURACY_UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_ACCURACY_LOW</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_ACCURACY_MEDIUM</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_ACCURACY_HIGH</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Accuracy_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-timestamporigin-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_TimestampOrigin_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TIMESTAMP_ORIGIN_UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TIMESTAMP_ORIGIN_HOST_BOOTTIME</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_TIMESTAMP_ORIGIN_DEVICE</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_TimestampOrigin_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-unit-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Unit_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_METERS_PER_SECOND_SQUARED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_RADIANS_PER_SECOND</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_MICROTESLA</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_LUX</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_CELSIUS</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_PERCENT_RELATIVE_HUMIDITY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_BOOLEAN</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_UNIT_RAW_COUNT</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Unit_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-eventtype-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_EventType_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_READY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_SENSOR_LIST_CHANGED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_SENSOR_STATE_CHANGED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_DATA_UPDATED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_FLUSH_COMPLETE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_EVENT_ERROR</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_EventType_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>通过回调传递的轻量级控制面事件类型。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这些事件是通知，不是完整载荷传输。详细状态或数据仍通过以下接口获取：- het_sensor_get_sensor_list() - het_sensor_get_sensor_state() - het_sensor_get_latest_event() - het_sensor_read_stream_packets()</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-reason-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Reason_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_UNKNOWN</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_BUSY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_NOT_READY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_NOT_FOUND</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_INVALID_ARGUMENT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_NOT_SUPPORTED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_SENSOR_REASON_SYSTEM_ERROR</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Reason_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-descriptor-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Descriptor_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorId</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Type_e</span><span class="w"> </span><span class="n">eType</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">name</span><span class="p">[</span><span class="n">HET_SENSOR_MAX_NAME_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">vendor</span><span class="p">[</span><span class="n">HET_SENSOR_MAX_VENDOR_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32Flags</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">dMaxRange</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">dResolution</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64MinSamplePeriodNs</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32FifoMaxEventCount</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32FifoReservedEventCount</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_TimestampOrigin_e</span><span class="w"> </span><span class="n">eTimestampOrigin</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Unit_e</span><span class="w"> </span><span class="n">ePrimaryUnit</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Descriptor_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>一个已发现传感器的静态描述符。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此结构由 het_sensor_get_sensor_list() 返回，应视为元数据，而不是实时数据。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-list-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_List_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorNumber</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Descriptor_t</span><span class="w"> </span><span class="n">stSensors</span><span class="p">[</span><span class="n">HET_SENSOR_MAX_SENSOR_NUM</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_List_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-state-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_State_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorId</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">u8Available</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">u8Enabled</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Accuracy_e</span><span class="w"> </span><span class="n">eAccuracy</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64SamplePeriodNs</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64BatchReportLatencyNs</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64LatestTimestampNs</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_State_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>一个传感器的运行时状态快照。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此结构由 het_sensor_get_sensor_state() 返回，反映多客户端综合后由服务持有的实际状态。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorId</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Type_e</span><span class="w"> </span><span class="n">eType</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Accuracy_e</span><span class="w"> </span><span class="n">eAccuracy</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64TimestampNs</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32ValueCount</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">adValues</span><span class="p">[</span><span class="n">HET_SENSOR_MAX_VALUE_NUM</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>一个标准化传感器样本载荷。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此结构用于：- het_sensor_get_latest_event() 的低频缓存查询 - 内部服务采集通路。对于较高频率的数据使用方式，相同的逻辑载荷在 HET_SENSOR_StreamPacket_t 中传输。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-notify-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_Notify_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_SENSOR_EventType_e</span><span class="w"> </span><span class="n">eEventType</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Reason_e</span><span class="w"> </span><span class="n">eReason</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorId</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_Notify_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>轻量级回调通知载荷。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>回调有意仅携带：- 事件类型 - 原因 - 传感器 ID。请使用查询 API 或流 API 获取实际的详细状态/数据。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-streampacket-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_StreamPacket_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32Version</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32SensorId</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Type_e</span><span class="w"> </span><span class="n">eType</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_SENSOR_Accuracy_e</span><span class="w"> </span><span class="n">eAccuracy</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int64_t</span><span class="w"> </span><span class="n">s64TimestampNs</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">u32ValueCount</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">double</span><span class="w"> </span><span class="n">adValues</span><span class="p">[</span><span class="n">HET_SENSOR_MAX_VALUE_NUM</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_SENSOR_StreamPacket_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>分包的高频流载荷。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>这是 het_sensor_read_stream_packets() 返回的数据面结构。对于较高频率的连续流，请使用此结构，不要重复轮询最新事件快照。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-sensor-data-type-het-sensor-eventcallback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_SENSOR_EventCallback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">HET_SENSOR_EventCallback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">HET_SENSOR_Notify_t</span><span class="w"> </span><span class="o">*</span><span class="n">notify</span><span class="p">,</span>
+<span class="w">                                           </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>轻量级控制面回调类型。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>回调用于唤醒客户端并告知发生的变化，不用于替代显式查询 API 或高频流 API。</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="power.html" class="btn btn-neutral float-left" title="电源管理" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="wlan.html" class="btn btn-neutral float-right" title="WLAN" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

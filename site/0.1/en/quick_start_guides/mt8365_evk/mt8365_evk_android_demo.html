@@ -1,0 +1,814 @@
+
+
+<!DOCTYPE html>
+<html data-chip="mt8365" data-release="0.1" class="writer-html5" lang="en" data-content_root="../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MT8365 EVK Android Demo &mdash; Genius SDK Development Manual</title>
+      <link rel="stylesheet" type="text/css" href="../../../../en/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../en/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../en/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../en/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../en/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../en/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../en/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../_static/documentation_options.js?v=3e284ad2"></script>
+      <script src="../../../../en/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../en/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../en/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../en/_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="Environment Setup" href="../../get_started/environment_setup/index.html" />
+    <link rel="prev" title="MT8365 Evaluation Kit" href="../mt8365_evk.html" />
+  <link rel="stylesheet" href="../../../../_shared/genius.css">
+  <script src="../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../index.html" class="icon icon-home">
+            Genius SDK Development Manual
+              <img src="../../../../en/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="Select chip"><option value="rk3566">RK3566</option><option value="mt8365" selected>MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="Select documentation version"><option value="2.0" data-href="../../../../en/quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">v2.0</option><option value="0.1" data-href="../../../en/quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Quick Start Guides</span></p>
+<ul class="current">
+<li class="toctree-l1 current" data-kit="mt8365"><a class="reference internal" href="../mt8365_evk.html">MT8365 Evaluation Kit</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">MT8365 EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../get_started/environment_setup/index.html">Environment Setup</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html">Setup Build Environment (Linux)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">Host Requirements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">Recommended Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Example Android Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Example Linux Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">Validation Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html">Setup Tool Environment (Windows)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot and ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART Setup</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">Install a Serial Terminal Emulator</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../android/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/android_development.html">Android Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/android_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/boot_architecture.html#boot-flow">Boot Flow</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">Boot Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">Power On</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/boot_architecture.html#partition-layout">Partition Layout</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 Partition Layout</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html">AVB Overview</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta Image Layout</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#header">Header</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#authentication-data">Authentication Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#auxiliary-data">Auxiliary Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor Types</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#rsa-public-key">RSA Public Key</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#runtime-verification-sequence">Runtime Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#validation-notes">Validation Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android/boot_architecture/avb/overview.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/kernel_development.html">Kernel Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/board_bring_up.html">Board Bring Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_bring_up/mt8365.html">MT8365 Board Bring Up</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_bring_up/rk3566.html">RK3566 Board Bring Up</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/modifying_board_assets.html#product-assets">Product Assets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/modifying_board_assets.html#validation">Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_porting_guide/display.html">Display</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_porting_guide/audio.html">Audio</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_porting_guide/camera.html">Camera</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_porting_guide/touch.html">Touch</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/board_porting_guide/wireless.html">Wireless</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/application_sdk/index.html">Android Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/application_sdk/index.html#planned-structure">Planned Structure</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../android/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android/releases.html#android-images">Android Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../android/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/linux_development.html">Linux Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">Download the NXP Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">Add the HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">Download the MTK Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">Download the RK Buildroot Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot and Kernel Builds</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">Flashing</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/faq.html">FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/faq.html#build">Build</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/faq.html#runtime">Runtime</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/boot_architecture.html#boot-flow">Boot Flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/boot_architecture.html#image-layout">Image Layout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">Boot Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">Secure Storage</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">Firmware Signing Model</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/boot_architecture.html#update-strategy">Update Strategy</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/kernel_development.html">Kernel Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/kernel_development.html#kernel-configuration">Kernel Configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/kernel_development.html#device-tree">Device Tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/kernel_development.html#driver-validation">Driver Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/board_bring_up.html">Board Bring-Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/board_bring_up.html#bring-up-order">Bring-Up Order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/board_bring_up.html#required-evidence">Required Evidence</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/modifying_board_assets.html#build-the-modified-component">Build the Modified Component</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/board_porting_guide.html#porting-checklist">Porting Checklist</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/board_porting_guide.html#acceptance-criteria">Acceptance Criteria</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/application_sdk/index.html">HETOS Linux Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/application_sdk/hetosapi.html">SDK Overview</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/hetosapi.html#sdk-documentation-scope">SDK Documentation Scope</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/application_sdk/layout.html">SDK Package Structure</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/layout.html#packaging-principles">Packaging Principles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/application_sdk/sdk_headers_manifest.html">SDK Header Reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/application_sdk/modules/index.html">Module API Reference</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/backlight.html">Backlight</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/backlight.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/bt.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html">Camera</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/common.html">Common Types and Definitions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/common.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html">Communication</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/crypto.html">Crypto</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/crypto.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/deviceinfo.html">Device Information</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/deviceinfo.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/ota.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/power.html">Power Management</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/power.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/sensor.html">Sensor</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/sensor.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/wlan.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/application_sdk/examples.html">Integration Examples</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux/application_sdk/examples.html#example-directory">Example Directory</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/releases.html#linux-images">Linux Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../linux/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Hardware Platforms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../hardware_platforms/index.html">Hardware Platforms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html">RK3566 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">PWR GND CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#ethernet">Ethernet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#display-common">Display Common</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">Display MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#display-mipi-csi">Display MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#display-edp">Display eDP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#display-lvds">Display LVDS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#reserved">Reserved</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#vendor-defined">Vendor Defined</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/rk3566_osm.html#bring-up-notes">Bring-Up Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">PWR GND  CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#ethernet">ETHERNET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#display-common">DISPLAY COMMON</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">DISPLAY MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">DISPLAY MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#reserved">RESERVED</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../hardware_platforms/imx8mm_osm.html#vendor-defined">VENDOR DEFINED</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../hardware_platforms/mt8365_osm.html">MT8365 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/mt8365_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">Related EVK and Documents</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/mt8365_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../hardware_platforms/mt8365_osm.html#pin-definition">Pin Definition</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../tools/index.html">Tools</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../tools/index.html#tool-categories">Tool Categories</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support and License</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../support_license/index.html">Support and License</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../support_license/index.html#support-workflow">Support Workflow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../support_license/index.html#license">License</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../index.html">Genius SDK Development Manual</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../mt8365_evk.html">MT8365 Evaluation Kit</a></li>
+    <li class="breadcrumb-item active">MT8365 EVK Android Demo</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="Select language" title="Select language">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>English</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../en/quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>English</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+    <a href="../../../zh-cn/quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class=""
+       >
+      <span>简体中文</span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="mt8365-evk-android-demo">
+<h1>MT8365 EVK Android Demo<a class="headerlink" href="#mt8365-evk-android-demo" title="Link to this heading"></a></h1>
+<p>This guide describes the Windows host setup, board connection, serial console,
+and SP Flash Tool based image flashing workflow for the MT8365 Evaluation Kit
+Android demo release.</p>
+<p>Before starting a customer demo or engineering validation, download the
+<a class="reference internal" href="../../android/releases.html#android-releases-android-images"><span class="std std-ref">released Android image package</span></a> and
+prepare the <a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">SP Flash Tool package</span></a> and
+<a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">MediaTek USB driver</span></a>. Confirm that the board
+version, OSM module version, peripheral list, Android image package, release
+note, and board-specific configuration files belong to the same release
+baseline.</p>
+<p>The reference procedure in this page is based on the following environment:</p>
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 32.0%" />
+<col style="width: 68.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Item</p></th>
+<th class="head"><p>Value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Host PC</p></td>
+<td><p>Windows 10 or Windows 11 64-bit</p></td>
+</tr>
+<tr class="row-odd"><td><p>Evaluation board</p></td>
+<td><p>MT8365 Evaluation Kit</p></td>
+</tr>
+<tr class="row-even"><td><p>Flashing tool</p></td>
+<td><p>SP Flash Tool</p></td>
+</tr>
+<tr class="row-odd"><td><p>Firmware format</p></td>
+<td><p>MediaTek scatter image package</p></td>
+</tr>
+<tr class="row-even"><td><p>Debug interface</p></td>
+<td><p>Debug UART and USB download interface</p></td>
+</tr>
+</tbody>
+</table>
+<p class="rubric">Demo Requirements</p>
+<p>Prepare the following items before starting:</p>
+<ul class="simple">
+<li><p>MT8365 Evaluation Kit main board.</p></li>
+<li><p>Power adapter matched to the EVK input requirements.</p></li>
+<li><p>USB cable for SP Flash Tool download mode.</p></li>
+<li><p>USB-to-UART cable or onboard debug UART connection.</p></li>
+<li><p>Windows host PC.</p></li>
+<li><p><a class="reference internal" href="../../android/releases.html#android-releases-android-images"><span class="std std-ref">MT8365 Android image package</span></a> with
+scatter file.</p></li>
+<li><p><a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">SP Flash Tool package</span></a> and
+<a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">MediaTek USB driver</span></a>.</p></li>
+<li><p>Serial terminal such as Xshell, PuTTY, or Tera Term.</p></li>
+</ul>
+</section>
+<section id="setup-pc-environment">
+<h1>Setup PC Environment<a class="headerlink" href="#setup-pc-environment" title="Link to this heading"></a></h1>
+<p>Install the board-specific <a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">USB driver and flashing utility</span></a>
+before connecting the board.</p>
+<p>For common Windows ADB, fastboot, UART driver, and serial terminal setup, refer
+to <a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html"><span class="doc">Setup Tool Environment (Windows)</span></a>.</p>
+<p>Board-specific preparation:</p>
+<ol class="arabic simple">
+<li><p>Install the MediaTek USB driver required by SP Flash Tool download mode.</p></li>
+<li><p>Download the <a class="reference internal" href="../../android/releases.html#android-releases-android-images"><span class="std std-ref">MT8365 Android image package</span></a>
+and extract it to a short ASCII-only Windows path.</p></li>
+<li><p>Download the <a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">SP Flash Tool package</span></a> and
+extract it to a short ASCII-only Windows path.</p></li>
+<li><p>Confirm that the image package contains the MediaTek scatter file.</p></li>
+<li><p>Keep the serial console log enabled during flashing and first boot.</p></li>
+</ol>
+</section>
+<section id="kit-hardware-installation">
+<h1>Kit Hardware Installation<a class="headerlink" href="#kit-hardware-installation" title="Link to this heading"></a></h1>
+<p>Connect the MT8365 Evaluation Kit before applying power.</p>
+<ol class="arabic simple">
+<li><p>Connect the debug UART to the host PC through the USB-to-UART cable or
+onboard debug UART connection.</p></li>
+<li><p>Connect the USB download port required by SP Flash Tool.</p></li>
+<li><p>Connect the display, camera, speaker, Ethernet, USB peripherals, or other
+interfaces required by the validation plan.</p></li>
+<li><p>Connect the power adapter according to the board release note.</p></li>
+<li><p>Confirm that the power/status indicator is on and that serial output is
+visible when the board boots.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/mt8365_evk_front.jpg"><img alt="MT8365 EVK hardware connection reference" class="align-center" src="../../../../en/_images/mt8365_evk_front.jpg" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 1 </span><span class="caption-text">MT8365 EVK front-side connector and peripheral reference.</span></p></section>
+<section id="connect-to-the-serial-console">
+<h1>Connect to the Serial Console<a class="headerlink" href="#connect-to-the-serial-console" title="Link to this heading"></a></h1>
+<p>For Windows USB-to-UART driver installation, COM port identification, and
+serial terminal preparation, refer to
+<a class="reference internal" href="../../get_started/environment_setup/setup_tool_environment_windows.html"><span class="doc">Setup Tool Environment (Windows)</span></a>.</p>
+<p>Use the Windows serial terminal to monitor bootloader, kernel, and Android
+userspace logs from the MT8365 EVK debug UART. The reference serial
+configuration is <code class="docutils literal notranslate"><span class="pre">921600</span></code> baud, 8 data bits, no parity, 1 stop bit, and no
+flow control unless the release note specifies a different value.</p>
+<div class="serial-console-tabs docutils container">
+<div class="serial-console-tabbar docutils container">
+<div class="serial-console-tab serial-console-tab-active docutils container">
+<p>Windows</p>
+</div>
+</div>
+<div class="serial-console-panel docutils container">
+<ul class="simple">
+<li><p>Check Device Manager and confirm that the USB serial device appears
+under <strong>Ports (COM &amp; LPT)</strong>.</p></li>
+<li><p>Configure the serial terminal to use the COM port connected to the
+MT8365 EVK debug UART.</p></li>
+<li><p>Set the baud rate to <strong>921600</strong>.</p></li>
+<li><p>Use 8 data bits, 1 stop bit, no parity, and no flow control unless the
+release note specifies a different configuration.</p></li>
+<li><p>Enable log capture before flashing, resetting, or booting Android.</p></li>
+</ul>
+<a class="serial-console-example reference internal image-reference" href="../../../../en/_images/mt8365_serial_console.png"><img alt="MT8365 EVK serial terminal configuration" class="serial-console-example align-center" src="../../../../en/_images/mt8365_serial_console.png" style="width: 72%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 2 </span><span class="caption-text">MT8365 EVK serial console configuration example.</span></p></div>
+</div>
+<p>During boot, the serial console should show preloader, LK/U-Boot if available,
+kernel, and Android userspace startup messages. If no log is visible, check the
+debug UART pinout, USB serial adapter voltage level, baud rate, and board power
+state before continuing with software debugging.</p>
+</section>
+<section id="flash-the-image">
+<span id="mt8365-evk-android-demo-flash-the-image"></span><h1>Flash the Image<a class="headerlink" href="#flash-the-image" title="Link to this heading"></a></h1>
+<p>Use SP Flash Tool to flash the released MT8365 Android scatter image package.
+Before flashing, obtain the <a class="reference internal" href="../../android/releases.html#android-releases-android-images"><span class="std std-ref">firmware image</span></a>
+and <a class="reference internal" href="../../android/download.html#android-download-pc-tools"><span class="std std-ref">required flashing tools</span></a>. The exact SP
+Flash Tool version, Download Agent file, scatter file name, and download mode
+should follow the release note delivered with the image package.</p>
+<p>Typical SP Flash Tool workflow:</p>
+<ol class="arabic simple">
+<li><p>Power off the MT8365 EVK.</p></li>
+<li><p>Open <code class="docutils literal notranslate"><span class="pre">flash_tool.exe</span></code> from the SP Flash Tool package.</p></li>
+<li><p>Select the release-provided Download Agent if the project package specifies
+one.</p></li>
+<li><p>Click <code class="docutils literal notranslate"><span class="pre">Scatter-loading</span> <span class="pre">File</span></code> and select the scatter file from the MT8365
+Android image package.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_scatter_choose.png"><img alt="SP Flash Tool scatter loading button" class="align-center" src="../../../../en/_images/sp_flash_tool_scatter_choose.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 3 </span><span class="caption-text">Select the scatter-loading file entry in SP Flash Tool.</span></p><a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_select_scatter.png"><img alt="Select the MediaTek Android scatter file" class="align-center" src="../../../../en/_images/sp_flash_tool_select_scatter.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 4 </span><span class="caption-text">Select the MediaTek Android scatter file from the firmware package.</span></p><ol class="arabic simple" start="5">
+<li><p>Confirm that the partition list is loaded correctly.</p></li>
+<li><p>Select <code class="docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Only</span></code> unless the release note requires another mode.</p></li>
+<li><p>Keep <code class="docutils literal notranslate"><span class="pre">preloader</span></code> unchecked unless the release note explicitly requires
+updating it.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_untick_preloader.png"><img alt="Keep preloader unchecked in SP Flash Tool" class="align-center" src="../../../../en/_images/sp_flash_tool_untick_preloader.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 5 </span><span class="caption-text">Keep the preloader unchecked unless the release note explicitly requires updating it.</span></p><ol class="arabic simple" start="8">
+<li><p>Click <code class="docutils literal notranslate"><span class="pre">Download</span></code>.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_download.png"><img alt="Click Download in SP Flash Tool" class="align-center" src="../../../../en/_images/sp_flash_tool_download.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 6 </span><span class="caption-text">Click Download to start the SP Flash Tool flashing workflow.</span></p><ol class="arabic simple" start="9">
+<li><p>Connect the powered-off board to the Windows host through the USB download
+port, then apply power or trigger the board-specific download sequence.</p></li>
+<li><p>Wait until the flashing progress starts automatically.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_flashing.png"><img alt="SP Flash Tool flashing progress" class="align-center" src="../../../../en/_images/sp_flash_tool_flashing.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 7 </span><span class="caption-text">SP Flash Tool displays progress after the target is detected.</span></p><ol class="arabic simple" start="11">
+<li><p>Wait until SP Flash Tool reports the download is complete.</p></li>
+<li><p>Disconnect and reboot the board.</p></li>
+<li><p>Monitor the serial console until Android reaches userspace.</p></li>
+</ol>
+<a class="reference internal image-reference" href="../../../../en/_images/sp_flash_tool_green_tick.png"><img alt="SP Flash Tool download complete" class="align-center" src="../../../../en/_images/sp_flash_tool_green_tick.png" style="width: 100%;" />
+</a>
+<p class="caption"><span class="caption-number">Figure 8 </span><span class="caption-text">SP Flash Tool reports Download OK after flashing completes.</span></p><div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Do not interrupt power or USB while SP Flash Tool is writing images. If the
+tool does not detect the board, reinstall the MediaTek USB driver, check the
+USB cable, repeat the board download-mode sequence, and verify that the
+correct scatter package is selected.</p>
+</div>
+<p>After flashing, archive the SP Flash Tool log, serial boot log, image package
+name, scatter file name, tool version, and basic validation result as release
+evidence.</p>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="../mt8365_evk.html" class="btn btn-neutral float-left" title="MT8365 Evaluation Kit" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../../get_started/environment_setup/index.html" class="btn btn-neutral float-right" title="Environment Setup" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

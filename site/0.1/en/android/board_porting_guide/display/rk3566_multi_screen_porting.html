@@ -1,0 +1,1102 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="en" data-content_root="../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RK3566 &mdash; Genius SDK Development Manual</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../en/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../en/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../_static/documentation_options.js?v=3e284ad2"></script>
+      <script src="../../../../../en/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../en/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../en/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../en/_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Audio" href="../audio.html" />
+    <link rel="prev" title="MT8365" href="mt8365_lcm_porting.html" />
+  <link rel="stylesheet" href="../../../../../_shared/genius.css">
+  <script src="../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../index.html" class="icon icon-home">
+            Genius SDK Development Manual
+              <img src="../../../../../en/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="Select chip"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="Select documentation version"><option value="2.0" data-href="../../../../../en/android/board_porting_guide/display/rk3566_multi_screen_porting.html">v2.0</option><option value="0.1" data-href="../../../../en/android/board_porting_guide/display/rk3566_multi_screen_porting.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Quick Start Guides</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">Environment Setup</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">Setup Build Environment (Linux)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">Host Requirements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">Recommended Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Example Android Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Example Linux Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">Validation Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html">Setup Tool Environment (Windows)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot and ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART Setup</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">Install a Serial Terminal Emulator</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../android_development.html">Android Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../android_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html">MediaTek Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html">Rockchip Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#boot-flow">Boot Flow</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">Boot Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">Power On</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#partition-layout">Partition Layout</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 Partition Layout</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/avb/overview.html">AVB Overview</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta Image Layout</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#header">Header</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#authentication-data">Authentication Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#auxiliary-data">Auxiliary Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#descriptor-types">Descriptor Types</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#rsa-public-key">RSA Public Key</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#runtime-verification-sequence">Runtime Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#validation-notes">Validation Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/avb/overview.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../kernel_development.html">Kernel Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_bring_up.html">Board Bring Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up/mt8365.html">MT8365 Board Bring Up</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up/rk3566.html">RK3566 Board Bring Up</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#product-assets">Product Assets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#validation">Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../../board_porting_guide.html">Board Porting Guide</a><ul class="current">
+<li class="toctree-l2 current"><a class="reference internal" href="../display.html">Display</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../audio.html">Audio</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../camera.html">Camera</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../touch.html">Touch</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../wireless.html">Wireless</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../application_sdk/index.html">Android Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../application_sdk/index.html#planned-structure">Planned Structure</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#android-images">Android Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/linux_development.html">Linux Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">Download the NXP Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">Add the HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">Download the MTK Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">Download the RK Buildroot Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot and Kernel Builds</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">Flashing</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/faq.html">FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/faq.html#build">Build</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/faq.html#runtime">Runtime</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/boot_architecture.html#boot-flow">Boot Flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/boot_architecture.html#image-layout">Image Layout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">Boot Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">Secure Storage</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">Firmware Signing Model</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/boot_architecture.html#update-strategy">Update Strategy</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/kernel_development.html">Kernel Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/kernel_development.html#kernel-configuration">Kernel Configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/kernel_development.html#device-tree">Device Tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/kernel_development.html#driver-validation">Driver Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/board_bring_up.html">Board Bring-Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/board_bring_up.html#bring-up-order">Bring-Up Order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/board_bring_up.html#required-evidence">Required Evidence</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/modifying_board_assets.html#build-the-modified-component">Build the Modified Component</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/board_porting_guide.html#porting-checklist">Porting Checklist</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/board_porting_guide.html#acceptance-criteria">Acceptance Criteria</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/application_sdk/index.html">HETOS Linux Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/application_sdk/hetosapi.html">SDK Overview</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/hetosapi.html#sdk-documentation-scope">SDK Documentation Scope</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/application_sdk/layout.html">SDK Package Structure</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/layout.html#packaging-principles">Packaging Principles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/application_sdk/sdk_headers_manifest.html">SDK Header Reference</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/application_sdk/modules/index.html">Module API Reference</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/backlight.html">Backlight</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/backlight.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/bt.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html">Camera</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/common.html">Common Types and Definitions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/common.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html">Communication</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/crypto.html">Crypto</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/crypto.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/deviceinfo.html">Device Information</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/deviceinfo.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/ota.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/power.html">Power Management</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/power.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/sensor.html">Sensor</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/sensor.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/wlan.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/application_sdk/examples.html">Integration Examples</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../linux/application_sdk/examples.html#example-directory">Example Directory</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../linux/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/releases.html#linux-images">Linux Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../linux/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Hardware Platforms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../hardware_platforms/index.html">Hardware Platforms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html">RK3566 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">PWR GND CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#ethernet">Ethernet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-common">Display Common</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">Display MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">Display MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-edp">Display eDP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-lvds">Display LVDS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#reserved">Reserved</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#vendor-defined">Vendor Defined</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#bring-up-notes">Bring-Up Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">PWR GND  CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#ethernet">ETHERNET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-common">DISPLAY COMMON</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">DISPLAY MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">DISPLAY MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#reserved">RESERVED</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#vendor-defined">VENDOR DEFINED</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html">MT8365 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">Related EVK and Documents</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#pin-definition">Pin Definition</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../tools/index.html">Tools</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../tools/index.html#tool-categories">Tool Categories</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support and License</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../support_license/index.html">Support and License</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#support-workflow">Support Workflow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#license">License</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">Genius SDK Development Manual</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../../board_porting_guide.html">Board Porting Guide</a></li>
+      <li class="breadcrumb-item"><a href="../display.html">Display</a></li>
+    <li class="breadcrumb-item active">RK3566</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="Select language" title="Select language">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>English</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../en/android/board_porting_guide/display/rk3566_multi_screen_porting.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>English</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+    <a href="../../../../zh-cn/android/board_porting_guide/display/rk3566_multi_screen_porting.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class=""
+       >
+      <span>简体中文</span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="rk3566">
+<h1>RK3566<a class="headerlink" href="#rk3566" title="Link to this heading"></a></h1>
+<p>This page describes the display multi-screen compatibility workflow for the
+RK3566 Android R baseline. It uses a MIPI DSI multi-panel integration as a
+reference template. Customers can follow the same workflow to support multiple
+panel options on one RK3566 product by replacing the panel ID, timing,
+initialization sequence, power resources, and validation items
+required by the target hardware.</p>
+<p>Before starting the port, complete the RK3566 Android product bring-up
+workflow for the target board and confirm that the reference product can boot
+with one validated display panel.</p>
+<section id="prerequisites">
+<h2>Prerequisites<a class="headerlink" href="#prerequisites" title="Link to this heading"></a></h2>
+<p>Prepare the following information from the panel datasheets, schematic, and
+board design package:</p>
+<ol class="arabic simple">
+<li><p>Panel model list, panel ID register, expected panel ID value, MIPI DSI
+lane count, pixel format, and DSI mode flags.</p></li>
+<li><p>Display timing for each panel, including active resolution, pixel clock,
+porch values, sync width, and sync polarity.</p></li>
+<li><p>Panel initialization and exit command sequences.</p></li>
+<li><p>Backlight, reset GPIO, enable GPIO, power supply, and pinctrl resources.</p></li>
+<li><p>U-Boot and kernel display driver baselines used by the RK3566 Android
+release.</p></li>
+</ol>
+<p>The examples below use <span class="project-placeholder">&lt;new_rk3566_project&gt;</span> for the target Android
+project and <span class="project-placeholder">&lt;panel_index&gt;</span> for each supported panel instance.</p>
+</section>
+<section id="multi-screen-porting-workflow">
+<h2>Multi-Screen Porting Workflow<a class="headerlink" href="#multi-screen-porting-workflow" title="Link to this heading"></a></h2>
+<p>The RK3566 multi-screen port normally touches the kernel device tree, kernel
+DRM DSI driver, U-Boot DSI driver, U-Boot display framework, and panel driver.
+Keep the U-Boot and kernel panel descriptions aligned so the boot logo and
+Android display select the same physical panel.</p>
+<table class="lcm-porting-overview docutils align-default">
+<colgroup>
+<col style="width: 24.0%" />
+<col style="width: 76.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Area</p></th>
+<th class="head"><p>Main files and purpose</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Kernel DTS</p></td>
+<td><p><strong>Main files:</strong>
+<code class="docutils literal notranslate"><span class="pre">android/kernel/arch/arm64/boot/dts/rockchip/&lt;new_rk3566_project&gt;-lp4x-v10.dtsi</span></code></p>
+<p><strong>Purpose:</strong> Define multiple <code class="docutils literal notranslate"><span class="pre">panel&#64;x</span></code> nodes under the DSI controller
+and describe the ID value, timing, command sequence, power resources,
+and graph endpoints for each panel.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p>Kernel DSI driver</p></td>
+<td><p><strong>Main files:</strong>
+<code class="docutils literal notranslate"><span class="pre">android/kernel/drivers/gpu/drm/rockchip/dw-mipi-dsi.c</span></code></p>
+<p><strong>Purpose:</strong> Allow the DRM DSI driver to search multiple DSI output
+endpoints and bind the panel that remains enabled after the bootloader
+panel selection.</p>
+</td>
+</tr>
+<tr class="row-even"><td><p>U-Boot DSI driver</p></td>
+<td><p><strong>Main files:</strong>
+<code class="docutils literal notranslate"><span class="pre">android/u-boot/drivers/video/drm/dw_mipi_dsi.c</span></code></p>
+<p><strong>Purpose:</strong> Read the physical panel ID, apply the selected panel to
+the runtime device tree, and keep the boot logo path aligned with the
+kernel display path.</p>
+</td>
+</tr>
+<tr class="row-odd"><td><p>U-Boot display framework</p></td>
+<td><p><strong>Main files:</strong>
+<code class="docutils literal notranslate"><span class="pre">android/u-boot/drivers/video/drm/rockchip_display.c</span></code>,
+<code class="docutils literal notranslate"><span class="pre">rockchip_display.h</span></code>, <code class="docutils literal notranslate"><span class="pre">rockchip_panel.c</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">rockchip_panel.h</span></code></p>
+<p><strong>Purpose:</strong> Iterate panel child nodes, call the panel detect callback,
+enable the selected display route, and disable unmatched panel nodes.</p>
+</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="configure-multiple-panel-nodes">
+<h2>Configure Multiple Panel Nodes<a class="headerlink" href="#configure-multiple-panel-nodes" title="Link to this heading"></a></h2>
+<p>Update the RK3566 project DTSI and move panel-specific configuration into
+separate child nodes under the DSI controller.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>android
+vi<span class="w"> </span>kernel/arch/arm64/boot/dts/rockchip/&lt;new_rk3566_project&gt;-lp4x-v10.dtsi
+</pre></div>
+</div>
+<p>Each panel node must provide a unique panel ID match rule. The reference
+implementation uses <code class="docutils literal notranslate"><span class="pre">id-reg</span></code> to indicate the DSI DCS register used for
+identification and <code class="docutils literal notranslate"><span class="pre">id-val</span></code> to indicate the expected value for the panel.</p>
+<div class="highlight-devicetree notranslate"><div class="highlight"><pre><span></span><span class="o">&amp;</span><span class="na">dsi1</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kr">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;okay&quot;</span><span class="p">;</span>
+
+<span class="w">    </span><span class="nf">panel</span><span class="o">@</span><span class="mi">0</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kr">status</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;okay&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="kr">compatible</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;simple-panel-dsi&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="kr">reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">backlight</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">backlight</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">reset-gpios</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">gpio0</span><span class="w"> </span><span class="na">RK_PD6</span><span class="w"> </span><span class="na">GPIO_ACTIVE_HIGH</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">power-supply</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">vcc3v3_lcd1_n</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">pinctrl-names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s">&quot;default&quot;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">pinctrl-0</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">lcd1_rst_gpio</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">dsi</span><span class="p">,</span><span class="n">flags</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="p">(</span><span class="na">MIPI_DSI_MODE_VIDEO</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                      </span><span class="na">MIPI_DSI_MODE_VIDEO_BURST</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                      </span><span class="na">MIPI_DSI_MODE_LPM</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                      </span><span class="na">MIPI_DSI_MODE_EOT_PACKET</span><span class="p">)</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">dsi</span><span class="p">,</span><span class="n">format</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="na">MIPI_DSI_FMT_RGB888</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">dsi</span><span class="p">,</span><span class="n">lanes</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">4</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">id-reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mh">0x04</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="n">id-val</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mh">0x38</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">panel-init-sequence</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">            </span><span class="cm">/* Add the panel initialization command sequence here. */</span>
+<span class="w">        </span><span class="p">];</span>
+
+<span class="w">        </span><span class="n">panel-exit-sequence</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[</span>
+<span class="w">            </span><span class="mi">05</span><span class="w"> </span><span class="mi">00</span><span class="w"> </span><span class="mi">01</span><span class="w"> </span><span class="mi">28</span>
+<span class="w">            </span><span class="mi">05</span><span class="w"> </span><span class="mi">32</span><span class="w"> </span><span class="mi">01</span><span class="w"> </span><span class="mi">10</span>
+<span class="w">        </span><span class="p">];</span>
+
+<span class="w">        </span><span class="nf">display-timings</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">native-mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">dsi1_timing0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">dsi1_timing0</span><span class="p">:</span><span class="w"> </span><span class="nf">timing0</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">clock-frequency</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">63600000</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">hactive</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">600</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">vactive</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">1280</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">hfront-porch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">110</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">hsync-len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">92</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">hback-porch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">110</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">vfront-porch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">13</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">vsync-len</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">6</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">vback-porch</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">13</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">hsync-active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">vsync-active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">de-active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="n">pixelclk-active</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="p">};</span>
+<span class="w">        </span><span class="p">};</span>
+
+<span class="w">        </span><span class="nf">ports</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kr">#address-cells</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="kr">#size-cells</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">            </span><span class="nf">port</span><span class="o">@</span><span class="mi">0</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                </span><span class="kr">reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="nl">panel0_in_dsi1</span><span class="p">:</span><span class="w"> </span><span class="nf">endpoint</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                    </span><span class="n">remote-endpoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">dsi1_out_panel0</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">                </span><span class="p">};</span>
+<span class="w">            </span><span class="p">};</span>
+<span class="w">        </span><span class="p">};</span>
+<span class="w">    </span><span class="p">};</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>Add one <code class="docutils literal notranslate"><span class="pre">panel&#64;x</span></code> node for each supported screen. For every new panel, update
+the following fields according to the target panel datasheet:</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">id-reg</span></code> and <code class="docutils literal notranslate"><span class="pre">id-val</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">panel-init-sequence</span></code> and <code class="docutils literal notranslate"><span class="pre">panel-exit-sequence</span></code>.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">display-timings</span></code> and <code class="docutils literal notranslate"><span class="pre">native-mode</span></code> label.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">backlight</span></code>, <code class="docutils literal notranslate"><span class="pre">power-supply</span></code>, <code class="docutils literal notranslate"><span class="pre">reset-gpios</span></code>, and <code class="docutils literal notranslate"><span class="pre">pinctrl-0</span></code> when
+the panel uses different board resources.</p></li>
+<li><p>Endpoint labels such as <code class="docutils literal notranslate"><span class="pre">panel0_in_dsi1</span></code>, <code class="docutils literal notranslate"><span class="pre">panel1_in_dsi1</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">panel2_in_dsi1</span></code>.</p></li>
+</ol>
+</section>
+<section id="configure-dsi-endpoints">
+<h2>Configure DSI Endpoints<a class="headerlink" href="#configure-dsi-endpoints" title="Link to this heading"></a></h2>
+<p>Expose one output endpoint from the DSI controller for each panel node. The
+endpoint names must match the <code class="docutils literal notranslate"><span class="pre">remote-endpoint</span></code> references in the panel
+nodes.</p>
+<div class="highlight-devicetree notranslate"><div class="highlight"><pre><span></span><span class="o">&amp;</span><span class="na">dsi1</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="na">ports</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="kr">#address-cells</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">        </span><span class="kr">#size-cells</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">0</span><span class="o">&gt;</span><span class="p">;</span>
+
+<span class="w">        </span><span class="nf">port</span><span class="o">@</span><span class="mi">1</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kr">reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">dsi1_out_panel0</span><span class="p">:</span><span class="w"> </span><span class="nf">endpoint</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">remote-endpoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">panel0_in_dsi1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="p">};</span>
+<span class="w">        </span><span class="p">};</span>
+
+<span class="w">        </span><span class="nf">port</span><span class="o">@</span><span class="mi">2</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kr">reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">2</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">dsi1_out_panel1</span><span class="p">:</span><span class="w"> </span><span class="nf">endpoint</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">remote-endpoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">panel1_in_dsi1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="p">};</span>
+<span class="w">        </span><span class="p">};</span>
+
+<span class="w">        </span><span class="nf">port</span><span class="o">@</span><span class="mi">3</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">            </span><span class="kr">reg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;</span><span class="mi">3</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="nl">dsi1_out_panel2</span><span class="p">:</span><span class="w"> </span><span class="nf">endpoint</span><span class="cm"> </span><span class="p">{</span>
+<span class="w">                </span><span class="n">remote-endpoint</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&lt;&amp;</span><span class="na">panel2_in_dsi1</span><span class="o">&gt;</span><span class="p">;</span>
+<span class="w">            </span><span class="p">};</span>
+<span class="w">        </span><span class="p">};</span>
+<span class="w">    </span><span class="p">};</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>Disable or remove the previous single fixed panel binding, such as
+<code class="docutils literal notranslate"><span class="pre">dsi1_panel:</span> <span class="pre">panel&#64;0</span></code> and a single <code class="docutils literal notranslate"><span class="pre">dsi1_out_panel</span></code> endpoint, after the
+multi-panel topology is added.</p>
+</section>
+<section id="update-kernel-display-support">
+<h2>Update Kernel Display Support<a class="headerlink" href="#update-kernel-display-support" title="Link to this heading"></a></h2>
+<p>Update the RK3566 kernel DSI driver so Android can bind a panel from a DSI
+controller that exposes multiple output endpoints. In this design, U-Boot
+detects the attached panel first and disables unmatched panel nodes in the
+runtime device tree. The kernel driver then searches the available DSI
+endpoints and binds the enabled panel or bridge.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>vi<span class="w"> </span>kernel/drivers/gpu/drm/rockchip/dw-mipi-dsi.c
+</pre></div>
+</div>
+<p>In <code class="docutils literal notranslate"><span class="pre">dw_mipi_dsi_bind()</span></code>, replace the fixed endpoint lookup with a loop that
+checks each DSI output endpoint:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">drm_encoder</span><span class="w"> </span><span class="o">*</span><span class="n">encoder</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">encoder</span><span class="p">;</span>
+<span class="k">struct</span><span class="w"> </span><span class="nc">drm_connector</span><span class="w"> </span><span class="o">*</span><span class="n">connector</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">connector</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">ret</span><span class="p">;</span>
+<span class="kt">int</span><span class="w"> </span><span class="n">num</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">;</span>
+
+<span class="p">...</span>
+
+<span class="n">num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">of_graph_get_endpoint_count</span><span class="p">(</span><span class="n">dev</span><span class="o">-&gt;</span><span class="n">of_node</span><span class="p">)</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="mi">2</span><span class="p">;</span>
+<span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">num</span><span class="p">;</span><span class="w"> </span><span class="n">i</span><span class="o">++</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">drm_of_find_panel_or_bridge</span><span class="p">(</span><span class="n">dev</span><span class="o">-&gt;</span><span class="n">of_node</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span>
+<span class="w">                                      </span><span class="o">&amp;</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">panel</span><span class="p">,</span><span class="w"> </span><span class="o">&amp;</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">bridge</span><span class="p">);</span>
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="o">-</span><span class="n">EPROBE_DEFER</span><span class="w"> </span><span class="o">||</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">        </span><span class="k">break</span><span class="p">;</span>
+<span class="p">}</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">DRM_DEV_ERROR</span><span class="p">(</span><span class="n">dev</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;Failed to find panel or bridge: %d</span><span class="se">\n</span><span class="s">&quot;</span><span class="p">,</span><span class="w"> </span><span class="n">ret</span><span class="p">);</span>
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="n">ret</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>This change lets the kernel bind the panel endpoint selected by the
+bootloader. Keep the DSI endpoint order in DTS consistent with the panel nodes
+defined under <code class="docutils literal notranslate"><span class="pre">&amp;dsi1</span></code>.</p>
+<p>If no panel ID matches, keep a controlled fallback policy. For production
+products, the recommended policy is to log the measured panel ID in U-Boot and
+keep only the intended fallback panel enabled. A silent fallback can hide
+assembly or sourcing issues.</p>
+</section>
+<section id="update-u-boot-display-support">
+<h2>Update U-Boot Display Support<a class="headerlink" href="#update-u-boot-display-support" title="Link to this heading"></a></h2>
+<p>The bootloader must use the same panel selection policy as the kernel. Update
+the U-Boot display path so the selected panel is detected before the boot logo
+is displayed.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>vi<span class="w"> </span>u-boot/drivers/video/drm/dw_mipi_dsi.c
+vi<span class="w"> </span>u-boot/drivers/video/drm/rockchip_display.c
+vi<span class="w"> </span>u-boot/drivers/video/drm/rockchip_display.h
+vi<span class="w"> </span>u-boot/drivers/video/drm/rockchip_panel.c
+vi<span class="w"> </span>u-boot/drivers/video/drm/rockchip_panel.h
+</pre></div>
+</div>
+<p>The U-Boot implementation should:</p>
+<ol class="arabic simple">
+<li><p>Parse <code class="docutils literal notranslate"><span class="pre">id-reg</span></code> and <code class="docutils literal notranslate"><span class="pre">id-val</span></code> from each panel node.</p></li>
+<li><p>Add a panel <code class="docutils literal notranslate"><span class="pre">detect</span></code> callback for DSI panels.</p></li>
+<li><p>Read the panel ID through <code class="docutils literal notranslate"><span class="pre">mipi_dsi_dcs_read()</span></code>.</p></li>
+<li><p>Store the detected panel count and panel ID in <code class="docutils literal notranslate"><span class="pre">struct</span> <span class="pre">panel_state</span></code>.</p></li>
+<li><p>Select the matched panel and disable unmatched panel nodes in the runtime
+device tree.</p></li>
+<li><p>Use the selected panel timing and command sequence for the boot logo.</p></li>
+</ol>
+<p>In <code class="docutils literal notranslate"><span class="pre">u-boot/drivers/video/drm/rockchip_panel.h</span></code>, add the panel detection
+callback:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel_funcs</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">prepare</span><span class="p">)(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">unprepare</span><span class="p">)(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">enable</span><span class="p">)(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">disable</span><span class="p">)(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">);</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">detect</span><span class="p">)(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">);</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>In <code class="docutils literal notranslate"><span class="pre">u-boot/drivers/video/drm/rockchip_display.h</span></code>, store the number of panel
+nodes and the selected panel ID:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">struct</span><span class="w"> </span><span class="nc">panel_state</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">ofnode</span><span class="w"> </span><span class="n">dsp_lut_node</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">display_panel_num</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">display_panel_id</span><span class="p">;</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>In <code class="docutils literal notranslate"><span class="pre">u-boot/drivers/video/drm/rockchip_display.c</span></code>, add a panel detection
+step before the normal connector detect flow. The detection step should count
+panel child nodes, call the panel <code class="docutils literal notranslate"><span class="pre">detect</span></code> callback for each candidate, and
+save the matched panel ID:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">display_panel_detect</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">display_state</span><span class="w"> </span><span class="o">*</span><span class="n">state</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">connector_state</span><span class="w"> </span><span class="o">*</span><span class="n">conn_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">state</span><span class="o">-&gt;</span><span class="n">conn_state</span><span class="p">;</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">panel_state</span><span class="w"> </span><span class="o">*</span><span class="n">panel_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">state</span><span class="o">-&gt;</span><span class="n">panel_state</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_connector</span><span class="w"> </span><span class="o">*</span><span class="n">conn</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">conn_state</span><span class="o">-&gt;</span><span class="n">connector</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_connector_funcs</span><span class="w"> </span><span class="o">*</span><span class="n">conn_funcs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">conn</span><span class="o">-&gt;</span><span class="n">funcs</span><span class="p">;</span>
+<span class="w">    </span><span class="n">ofnode</span><span class="w"> </span><span class="n">panel_node</span><span class="p">;</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">udevice</span><span class="w"> </span><span class="o">*</span><span class="n">panel_dev</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">ENODEV</span><span class="p">,</span><span class="w"> </span><span class="n">count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">ofnode_for_each_subnode</span><span class="p">(</span><span class="n">panel_node</span><span class="p">,</span><span class="w"> </span><span class="n">conn_state</span><span class="o">-&gt;</span><span class="n">node</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">strstr</span><span class="p">(</span><span class="n">panel_node</span><span class="p">.</span><span class="n">np</span><span class="o">-&gt;</span><span class="n">full_name</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;panel&quot;</span><span class="p">))</span>
+<span class="w">            </span><span class="n">count</span><span class="o">++</span><span class="p">;</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">display_panel_num</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">count</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+<span class="w">        </span><span class="k">return</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">ofnode_for_each_subnode</span><span class="p">(</span><span class="n">panel_node</span><span class="p">,</span><span class="w"> </span><span class="n">conn_state</span><span class="o">-&gt;</span><span class="n">node</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">strstr</span><span class="p">(</span><span class="n">panel_node</span><span class="p">.</span><span class="n">np</span><span class="o">-&gt;</span><span class="n">full_name</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;panel&quot;</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="nb">NULL</span><span class="p">)</span>
+<span class="w">            </span><span class="k">continue</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ofnode_valid</span><span class="p">(</span><span class="n">panel_node</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">ofnode_is_available</span><span class="p">(</span><span class="n">panel_node</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">uclass_get_device_by_ofnode</span><span class="p">(</span><span class="n">UCLASS_PANEL</span><span class="p">,</span><span class="w"> </span><span class="n">panel_node</span><span class="p">,</span>
+<span class="w">                                              </span><span class="o">&amp;</span><span class="n">panel_dev</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="p">)</span>
+<span class="w">                </span><span class="k">continue</span><span class="p">;</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">-</span><span class="n">ENODEV</span><span class="p">;</span>
+<span class="w">        </span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="n">panel</span><span class="w"> </span><span class="o">=</span>
+<span class="w">            </span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_panel</span><span class="w"> </span><span class="o">*</span><span class="p">)</span><span class="n">dev_get_driver_data</span><span class="p">(</span><span class="n">panel_dev</span><span class="p">);</span>
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">panel</span><span class="p">)</span>
+<span class="w">            </span><span class="k">continue</span><span class="p">;</span>
+
+<span class="w">        </span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">panel</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">panel</span><span class="p">;</span>
+<span class="w">        </span><span class="n">rockchip_panel_init</span><span class="p">(</span><span class="n">panel</span><span class="p">,</span><span class="w"> </span><span class="n">state</span><span class="p">);</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">prepare</span><span class="p">)</span>
+<span class="w">            </span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">prepare</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">panel</span><span class="o">-&gt;</span><span class="n">funcs</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">panel</span><span class="o">-&gt;</span><span class="n">funcs</span><span class="o">-&gt;</span><span class="n">detect</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">            </span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">panel</span><span class="o">-&gt;</span><span class="n">funcs</span><span class="o">-&gt;</span><span class="n">detect</span><span class="p">(</span><span class="n">panel</span><span class="p">);</span>
+<span class="w">            </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">ret</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">                </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">unprepare</span><span class="p">)</span>
+<span class="w">                    </span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">unprepare</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+
+<span class="w">                </span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">display_panel_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ret</span><span class="p">;</span>
+<span class="w">                </span><span class="k">break</span><span class="p">;</span>
+<span class="w">            </span><span class="p">}</span>
+<span class="w">        </span><span class="p">}</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">unprepare</span><span class="p">)</span>
+<span class="w">            </span><span class="n">conn_funcs</span><span class="o">-&gt;</span><span class="n">unprepare</span><span class="p">(</span><span class="n">state</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Call <code class="docutils literal notranslate"><span class="pre">display_panel_detect(state)</span></code> from <code class="docutils literal notranslate"><span class="pre">display_init()</span></code> after the display
+PHY is initialized and before the connector’s standard detect operation.</p>
+<p>In <code class="docutils literal notranslate"><span class="pre">u-boot/drivers/video/drm/dw_mipi_dsi.c</span></code>, increase the DSI read timeout
+when reading panel ID data:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">ret</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">readl_poll_timeout</span><span class="p">(</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">base</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">DSI_CMD_PKT_STATUS</span><span class="p">,</span>
+<span class="w">                         </span><span class="n">val</span><span class="p">,</span><span class="w"> </span><span class="o">!</span><span class="p">(</span><span class="n">val</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">GEN_RD_CMD_BUSY</span><span class="p">),</span><span class="w"> </span><span class="mi">500000</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>If the calculated lane rate is zero on the target board, apply a product
+validated fallback lane rate before programming the DSI PHY:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">lane_rate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_get_lane_rate</span><span class="p">(</span><span class="n">dsi</span><span class="p">);</span>
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">lane_rate</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span>
+<span class="w">    </span><span class="n">lane_rate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1000000000UL</span><span class="p">;</span>
+
+<span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">dsi</span><span class="o">-&gt;</span><span class="n">dphy</span><span class="p">.</span><span class="n">phy</span><span class="p">)</span>
+<span class="w">    </span><span class="n">dw_mipi_dsi_set_hs_clk</span><span class="p">(</span><span class="n">dsi</span><span class="p">,</span><span class="w"> </span><span class="n">lane_rate</span><span class="p">);</span>
+</pre></div>
+</div>
+<p>Add a connector <code class="docutils literal notranslate"><span class="pre">fixup_dts</span></code> callback so U-Boot can disable panel nodes that
+do not match the detected panel ID before the kernel receives the runtime
+device tree:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="nf">dw_mipi_dsi_connector_fixup_dts</span><span class="p">(</span><span class="k">struct</span><span class="w"> </span><span class="nc">display_state</span><span class="w"> </span><span class="o">*</span><span class="n">state</span><span class="p">,</span>
+<span class="w">                                          </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">blob</span><span class="p">)</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">connector_state</span><span class="w"> </span><span class="o">*</span><span class="n">conn_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">state</span><span class="o">-&gt;</span><span class="n">conn_state</span><span class="p">;</span>
+<span class="w">    </span><span class="k">struct</span><span class="w"> </span><span class="nc">panel_state</span><span class="w"> </span><span class="o">*</span><span class="n">panel_state</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="o">&amp;</span><span class="n">state</span><span class="o">-&gt;</span><span class="n">panel_state</span><span class="p">;</span>
+<span class="w">    </span><span class="n">u8</span><span class="w"> </span><span class="n">panel_id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">display_panel_id</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">device_node</span><span class="w"> </span><span class="o">*</span><span class="n">np</span><span class="p">;</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">path</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">panel_node</span><span class="p">,</span><span class="w"> </span><span class="n">connector</span><span class="p">,</span><span class="w"> </span><span class="n">count</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">display_panel_num</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">1</span><span class="p">)</span>
+<span class="w">        </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+
+<span class="w">    </span><span class="n">np</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ofnode_to_np</span><span class="p">(</span><span class="n">conn_state</span><span class="o">-&gt;</span><span class="n">node</span><span class="p">);</span>
+<span class="w">    </span><span class="n">path</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">np</span><span class="o">-&gt;</span><span class="n">full_name</span><span class="p">;</span>
+<span class="w">    </span><span class="n">connector</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fdt_path_offset</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">path</span><span class="p">);</span>
+
+<span class="w">    </span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">panel_node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fdt_subnode_offset</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">connector</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;panel&quot;</span><span class="p">);</span>
+<span class="w">         </span><span class="n">panel_node</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="w">         </span><span class="n">panel_node</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fdt_next_subnode</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">panel_node</span><span class="p">))</span><span class="w"> </span><span class="p">{</span>
+<span class="w">        </span><span class="n">count</span><span class="o">++</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">panel_id</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="mi">0</span><span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span><span class="n">count</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="n">panel_state</span><span class="o">-&gt;</span><span class="n">display_panel_num</span><span class="p">)</span>
+<span class="w">            </span><span class="k">break</span><span class="p">;</span>
+
+<span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">fdtdec_get_int</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">panel_node</span><span class="p">,</span><span class="w"> </span><span class="s">&quot;id-val&quot;</span><span class="p">,</span><span class="w"> </span><span class="mi">0</span><span class="p">)</span><span class="w"> </span><span class="o">!=</span><span class="w"> </span><span class="n">panel_id</span><span class="p">)</span>
+<span class="w">            </span><span class="n">fdt_status_disabled</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">panel_node</span><span class="p">);</span>
+<span class="w">        </span><span class="k">else</span>
+<span class="w">            </span><span class="n">fdt_status_okay</span><span class="p">(</span><span class="n">blob</span><span class="p">,</span><span class="w"> </span><span class="n">panel_node</span><span class="p">);</span>
+<span class="w">    </span><span class="p">}</span>
+
+<span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
+<span class="p">}</span>
+</pre></div>
+</div>
+<p>Register the callback in <code class="docutils literal notranslate"><span class="pre">dw_mipi_dsi_connector_funcs</span></code>:</p>
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="k">const</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">rockchip_connector_funcs</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_funcs</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="p">.</span><span class="n">pre_init</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_pre_init</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">init</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_init</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">prepare</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_prepare</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">unprepare</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_unprepare</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">enable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_enable</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">disable</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_disable</span><span class="p">,</span>
+<span class="w">    </span><span class="p">.</span><span class="n">fixup_dts</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">dw_mipi_dsi_connector_fixup_dts</span><span class="p">,</span>
+<span class="p">};</span>
+</pre></div>
+</div>
+<p>Keep U-Boot and kernel DTS expectations synchronized. If U-Boot selects one
+panel and the kernel selects another, users may see a correct boot logo but a
+blank or unstable Android display after handoff.</p>
+</section>
+<section id="build-and-flash">
+<h2>Build and Flash<a class="headerlink" href="#build-and-flash" title="Link to this heading"></a></h2>
+<p>Rebuild the Android image after the kernel DTS, kernel driver, U-Boot driver,
+and panel selection changes are complete.</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nb">cd</span><span class="w"> </span>android
+<span class="nb">source</span><span class="w"> </span>build/envsetup.sh
+lunch<span class="w"> </span>&lt;new_rk3566_project&gt;-userdebug
+make<span class="w"> </span>-j48
+</pre></div>
+</div>
+<p>Flash the generated images using the standard RK3566 image flashing workflow
+for the target product.</p>
+</section>
+<section id="validation">
+<h2>Validation<a class="headerlink" href="#validation" title="Link to this heading"></a></h2>
+<p>Validate each supported panel on real hardware:</p>
+<ol class="arabic">
+<li><p>Confirm that U-Boot detects the expected panel ID and displays the boot
+logo with the correct resolution.</p></li>
+<li><p>Confirm that Android boots to the launcher without display blanking,
+tearing, abnormal color, or timing instability.</p></li>
+<li><p>Check the kernel log for the selected panel ID and DSI binding result:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>adb<span class="w"> </span>shell<span class="w"> </span>dmesg<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-i<span class="w"> </span><span class="s2">&quot;dsi\\|panel&quot;</span>
+</pre></div>
+</div>
+</li>
+<li><p>Confirm the Android display size:</p>
+<div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>adb<span class="w"> </span>shell<span class="w"> </span>wm<span class="w"> </span>size
+adb<span class="w"> </span>shell<span class="w"> </span>dumpsys<span class="w"> </span>SurfaceFlinger
+</pre></div>
+</div>
+</li>
+<li><p>Run suspend and resume validation to confirm that panel reset, power, and
+backlight sequencing remain stable.</p></li>
+<li><p>Repeat the full validation on every panel option listed in the product
+BOM.</p></li>
+</ol>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="mt8365_lcm_porting.html" class="btn btn-neutral float-left" title="MT8365" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="../audio.html" class="btn btn-neutral float-right" title="Audio" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

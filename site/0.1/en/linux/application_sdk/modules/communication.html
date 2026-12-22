@@ -1,0 +1,1504 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="en" data-content_root="../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Communication &mdash; Genius SDK Development Manual</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../en/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../en/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../en/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../_static/documentation_options.js?v=3e284ad2"></script>
+      <script src="../../../../../en/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../en/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../en/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../en/_static/js/theme.js"></script>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+    <link rel="next" title="Crypto" href="crypto.html" />
+    <link rel="prev" title="Common Types and Definitions" href="common.html" />
+  <link rel="stylesheet" href="../../../../../_shared/genius.css">
+  <script src="../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../index.html" class="icon icon-home">
+            Genius SDK Development Manual
+              <img src="../../../../../en/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="Select chip"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="Select documentation version"><option value="2.0" data-href="../../../../../en/linux/application_sdk/modules/communication.html">v2.0</option><option value="0.1" data-href="../../../../en/linux/application_sdk/modules/communication.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="Search docs" aria-label="Search docs" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <p class="caption" role="heading"><span class="caption-text">Quick Start Guides</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM Evaluation Kit</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM EVK Android Demo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">Setup PC Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">Kit Hardware Installation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">Connect to the Serial Console</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">Flash the Image</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Get Started</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">Environment Setup</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">Setup Build Environment (Linux)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">Host Requirements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">Recommended Preparation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Example Android Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Example Linux Build Flow</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">Validation Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html">Setup Tool Environment (Windows)</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot and ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART Setup</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">Install a Serial Terminal Emulator</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/android_development.html">Android Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/android_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">Command Format</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#project">Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">Build Type</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#module">Module</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">Package Option</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">Common Build Commands</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">Typical Development Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">Important Output Files</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">Failure Handling</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">Usage Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">Command Quick Reference</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#boot-flow">Boot Flow</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">Boot Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">Power On</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM Boot Flow</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">Boot Stages</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">Image Responsibilities</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">Validation Checklist</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#partition-layout">Partition Layout</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 Partition Layout</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 Partition Layout</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">Certificate Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html">AVB Overview</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta Image Layout</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#header">Header</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#authentication-data">Authentication Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#auxiliary-data">Auxiliary Data</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor Types</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#rsa-public-key">RSA Public Key</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#runtime-verification-sequence">Runtime Verification Sequence</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#validation-notes">Validation Notes</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/kernel_development.html">Kernel Development</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_bring_up.html">Board Bring Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/mt8365.html">MT8365 Board Bring Up</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/rk3566.html">RK3566 Board Bring Up</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#product-assets">Product Assets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#validation">Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/display.html">Display</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/audio.html">Audio</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/camera.html">Camera</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/touch.html">Touch</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/wireless.html">Wireless</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/application_sdk/index.html">Android Application SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/application_sdk/index.html#planned-structure">Planned Structure</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#android-images">Android Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../overview.html">Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#platform-scope">Platform Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#delivery-model">Delivery Model</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux_development.html">Linux Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux_development/platform_build_guides/index.html">Platform Build Guides</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">Download the NXP Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">Add the HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">Build Host</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">Download the MTK Yocto Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">Standalone Build and Flashing</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot Build Guide</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">Repository Baseline</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">Download the RK Buildroot Project</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">Build the System Image</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">Generate the SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot and Kernel Builds</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">Flashing</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../faq.html">FAQ</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#build">Build</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#runtime">Runtime</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../boot_architecture.html">Boot Architecture</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#boot-flow">Boot Flow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#image-layout">Image Layout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#secure-boot">Secure Boot</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 Secure Boot</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">Boot Chain</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">Secure Storage</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">Verification Flow</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">Firmware Signing Model</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">Enablement Workflow</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#update-strategy">Update Strategy</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../kernel_development.html">Kernel Development</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#kernel-configuration">Kernel Configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#device-tree">Device Tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#driver-validation">Driver Validation</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_bring_up.html">Board Bring-Up</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#bring-up-order">Bring-Up Order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#required-evidence">Required Evidence</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../modifying_board_assets.html">Modifying Board Assets</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#build-the-modified-component">Build the Modified Component</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../bsp_user_guide.html">BSP User Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../bsp_user_guide.html#recommended-topics">Recommended Topics</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_porting_guide.html">Board Porting Guide</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#porting-checklist">Porting Checklist</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#acceptance-criteria">Acceptance Criteria</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">HETOS Linux Application SDK</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../hetosapi.html">SDK Overview</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../hetosapi.html#sdk-documentation-scope">SDK Documentation Scope</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../layout.html">SDK Package Structure</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../layout.html#packaging-principles">Packaging Principles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../sdk_headers_manifest.html">SDK Header Reference</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">Module API Reference</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="backlight.html">Backlight</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="camera.html">Camera</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="common.html">Common Types and Definitions</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="common.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Communication</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="crypto.html">Crypto</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="deviceinfo.html">Device Information</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="power.html">Power Management</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="power.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="sensor.html">Sensor</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#exported-headers">Exported Headers</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../examples.html">Integration Examples</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../examples.html#example-directory">Example Directory</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../download.html">Download</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../releases.html">Releases</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#linux-images">Linux Images</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#related-pages">Related Pages</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Hardware Platforms</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../hardware_platforms/index.html">Hardware Platforms</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html">RK3566 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">PWR GND CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#ethernet">Ethernet</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-common">Display Common</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">Display MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">Display MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-edp">Display eDP</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-lvds">Display LVDS</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#reserved">Reserved</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#vendor-defined">Vendor Defined</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#bring-up-notes">Bring-Up Notes</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#document-figures">Document Figures</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">Module Outline and Footprint Overview</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L Mechanical Dimensions</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini Functional Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM Module Block Diagram</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 Ball Map</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pin-definition">Pin Definition</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">PWR GND  CTRL</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#ethernet">ETHERNET</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-common">DISPLAY COMMON</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">DISPLAY MIPI DSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">DISPLAY MIPI CSI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#reserved">RESERVED</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#vendor-defined">VENDOR DEFINED</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html">MT8365 OSM Board</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#product-overview">Product Overview</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">Related EVK and Documents</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#technical-specifications">Technical Specifications</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#pin-definition">Pin Definition</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Tools</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../tools/index.html">Tools</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../tools/index.html#tool-categories">Tool Categories</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Support and License</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../support_license/index.html">Support and License</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#support-workflow">Support Workflow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#license">License</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="Mobile navigation menu" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">Genius SDK Development Manual</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="Page navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../index.html">HETOS Linux Application SDK</a></li>
+      <li class="breadcrumb-item"><a href="index.html">Module API Reference</a></li>
+    <li class="breadcrumb-item active">Communication</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="Select language" title="Select language">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>English</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../en/linux/application_sdk/modules/communication.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>English</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+    <a href="../../../../zh-cn/linux/application_sdk/modules/communication.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class=""
+       >
+      <span>简体中文</span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="communication">
+<h1>Communication<a class="headerlink" href="#communication" title="Link to this heading"></a></h1>
+<p>The Communication SDK provides appliance communication client APIs and domain data types for product profiles such as coffee machine and oven control.</p>
+<p>Use this module to exchange structured commands, events, and profile data between applications and HETOS communication services.</p>
+<section id="exported-headers">
+<h2>Exported Headers<a class="headerlink" href="#exported-headers" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>SDK Header</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">communication/het_comm_client.h</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">communication/het_comm_types.h</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">communication/het_comm_coffee.h</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">communication/het_comm_oven.h</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="communication-het-comm-client-h">
+<h2>communication/het_comm_client.h<a class="headerlink" href="#communication-het-comm-client-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>HetOS communication client lifecycle API</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">Details</p>
+<p>This header exposes the common client lifecycle entry points used by
+communication category APIs such as oven and coffee-machine control.
+The communication client talks to the system communication daemon over
+D-Bus. Category-specific request APIs are declared in their own headers.</p>
+</div>
+<section id="functions">
+<h3>Functions<a class="headerlink" href="#functions" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-init">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_init(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Initialize the communication client runtime.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-deinit">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">void het_comm_deinit(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Deinitialize the communication client runtime.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="communication-het-comm-types-h">
+<h2>communication/het_comm_types.h<a class="headerlink" href="#communication-het-comm-types-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>HetOS communication shared public data types</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">Details</p>
+<p>This header defines common endpoint and framing limits shared by all HetOS
+communication client APIs.</p>
+</div>
+<section id="macros">
+<h3>Macros<a class="headerlink" href="#macros" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-communication-macro-het-comm-name-max">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_COMM_NAME_MAX</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_COMM_NAME_MAX 32U</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Maximum length of a transport or protocol name string.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-communication-macro-het-comm-endpoint-max">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_COMM_ENDPOINT_MAX</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_COMM_ENDPOINT_MAX 128U</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Maximum length of a device endpoint path string.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-communication-macro-het-comm-max-payload">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_COMM_MAX_PAYLOAD</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_COMM_MAX_PAYLOAD 256U</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Maximum payload size accepted by the communication packet layer.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-communication-macro-het-comm-max-frame">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_COMM_MAX_FRAME</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_COMM_MAX_FRAME 320U</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Maximum encoded frame size accepted by the communication stack.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="data-types">
+<h3>Data Types<a class="headerlink" href="#data-types" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-endpoint-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_endpoint_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/** Physical transport name such as `uart`. */</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">transport_name</span><span class="p">;</span>
+<span class="w">    </span><span class="cm">/** Frame protocol name such as `proto_0xA5_oven_v1`. */</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">protocol_name</span><span class="p">;</span>
+<span class="w">    </span><span class="cm">/** Target device node or endpoint path. */</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="o">*</span><span class="n">endpoint</span><span class="p">;</span>
+<span class="w">    </span><span class="cm">/** Transport-specific speed hint, for example UART baudrate. */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">speed_hint</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_endpoint_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Communication endpoint description.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">Details</p>
+<p>Callers may pass a fully populated endpoint to override runtime defaults, or
+pass `NULL` / zeroed fields where the category API supports configured
+defaults.</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="communication-het-comm-coffee-h">
+<h2>communication/het_comm_coffee.h<a class="headerlink" href="#communication-het-comm-coffee-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>HetOS coffee-machine communication API</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">Details</p>
+<p>This header exposes business-intent coffee-machine requests on top of the
+generic HetOS communication client.</p>
+</div>
+<section id="id1">
+<h3>Data Types<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-coffee-grind-request-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_coffee_grind_request_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="cm">/** Requested grind level understood by the target device. */</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">grind_level</span><span class="p">;</span>
+<span class="w">    </span><span class="cm">/** Requested grind duration in seconds. */</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">grind_seconds</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_coffee_grind_request_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Coffee grind request parameters.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="id2">
+<h3>Functions<a class="headerlink" href="#id2" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-coffee-grind">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_coffee_grind(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint, const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-coffee-grind-request-t"><span class="std std-ref">het_comm_coffee_grind_request_t</span></a> *request);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Send a coffee grinding request.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override. Pass `NULL` to use module defaults when available.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">request</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-coffee-grind-request-t"><span class="std std-ref">het_comm_coffee_grind_request_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Grind request payload.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="communication-het-comm-oven-h">
+<h2>communication/het_comm_oven.h<a class="headerlink" href="#communication-het-comm-oven-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>HetOS oven communication API</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">Details</p>
+<p>This header exposes business-intent APIs for oven control, film-light
+control, status query, and asynchronous oven status subscription.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Status callbacks registered by `het_comm_oven_subscribe_status()` are invoked on the communication client signal thread. Do not block in the callback; copy required data and hand work off to the application thread.</p>
+</div>
+</div>
+<section id="id3">
+<h3>Data Types<a class="headerlink" href="#id3" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-packet-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_packet_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_PACKET_DATA_DOWNLINK</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x20</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_PACKET_DATA_UPLINK</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x21</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_packet_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Oven protocol packet direction.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-main-mode-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_main_mode_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_PRO_BAKE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_HEALTH_STEAM</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_MICROWAVE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_MULTI_FUNCTION</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_AIR_FRY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_SMART_MENU</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_MAIN_MODE_AI_RECOGNITION</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x07</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_main_mode_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Oven main cooking mode identifiers.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-sub-mode-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_sub_mode_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_PREHEAT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_FAN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_STEAM</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_PROBE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_NORMAL</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_TOP_HEATING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x06</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_PRO_BAKE_BOTTOM_HEATING</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x07</span><span class="p">,</span>
+
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_HEALTH_STEAM_PREHEAT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_HEALTH_STEAM_PURE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_HEALTH_STEAM_QUICK</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_HEALTH_STEAM_HIGH_TEMP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_HEALTH_STEAM_LOW_TEMP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span>
+
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_MICROWAVE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_MICROWAVE_DEFROST</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_MICROWAVE_STEAM</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_SUB_MODE_MICROWAVE_BAKE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_sub_mode_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Oven sub-mode identifiers grouped by main mode.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-water-tank-control-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_water_tank_control_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_WATER_TANK_ALL_OFF</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_WATER_TANK_LIGHT_ON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x20</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_WATER_TANK_POPUP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x80</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_WATER_TANK_POPUP_WITH_LIGHT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xA0</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_water_tank_control_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Water-tank and lamp control values.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-start-flag-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_start_flag_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_START_STOP_PAUSE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_START_CONTINUE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x55</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_start_flag_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Start or stop state for oven mode control.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-action-flag-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_action_flag_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_ACTION_STOP_PAUSE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_ACTION_NORMAL_START</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x55</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_ACTION_RESUME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x66</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_ACTION_ABNORMAL_STOP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x77</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_action_flag_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Action flag used by oven mode control.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-buzzer-level-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_buzzer_level_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_BUZZER_LEVEL_0</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x00</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_BUZZER_LEVEL_1</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x01</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_BUZZER_LEVEL_2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x02</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_BUZZER_LEVEL_3</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x03</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_BUZZER_LEVEL_4</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x04</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_buzzer_level_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Buzzer level values accepted by the oven protocol.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-film-light-control-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_film_light_control_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_FILM_LIGHT_OFF</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x05</span><span class="p">,</span>
+<span class="w">    </span><span class="n">HET_COMM_OVEN_FILM_LIGHT_ON</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0x41</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_film_light_control_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Film-light control values for one module.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-water-tank-request-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_water_tank_request_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">het_comm_oven_water_tank_control_t</span><span class="w"> </span><span class="n">control</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_water_tank_request_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Water-tank control request payload.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-film-light-request-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_film_light_request_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">module_values</span><span class="p">[</span><span class="n">HET_COMM_OVEN_FILM_LIGHT_MODULE_COUNT</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_film_light_request_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Film-light control request payload.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-mode-control-request-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_mode_control_request_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">het_comm_oven_start_flag_t</span><span class="w"> </span><span class="n">start_flag</span><span class="p">;</span>
+<span class="w">    </span><span class="n">het_comm_oven_action_flag_t</span><span class="w"> </span><span class="n">action_flag</span><span class="p">;</span>
+<span class="w">    </span><span class="n">het_comm_oven_main_mode_t</span><span class="w"> </span><span class="n">main_mode</span><span class="p">;</span>
+<span class="w">    </span><span class="n">het_comm_oven_sub_mode_t</span><span class="w"> </span><span class="n">sub_mode</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">setting_value</span><span class="p">;</span>
+<span class="w">    </span><span class="n">het_comm_oven_buzzer_level_t</span><span class="w"> </span><span class="n">buzzer_level</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_mode_control_request_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Oven cooking mode control request payload.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-status-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_status_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">door_open</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">lamp_on</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">water_tank_popped</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">water_shortage</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">oven_heating_ntc_fault</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">stove_ntc_fault</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">board_temperature_ntc_fault</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">software_version</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">uint8_t</span><span class="w"> </span><span class="n">hardware_version</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_comm_oven_status_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Parsed oven status snapshot reported by the service.</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-communication-data-type-het-comm-oven-status-handler-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_comm_oven_status_handler_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_comm_oven_status_handler_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_comm_endpoint_t</span><span class="w"> </span><span class="o">*</span><span class="n">endpoint</span><span class="p">,</span>
+<span class="w">                                               </span><span class="k">const</span><span class="w"> </span><span class="n">het_comm_oven_status_t</span><span class="w"> </span><span class="o">*</span><span class="n">status</span><span class="p">,</span>
+<span class="w">                                               </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Oven status callback signature.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Resolved endpoint that produced the status event.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">status</span></code></p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Parsed oven status payload.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">user_data</span></code></p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Caller-owned opaque context.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section id="id4">
+<h3>Functions<a class="headerlink" href="#id4" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-oven-water-tank-control">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_oven_water_tank_control(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint, const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-water-tank-request-t"><span class="std std-ref">het_comm_oven_water_tank_request_t</span></a> *request);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Send a water-tank control request.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">request</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-water-tank-request-t"><span class="std std-ref">het_comm_oven_water_tank_request_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Water-tank request payload.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-oven-film-light-control">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_oven_film_light_control(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint, const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-film-light-request-t"><span class="std std-ref">het_comm_oven_film_light_request_t</span></a> *request);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Send a film-light control request.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">request</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-film-light-request-t"><span class="std std-ref">het_comm_oven_film_light_request_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Film-light request payload for all modules.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-oven-mode-control">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_oven_mode_control(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint, const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-mode-control-request-t"><span class="std std-ref">het_comm_oven_mode_control_request_t</span></a> *request);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Send an oven cooking mode control request.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">request</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-mode-control-request-t"><span class="std std-ref">het_comm_oven_mode_control_request_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Mode control request payload.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-oven-query-status">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_oven_query_status(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Request a one-shot oven status query.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-communication-function-het-comm-oven-subscribe-status">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_comm_oven_subscribe_status(const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *endpoint, <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-status-handler-t"><span class="std std-ref">het_comm_oven_status_handler_t</span></a> handler, void *user_data);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">Description</p>
+<p>Subscribe to asynchronous oven status events.</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">Parameters</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Parameter</p></th>
+<th class="head"><p>Type</p></th>
+<th class="head"><p>Direction</p></th>
+<th class="head"><p>Description</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">endpoint</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-endpoint-t"><span class="std std-ref">het_comm_endpoint_t</span></a> *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Optional endpoint override.</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">handler</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-communication-data-type-het-comm-oven-status-handler-t"><span class="std std-ref">het_comm_oven_status_handler_t</span></a></p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Status callback invoked on each matching event.</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">user_data</span></code></p></td>
+<td><p>void *</p></td>
+<td><ul class="simple">
+<li></li>
+</ul>
+</td>
+<td><p>Caller-owned opaque context passed back to `handler`.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">Return Value</p>
+<ul class="simple">
+<li><p>`HETOS_OK` on success, otherwise a negative HetOS error code.</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer">
+        <a href="common.html" class="btn btn-neutral float-left" title="Common Types and Definitions" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="crypto.html" class="btn btn-neutral float-right" title="Crypto" accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

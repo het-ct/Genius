@@ -1,0 +1,2902 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="zh-CN" data-content_root="../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bluetooth &mdash; Genius SDK开发手册</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../zh-cn/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../zh-cn/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../_static/documentation_options.js?v=6878f8f7"></script>
+      <script src="../../../../../zh-cn/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../zh-cn/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../zh-cn/_static/translations.js?v=beaddf03"></script>
+      <script src="../../../../../zh-cn/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../zh-cn/_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../../genindex.html" />
+    <link rel="search" title="搜索" href="../../../search.html" />
+    <link rel="next" title="摄像头" href="camera.html" />
+    <link rel="prev" title="背光" href="backlight.html" />
+  <link rel="stylesheet" href="../../../../../_shared/genius.css">
+  <script src="../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../index.html" class="icon icon-home">
+            Genius SDK开发手册
+              <img src="../../../../../zh-cn/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../../../zh-cn/linux/application_sdk/modules/bt.html">v2.0</option><option value="0.1" data-href="../../../../zh-cn/linux/application_sdk/modules/bt.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">环境配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">建议准备事项</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Android 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Linux 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">验证检查清单</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html">配置工具环境（Windows）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot 和 ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART 配置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">安装串口终端模拟器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#delivery-model">交付模式</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/android_development.html">Android 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/android_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#boot-flow">启动流程</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">启动顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">上电</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux 内核</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#partition-layout">分区布局</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 分区布局</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html">AVB 概述</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta 镜像布局</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#header">头部</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#authentication-data">认证数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#auxiliary-data">辅助数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor 类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#rsa-public-key">RSA 公钥</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#runtime-verification-sequence">运行时验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#validation-notes">验证说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/kernel_development.html">内核开发</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/mt8365.html">MT8365 板级适配</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/rk3566.html">RK3566 板级适配</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#product-assets">产品资源</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#validation">验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/display.html">显示</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/audio.html">音频</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/camera.html">摄像头</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/touch.html">触摸</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/wireless.html">无线连接</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/application_sdk/index.html">Android 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/application_sdk/index.html#planned-structure">规划结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#android-images">Android 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#delivery-model">传递模型</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux_development.html">Linux 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">下载 NXP Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">添加 HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">下载 MTK Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">下载 RK Buildroot 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot 和内核构建</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">烧录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../faq.html">常见问题</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#build">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#runtime">运行时</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#boot-flow">启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#image-layout">镜像布局</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">启动链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">安全存储</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">固件签名模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#update-strategy">更新策略</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../kernel_development.html">内核开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#kernel-configuration">内核配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#device-tree">设备树</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#driver-validation">驱动验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#bring-up-order">板级适配顺序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#required-evidence">所需证据</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#build-the-modified-component">构建修改后的组件</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#porting-checklist">移植检查清单</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#acceptance-criteria">验收标准</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">HETOS Linux 应用 SDK</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../hetosapi.html">SDK 概述</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../hetosapi.html#sdk-documentation-scope">SDK 文档范围</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../layout.html">SDK 软件包结构</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../layout.html#packaging-principles">打包原则</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../sdk_headers_manifest.html">SDK 头文件参考</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">模块 API 参考</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="backlight.html">背光</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="camera.html">摄像头</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="common.html">通用类型和定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="common.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="communication.html">通信</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="crypto.html">加密</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="deviceinfo.html">设备信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="power.html">电源管理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="power.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="sensor.html">传感器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../examples.html">集成示例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../examples.html#example-directory">示例目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#linux-images">Linux 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">硬件平台</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../hardware_platforms/index.html">硬件平台</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html">RK3566 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-edp">eDP 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-lvds">LVDS 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#bring-up-notes">板级适配说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html">MT8365 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">相关 EVK 和文档</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#pin-definition">引脚定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../tools/index.html">工具</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../tools/index.html#tool-categories">工具分类</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">支持与许可</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../support_license/index.html">支持与许可</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#support-workflow">支持流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#license">许可</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">Genius SDK开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../index.html">HETOS Linux 应用 SDK</a></li>
+      <li class="breadcrumb-item"><a href="index.html">模块 API 参考</a></li>
+    <li class="breadcrumb-item active">Bluetooth</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="选择语言" title="选择语言">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>简体中文</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../en/linux/application_sdk/modules/bt.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class=""
+       >
+      <span>English</span>
+    </a>
+    <a href="../../../../zh-cn/linux/application_sdk/modules/bt.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>简体中文</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="bluetooth">
+<h1>Bluetooth<a class="headerlink" href="#bluetooth" title="Link to this heading"></a></h1>
+<p>Bluetooth SDK 向产品应用提供适配器生命周期控制、本地适配器状态、设备发现、配对、连接管理和 GATT 相关公共类型。</p>
+<p>使用此模块通过 HETOS 服务接口集成 Bluetooth 功能，同时将控制器和软件栈细节与应用层隔离。</p>
+<section id="exported-headers">
+<h2>导出的头文件<a class="headerlink" href="#exported-headers" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>SDK 头文件</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">bt/het_bt.h</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">bt/het_bt_gatt.h</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">bt/het_bt_types.h</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="bt-het-bt-h">
+<h2>bt/het_bt.h<a class="headerlink" href="#bt-het-bt-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>HETOS Bluetooth APP API</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此头文件提供常规产品 APP Bluetooth API：同步快照获取接口、请求式控制 API 和用于异步状态变化的类型化回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>通过 het_bt_init() 注册的所有回调均在 Bluetooth 客户端事件线程中调用。不要在回调中阻塞；请复制所需数据，并将工作投递到 APP/UI 线程。</p>
+</div>
+</div>
+<section id="functions">
+<h3>函数<a class="headerlink" href="#functions" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-init">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_init(const <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-callbacks-t"><span class="std std-ref">het_bt_callbacks_t</span></a> *callbacks, void *user_data);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>初始化 Bluetooth 客户端</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>连接到 Bluetooth 系统服务；如果提供回调，则可选择启动事件订阅线程。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>如果设置了 callbacks-&gt;ready，则事件订阅激活后会通过 callbacks.ready 传递就绪状态。其他回调根据 het_bt_callbacks_t 中的非 NULL 成员启用。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>此函数本身不会生成适配器/设备事件，但可能传递状态为 HET_BT_STATUS_OK 的初始 ready 回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">callbacks</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-callbacks-t"><span class="std std-ref">het_bt_callbacks_t</span></a> *</p></td>
+<td><p>in</p></td>
+<td><p>可选回调表。仅使用同步快照 API 的工具可以传入 NULL。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">user_data</span></code></p></td>
+<td><p>void *</p></td>
+<td><p>in</p></td>
+<td><p>传递给每个回调的用户指针。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；失败时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>调用 het_bt_deinit() 前，不要重复调用 het_bt_init()。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>回调载荷指针仅在回调执行期间有效。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-deinit">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_deinit(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>释放 Bluetooth 客户端资源</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>注销常规和诊断回调，并停止此进程持有的事件线程。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此函数不会有意触发回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成公共 Bluetooth 事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；失败时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>如果实现可能需要等待事件线程结束，请勿在 Bluetooth 回调内部调用。建议将反初始化工作投递到其他线程。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-get-adapter-status">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_get_adapter_status(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-adapter-status-t"><span class="std std-ref">het_bt_adapter_status_t</span></a> *status);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取适配器状态快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>返回适配器公共视图：生命周期状态、扫描模式、本地地址和本地名称。产品应用应使用此公共视图，不要依赖由实现持有的控制器细节。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>这是同步获取接口，不会触发回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。后续状态变化通过 callbacks.adapter_state_changed 和 callbacks.adapter_properties_changed 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">status</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-adapter-status-t"><span class="std std-ref">het_bt_adapter_status_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收适配器快照。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；失败时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-set-enabled">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_set_enabled(bool enabled);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>启用或禁用 Bluetooth 适配器</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>请求将适配器生命周期状态变为 ON 或 OFF。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>完成状态通过 callbacks.adapter_state_changed 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>callbacks.adapter_state_changed 携带 het_bt_adapter_state_event_t，其值为 HET_BT_ADAPTER_STATE_ON 或 HET_BT_ADAPTER_STATE_OFF。如果禁用操作清除了可见性，还可能触发 callbacks.adapter_properties_changed，并携带 HET_BT_ADAPTER_CHANGE_SCAN_MODE。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">enabled</span></code></p></td>
+<td><p>bool</p></td>
+<td><p>in</p></td>
+<td><p>true 表示启用 Bluetooth；false 表示禁用 Bluetooth。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>返回 0 并不表示适配器状态已发生变化；请等待 callbacks.adapter_state_changed，或轮询 het_bt_get_adapter_status()。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>禁用 Bluetooth 可能会断开设备连接并清除临时配对请求。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-set-discoverable">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_set_discoverable(bool discoverable);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设置适配器可发现扫描模式</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>请求扫描模式 CONNECTABLE 或 CONNECTABLE_DISCOVERABLE。当 discoverable 为 false 且 Bluetooth 已启用时，适配器保持可连接，但不可被发现。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>完成状态通过 callbacks.adapter_properties_changed 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>callbacks.adapter_properties_changed 在 changed_fields 中携带 HET_BT_ADAPTER_CHANGE_SCAN_MODE。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">discoverable</span></code></p></td>
+<td><p>bool</p></td>
+<td><p>in</p></td>
+<td><p>CONNECTABLE_DISCOVERABLE 为 true；CONNECTABLE 为 false。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>此操作不是设备发现，而是控制本适配器对其他设备是否可见。请使用 het_bt_start_discovery() 扫描远程设备。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>如果 Bluetooth 为 OFF，公共扫描模式为 HET_BT_ADAPTER_SCAN_MODE_NONE。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-start-discovery">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_start_discovery(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>开始发现远程设备</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>启动发现会话并刷新当前已发现设备列表。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>callbacks.discovery_state_changed 报告 HET_BT_DISCOVERY_EVENT_STARTED。对于可见设备，callbacks.device 报告 HET_BT_DEVICE_EVENT_FOUND。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_DISCOVERY_EVENT_STARTED，以及零个或多个 HET_BT_DEVICE_EVENT_FOUND 事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或发现已在进行时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>设备发现是异步操作。使用 het_bt_get_discovered_devices() 读取当前扫描会话快照。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>在某些控制器上，设备发现可能暂时影响重连策略。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-stop-discovery">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_stop_discovery(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>停止发现远程设备</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>callbacks.discovery_state_changed 报告 HET_BT_DISCOVERY_EVENT_FINISHED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_DISCOVERY_EVENT_FINISHED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或发现已停止时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>在服务启动新会话或清除缓存之前，本次发现会话中已报告的设备结果仍可通过 het_bt_get_discovered_devices() 获取。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-get-discovered-devices">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_get_discovered_devices(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-list-t"><span class="std std-ref">het_bt_device_list_t</span></a> *devices);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取已发现设备快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>以固定容量数组返回当前发现会话列表。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此获取接口仅读取当前发现会话快照，不会触发回调。快照由通过 het_bt_start_discovery() 启动的发现会话填充：发现开始/结束通过 callbacks.discovery_state_changed 报告，会话期间发现或更新的设备通过 callbacks.device 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">devices</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-list-t"><span class="std std-ref">het_bt_device_list_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收已发现设备列表。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；如果服务中的设备数量超出公共数组容量但返回的前缀有效，则返回 -ENOSPC；其他情况返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>此列表是快照，不是迭代器或实时视图。如果 UI 需要当前数据，请在收到设备事件后重新查询。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-get-bonded-devices">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_get_bonded_devices(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-list-t"><span class="std std-ref">het_bt_device_list_t</span></a> *devices);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取已绑定设备快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此获取接口不会触发回调。绑定变化通过 callbacks.device 以 HET_BT_DEVICE_EVENT_BOND_CHANGED 传递。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">devices</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-list-t"><span class="std std-ref">het_bt_device_list_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收已绑定设备列表。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；如果服务中的设备数量超出公共数组容量但返回的前缀有效，则返回 -ENOSPC；其他情况返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>请将此对象视为快照列表。不要将数组索引用作持久设备标识；请使用 Bluetooth 地址。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-get-device">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_get_device(const char *address, <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-t"><span class="std std-ref">het_bt_device_t</span></a> *device);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取一个设备快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此获取接口不会触发回调。设备变化通过 callbacks.device 传递。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>Bluetooth 地址，例如“01:23:45:67:89:AB”。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">device</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-device-t"><span class="std std-ref">het_bt_device_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收设备快照。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；失败时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>设备事件回调已携带设备快照；当 APP 需要在处理事件后或进入页面前刷新状态时，此获取接口仍然有用。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-set-device-alias">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_set_device_alias(const char *address, const char *alias);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设置设备 alias</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>如果设备快照发生变化，后续可能会触发 callbacks.device。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>根据服务状态，可能产生 HET_BT_DEVICE_EVENT_FOUND，或携带新 alias 上下文的其他设备更新事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">alias</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>用户可见 alias。根据服务策略，空字符串会清除 alias 或将其设置为空。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>接受时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>不要假定 alias 在函数返回后立即可见。如果 UI 状态必须精确，请在收到设备回调后重新查询 het_bt_get_device()。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-pair">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_pair(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>开始与远程设备绑定</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>callbacks.pairing 报告 UI 请求，例如 HET_BT_PAIRING_EVENT_REQUEST_PIN、HET_BT_PAIRING_EVENT_REQUEST_PASSKEY、HET_BT_PAIRING_EVENT_REQUEST_CONFIRMATION 或 HET_BT_PAIRING_EVENT_AUTHORIZE_SERVICE。最终绑定结果通过 callbacks.device 以 HET_BT_DEVICE_EVENT_BOND_CHANGED 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>可能产生 HET_BT_PAIRING_EVENT_* 事件、HET_BT_PAIRING_EVENT_CLEARED 和 HET_BT_DEVICE_EVENT_BOND_CHANGED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>配对 request_id 仅在进程内有效。请从收到 callbacks.pairing 的同一进程应答。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>配对成功不会通过 callbacks.pairing 报告；请检查 callbacks.device 和 event-&gt;device.bond_state。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-unpair">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_unpair(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>解除与远程设备的绑定</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>当绑定状态变为 HET_BT_BOND_STATE_NONE 时，callbacks.device 报告 HET_BT_DEVICE_EVENT_BOND_CHANGED。如果服务移除缓存设备，还可能触发设备移除事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_DEVICE_EVENT_BOND_CHANGED，以及可能的 HET_BT_DEVICE_EVENT_REMOVED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>解除绑定可能会断开活动的 Profile。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-connect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_connect(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>连接经典 Bluetooth/Profile 传输</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>当前产品实现使用此 API 将本地 A2DP Source Profile 连接到远程 Audio Sink，例如 Bluetooth 音箱或耳机。访问 BLE/GATT 服务时，请使用 het_bt_gatt_connect()。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>随着各 Profile 建立连接，callbacks.device 报告 HET_BT_DEVICE_EVENT_PROFILE_CHANGED。请求失败通过返回值报告；如果有完成事件，也会通过类型化回调状态报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_DEVICE_EVENT_PROFILE_CHANGED，其中 changed_profiles 设置为受影响的 Profile 掩码。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>请求成功并不保证音频路由可立即使用。对于 A2DP Source 播放，请等待 hetosaudiod 报告其 BT_A2DP 输出路由可用后再开始播放。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-disconnect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_disconnect(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>断开经典 Bluetooth/Profile 传输</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>随着各 Profile 断开连接，callbacks.device 报告 HET_BT_DEVICE_EVENT_PROFILE_CHANGED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_DEVICE_EVENT_PROFILE_CHANGED，其中 changed_profiles 设置为受影响的 Profile 掩码。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>此操作会断开应用可见的 Profile 状态，但不等同于解除绑定。请使用 het_bt_unpair() 解除绑定。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="bt-het-bt-gatt-h">
+<h2>bt/het_bt_gatt.h<a class="headerlink" href="#bt-het-bt-gatt-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>HETOS Bluetooth GATT APP API</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>GATT API 流程如下：按设备地址连接，等待服务就绪，查询服务/特征快照，然后使用面向应用的句柄进行操作。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>句柄是缓存令牌，不是内部对象标识符或持久化存储 ID。重新连接或收到服务就绪事件后，请重新获取句柄。</p>
+</div>
+</div>
+<section id="id1">
+<h3>函数<a class="headerlink" href="#id1" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-connect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_connect(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>连接 BLE/GATT 通路</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>address 用于选择远程设备。链路就绪且服务解析完成后，APP 会收到 HET_BT_GATT_EVENT_SERVICES_READY。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>callbacks.gatt 报告 HET_BT_GATT_EVENT_SERVICES_READY。如果设备需要认证，可能通过 callbacks.pairing 请求配对。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>成功时产生 HET_BT_GATT_EVENT_SERVICES_READY。认证流程还可能产生 HET_BT_PAIRING_EVENT_* 和 HET_BT_DEVICE_EVENT_BOND_CHANGED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>返回 0 表示请求已接受，并不表示服务已就绪。请等待 HET_BT_GATT_EVENT_SERVICES_READY，再调用服务/特征值获取接口。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-disconnect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_disconnect(const char *address);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>断开 BLE/GATT 通路</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>callbacks.device 可能针对 GATT Profile 状态报告 HET_BT_DEVICE_EVENT_PROFILE_CHANGED。不保证 callbacks.gatt 会报告断开完成。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>可能产生 HET_BT_DEVICE_EVENT_PROFILE_CHANGED，其中 changed_profiles 包含 HET_BT_PROFILE_GATT。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受或已满足时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>断开连接后，应将此设备的缓存句柄视为失效。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-get-services">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_get_services(const char *address, <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-service-list-t"><span class="std std-ref">het_bt_gatt_service_list_t</span></a> *services);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取 GATT 服务快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此获取接口不会触发回调。请在 callbacks.gatt 传递 HET_BT_GATT_EVENT_SERVICES_READY 后调用。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">address</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>远程 Bluetooth 地址。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">services</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-service-list-t"><span class="std std-ref">het_bt_gatt_service_list_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收服务列表。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；如果服务列表被截断但返回的前缀有效，则返回 -ENOSPC；其他情况返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>在服务就绪前调用可能返回空列表或服务错误。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-get-characteristics">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_get_characteristics(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a> service_handle, <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-characteristic-list-t"><span class="std std-ref">het_bt_gatt_characteristic_list_t</span></a> *characteristics);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取服务下的特征</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>此获取接口不会触发回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>不生成事件。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">service_handle</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>由 het_bt_gatt_get_services() 返回的 service handle。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">characteristics</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-characteristic-list-t"><span class="std std-ref">het_bt_gatt_characteristic_list_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收特征列表。不得为 NULL。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0；如果列表被截断但返回的前缀有效，则返回 -ENOSPC；其他情况返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>service_handle 必须属于当前缓存的 GATT 数据库。重新连接后请重新获取。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-read">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_read(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a> characteristic_handle);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>按句柄读取特征</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>完成状态通过 callbacks.gatt 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>callbacks.gatt 携带 HET_BT_GATT_EVENT_READ_COMPLETE。如果存在值，event-&gt;value_present 为 true，且 event-&gt;value 仅在回调执行期间有效。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">characteristic_handle</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>当前缓存中的特征句柄。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>返回 0 表示读取操作已排队，并不表示读取已完成。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>读取受保护的特征可能触发 callbacks.pairing。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-write">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_write(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a> characteristic_handle, <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-byte-view-t"><span class="std std-ref">het_bt_byte_view_t</span></a> value, <a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-write-mode-t"><span class="std std-ref">het_bt_gatt_write_mode_t</span></a> mode);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>按句柄写入特征</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>完成状态通过 callbacks.gatt 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>callbacks.gatt 携带 HET_BT_GATT_EVENT_WRITE_COMPLETE。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">characteristic_handle</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>当前缓存中的特征句柄。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">value</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-byte-view-t"><span class="std std-ref">het_bt_byte_view_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>要写入的字节视图。仅当 value.len 为 0 时，value.data 才可以为 NULL。</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">mode</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-write-mode-t"><span class="std std-ref">het_bt_gatt_write_mode_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>写入模式。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>HET_BT_GATT_WRITE_COMMAND 对应无响应写入。对于命令写入，某些设备不会报告可靠的远程完成状态。</p>
+</div>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>此函数返回前，不要释放或修改栈数据。库在构造请求时会复制这些字节。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-bt-function-het-bt-gatt-set-notification">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_bt_gatt_set_notification(<a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a> characteristic_handle, bool enable);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>启用或禁用特征通知</p>
+</div>
+<div class="hetos-api-section hetos-api-section-callbacks docutils container">
+<p class="rubric">回调</p>
+<p>通知状态完成和传入值通过 callbacks.gatt 报告。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-events docutils container">
+<p class="rubric">事件</p>
+<p>HET_BT_GATT_EVENT_NOTIFY_CHANGED 报告通知状态。远程传入的更新使用 HET_BT_GATT_EVENT_VALUE_CHANGED。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">characteristic_handle</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t"><span class="std std-ref">het_bt_gatt_attr_handle_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>当前缓存中的特征句柄。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">enable</span></code></p></td>
+<td><p>bool</p></td>
+<td><p>in</p></td>
+<td><p>true 表示启用通知/指示；false 表示禁用。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>请求已接受时返回 0；拒绝时返回负 errno/服务错误码。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>仅在服务就绪且特征属性包含 HET_BT_GATT_PROP_NOTIFY 或 HET_BT_GATT_PROP_INDICATE 后启用通知。</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="bt-het-bt-types-h">
+<h2>bt/het_bt_types.h<a class="headerlink" href="#bt-het-bt-types-h" title="Link to this heading"></a></h2>
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Bluetooth 公共类型</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>此文件定义 het_bt.h、het_bt_gatt.h、het_bt_pairing.h 和 het_bt_diagnostic.h 共用的 APP 可见数据模型。这些类型有意保持精简：APP 代码看到的是公共状态、快照和类型化事件，而不是实现细节或服务私有结构。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>回调载荷指针和字节视图仅在传递它们的回调执行期间有效。</p>
+</div>
+</div>
+<section id="macros">
+<h3>宏<a class="headerlink" href="#macros" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-addr-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_ADDR_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_ADDR_LEN 18</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Bluetooth 地址字符串的最大长度（包括 NUL）</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-name-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_NAME_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_NAME_LEN 64</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>本地或远程名称的最大长度（包括 NUL）</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-alias-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_ALIAS_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_ALIAS_LEN 64</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>alias 的最大长度（包括 NUL）</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-device-num">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_DEVICE_NUM</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_DEVICE_NUM 64</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>单次快照返回的最大设备数量</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-uuid-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_UUID_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_UUID_LEN 40</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>UUID 字符串的最大长度（包括 NUL）</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-pin-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_PIN_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_PIN_LEN 17</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>PIN 字符串的最大长度（包括 NUL）</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-gatt-service-num">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_GATT_SERVICE_NUM</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_GATT_SERVICE_NUM 32</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>单次快照返回的 GATT 服务最大数量</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-gatt-characteristic-num">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_GATT_CHARACTERISTIC_NUM</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_GATT_CHARACTERISTIC_NUM 64</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>单次快照返回的 GATT 特征最大数量</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-bt-macro-het-bt-max-gatt-value-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_BT_MAX_GATT_VALUE_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_BT_MAX_GATT_VALUE_LEN 512</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>回调携带的 GATT 值最大字节数</p>
+</div>
+</div>
+</div>
+</section>
+<section id="data-types">
+<h3>数据类型<a class="headerlink" href="#data-types" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-status-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_status_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_OK</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">                 </span><span class="cm">/**&lt; Success */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-1</span><span class="p">,</span><span class="w">           </span><span class="cm">/**&lt; Unknown failure */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_BUSY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-2</span><span class="p">,</span><span class="w">              </span><span class="cm">/**&lt; Service or controller is busy */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_TIMEOUT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-3</span><span class="p">,</span><span class="w">           </span><span class="cm">/**&lt; Operation timed out */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_AUTH_FAILED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-4</span><span class="p">,</span><span class="w">       </span><span class="cm">/**&lt; Authentication failed */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_REJECTED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-5</span><span class="p">,</span><span class="w">          </span><span class="cm">/**&lt; Request rejected */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_NOT_SUPPORTED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-6</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; Feature not supported */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_SYSTEM_ERROR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-7</span><span class="p">,</span><span class="w">      </span><span class="cm">/**&lt; System or service error */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_NOT_READY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-8</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; Adapter or service not ready */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_NOT_FOUND</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-9</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; Requested object not found */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_INVALID_ARGUMENT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-10</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Invalid argument */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_ALREADY_EXISTS</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-11</span><span class="p">,</span><span class="w">   </span><span class="cm">/**&lt; Object already exists */</span>
+<span class="w">    </span><span class="n">HET_BT_STATUS_TRANSPORT_ERROR</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">-12</span><span class="w">   </span><span class="cm">/**&lt; Service transport error */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_status_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>公共状态值</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>API 函数成功时返回 0，失败时返回负 errno/服务错误码。回调载荷使用此枚举报告异步完成或失败状态。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-state-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_state_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_STATE_OFF</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; Adapter is off */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_STATE_TURNING_ON</span><span class="p">,</span><span class="w">  </span><span class="cm">/**&lt; Adapter is turning on */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_STATE_ON</span><span class="p">,</span><span class="w">          </span><span class="cm">/**&lt; Adapter is on */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_STATE_TURNING_OFF</span><span class="w">  </span><span class="cm">/**&lt; Adapter is turning off */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_state_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器生命周期状态</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 het_bt_get_adapter_status() 和 callbacks.adapter_state_changed 报告。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-scan-mode-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_scan_mode_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_SCAN_MODE_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">                  </span><span class="cm">/**&lt; Not connectable/discoverable */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_SCAN_MODE_CONNECTABLE</span><span class="p">,</span><span class="w">               </span><span class="cm">/**&lt; Connectable, not discoverable */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_SCAN_MODE_CONNECTABLE_DISCOVERABLE</span><span class="w">   </span><span class="cm">/**&lt; Connectable and discoverable */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_scan_mode_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器扫描模式</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>CONNECTABLE 表示远程已绑定设备或指定地址的设备可以连接，但此适配器不可被发现。CONNECTABLE_DISCOVERABLE 表示可连接且对远程发现可见。NONE 表示从 APP 视角看 Bluetooth 已关闭。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_TYPE_UNKNOWN</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Unknown */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_TYPE_CLASSIC</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; BR/EDR classic device */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_TYPE_LE</span><span class="p">,</span><span class="w">          </span><span class="cm">/**&lt; BLE device */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_TYPE_DUAL</span><span class="w">         </span><span class="cm">/**&lt; Dual-mode device */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_device_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>远程设备类型</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-connection-state-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_connection_state_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_CONNECTION_STATE_DISCONNECTED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Disconnected */</span>
+<span class="w">    </span><span class="n">HET_BT_CONNECTION_STATE_CONNECTING</span><span class="p">,</span><span class="w">       </span><span class="cm">/**&lt; Connecting */</span>
+<span class="w">    </span><span class="n">HET_BT_CONNECTION_STATE_CONNECTED</span><span class="p">,</span><span class="w">        </span><span class="cm">/**&lt; Connected */</span>
+<span class="w">    </span><span class="n">HET_BT_CONNECTION_STATE_DISCONNECTING</span><span class="w">     </span><span class="cm">/**&lt; Disconnecting */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_connection_state_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设备或 Profile 连接状态</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-bond-state-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_bond_state_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_BOND_STATE_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Not bonded */</span>
+<span class="w">    </span><span class="n">HET_BT_BOND_STATE_BONDING</span><span class="p">,</span><span class="w">  </span><span class="cm">/**&lt; Bonding in progress */</span>
+<span class="w">    </span><span class="n">HET_BT_BOND_STATE_BONDED</span><span class="w">    </span><span class="cm">/**&lt; Bonded */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_bond_state_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Bluetooth 绑定状态</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-profile-mask-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_profile_mask_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">               </span><span class="cm">/**&lt; No profile */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_A2DP_SOURCE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Local A2DP Source to remote Audio Sink */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_HFP</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; HFP hands-free profile */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_HID</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; HID profile */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_SPP</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; SPP profile */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_PAN</span><span class="w">  </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span><span class="w">         </span><span class="cm">/**&lt; PAN profile */</span>
+<span class="w">    </span><span class="n">HET_BT_PROFILE_GATT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">5</span><span class="w">          </span><span class="cm">/**&lt; GATT profile route */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_profile_mask_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Bluetooth Profile 掩码</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>使用按位 OR 组合各值。设备回调使用 changed_profiles 指示受影响的 Profile。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-property-mask-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_property_mask_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">                    </span><span class="cm">/**&lt; No property */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_READ</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">              </span><span class="cm">/**&lt; Read supported */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_WRITE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">             </span><span class="cm">/**&lt; Write request supported */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_WRITE_NO_RESPONSE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Write command supported */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_NOTIFY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">            </span><span class="cm">/**&lt; Notify supported */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_PROP_INDICATE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">4</span><span class="w">           </span><span class="cm">/**&lt; Indicate supported */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_property_mask_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 特征属性掩码</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>使用按位 OR 组合各值。例如：HET_BT_GATT_PROP_READ | HET_BT_GATT_PROP_NOTIFY。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-write-mode-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_write_mode_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_WRITE_DEFAULT</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Service default write type */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_WRITE_REQUEST</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; Write request with response */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_WRITE_COMMAND</span><span class="w">      </span><span class="cm">/**&lt; Write command without response */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_write_mode_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 写入模式</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-byte-view-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_byte_view_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="kt">uint8_t</span><span class="w"> </span><span class="o">*</span><span class="n">data</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Byte pointer */</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">len</span><span class="p">;</span><span class="w">        </span><span class="cm">/**&lt; Byte length */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_byte_view_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>非持有型字节视图</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>对于回调值，data 仅在回调执行期间有效。对于写 API，data 只需在 API 返回前保持有效。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-status-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_status_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_adapter_state_t</span><span class="w"> </span><span class="n">state</span><span class="p">;</span><span class="w">         </span><span class="cm">/**&lt; Lifecycle state */</span>
+<span class="w">    </span><span class="n">het_bt_adapter_scan_mode_t</span><span class="w"> </span><span class="n">scan_mode</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Adapter scan mode */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">address</span><span class="p">[</span><span class="n">HET_BT_MAX_ADDR_LEN</span><span class="p">];</span><span class="w">    </span><span class="cm">/**&lt; Local adapter address */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">name</span><span class="p">[</span><span class="n">HET_BT_MAX_NAME_LEN</span><span class="p">];</span><span class="w">       </span><span class="cm">/**&lt; Local adapter name */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_status_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>公共适配器状态快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 het_bt_get_adapter_status() 返回，并由 het_bt_adapter_properties_event_t 携带。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-change-mask-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_change_mask_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">              </span><span class="cm">/**&lt; No field changed */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_STATE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">       </span><span class="cm">/**&lt; Lifecycle state changed */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_SCAN_MODE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span><span class="w">   </span><span class="cm">/**&lt; Scan mode changed */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_LOCAL_ADDRESS</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Local address changed */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_LOCAL_NAME</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1u</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span><span class="w">  </span><span class="cm">/**&lt; Local name changed */</span>
+<span class="w">    </span><span class="n">HET_BT_ADAPTER_CHANGE_ALL</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">HET_BT_ADAPTER_CHANGE_STATE</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                                </span><span class="n">HET_BT_ADAPTER_CHANGE_SCAN_MODE</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                                </span><span class="n">HET_BT_ADAPTER_CHANGE_LOCAL_ADDRESS</span><span class="w"> </span><span class="o">|</span>
+<span class="w">                                </span><span class="n">HET_BT_ADAPTER_CHANGE_LOCAL_NAME</span><span class="w"> </span><span class="cm">/**&lt; All public adapter fields */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_change_mask_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器字段变更掩码</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>HET_BT_ADAPTER_CHANGE_STATE 用于状态事件。属性事件会屏蔽该位，仅使用扫描模式、本地地址和本地名称。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">address</span><span class="p">[</span><span class="n">HET_BT_MAX_ADDR_LEN</span><span class="p">];</span><span class="w">                 </span><span class="cm">/**&lt; Remote address */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">name</span><span class="p">[</span><span class="n">HET_BT_MAX_NAME_LEN</span><span class="p">];</span><span class="w">                    </span><span class="cm">/**&lt; Remote name */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">alias</span><span class="p">[</span><span class="n">HET_BT_MAX_ALIAS_LEN</span><span class="p">];</span><span class="w">                  </span><span class="cm">/**&lt; User-visible alias */</span>
+<span class="w">    </span><span class="kt">int16_t</span><span class="w"> </span><span class="n">rssi</span><span class="p">;</span><span class="w">                                      </span><span class="cm">/**&lt; RSSI when known */</span>
+<span class="w">    </span><span class="n">het_bt_device_type_t</span><span class="w"> </span><span class="n">device_type</span><span class="p">;</span><span class="w">                  </span><span class="cm">/**&lt; Device type */</span>
+<span class="w">    </span><span class="n">het_bt_bond_state_t</span><span class="w"> </span><span class="n">bond_state</span><span class="p">;</span><span class="w">                    </span><span class="cm">/**&lt; Bond state */</span>
+<span class="w">    </span><span class="n">het_bt_connection_state_t</span><span class="w"> </span><span class="n">connection_state</span><span class="p">;</span><span class="w">        </span><span class="cm">/**&lt; Public connection state */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">supported_profiles</span><span class="p">;</span><span class="w">                       </span><span class="cm">/**&lt; Supported profile mask */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">connected_profiles</span><span class="p">;</span><span class="w">                       </span><span class="cm">/**&lt; Connected profile mask */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_device_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>完整的公共设备快照</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由设备快照获取接口返回。使用 address 作为稳定标识。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-state-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_state_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">             </span><span class="cm">/**&lt; Event status */</span>
+<span class="w">    </span><span class="n">het_bt_adapter_state_t</span><span class="w"> </span><span class="n">state</span><span class="p">;</span><span class="w">       </span><span class="cm">/**&lt; Current adapter state */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_state_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器生命周期事件</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.adapter_state_changed 传递。通常由 het_bt_set_enabled() 或服务自身的适配器状态变化触发。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-properties-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_properties_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">             </span><span class="cm">/**&lt; Event status */</span>
+<span class="w">    </span><span class="n">het_bt_adapter_status_t</span><span class="w"> </span><span class="n">current</span><span class="p">;</span><span class="w">    </span><span class="cm">/**&lt; Current adapter snapshot */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">changed_fields</span><span class="p">;</span><span class="w">            </span><span class="cm">/**&lt; Non-state het_bt_adapter_change_mask_t bits */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_adapter_properties_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器属性事件</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.adapter_properties_changed 传递。此事件仅报告公共适配器属性：扫描模式、本地地址和本地名称。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-discovery-event-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_discovery_event_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_DISCOVERY_EVENT_STARTED</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Discovery started */</span>
+<span class="w">    </span><span class="n">HET_BT_DISCOVERY_EVENT_FINISHED</span><span class="w">     </span><span class="cm">/**&lt; Discovery finished */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_discovery_event_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>发现事件类型</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-discovery-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_discovery_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_discovery_event_type_t</span><span class="w"> </span><span class="n">type</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Started or finished */</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">             </span><span class="cm">/**&lt; Event status */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_discovery_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>发现状态事件</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.discovery_state_changed 传递。设备结果通过 callbacks.device 单独传递。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-event-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_event_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_EVENT_FOUND</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">      </span><span class="cm">/**&lt; Device found or updated */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_EVENT_REMOVED</span><span class="p">,</span><span class="w">        </span><span class="cm">/**&lt; Device removed from visible cache */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_EVENT_BOND_CHANGED</span><span class="p">,</span><span class="w">   </span><span class="cm">/**&lt; Bond state changed */</span>
+<span class="w">    </span><span class="n">HET_BT_DEVICE_EVENT_PROFILE_CHANGED</span><span class="w"> </span><span class="cm">/**&lt; Profile connection state changed */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_device_event_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设备事件类型</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_device_event_type_t</span><span class="w"> </span><span class="n">type</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Device event type */</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">          </span><span class="cm">/**&lt; Event status */</span>
+<span class="w">    </span><span class="n">het_bt_device_t</span><span class="w"> </span><span class="n">device</span><span class="p">;</span><span class="w">          </span><span class="cm">/**&lt; Device snapshot */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">changed_profiles</span><span class="p">;</span><span class="w">       </span><span class="cm">/**&lt; Affected profiles for PROFILE_CHANGED */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_device_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设备事件载荷</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.device 传递。device 是事件发出时远程设备的当前公共快照。对于 HET_BT_DEVICE_EVENT_PROFILE_CHANGED，changed_profiles 是事件上下文。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-pairing-event-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_pairing_event_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w">                 </span><span class="cm">/**&lt; No pairing event */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_REQUEST_PIN</span><span class="p">,</span><span class="w">              </span><span class="cm">/**&lt; APP should enter a PIN */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_DISPLAY_PIN</span><span class="p">,</span><span class="w">              </span><span class="cm">/**&lt; APP should display a PIN */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_REQUEST_PASSKEY</span><span class="p">,</span><span class="w">          </span><span class="cm">/**&lt; APP should enter a passkey */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_DISPLAY_PASSKEY</span><span class="p">,</span><span class="w">          </span><span class="cm">/**&lt; APP should display a passkey */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_REQUEST_CONFIRMATION</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; APP should confirm displayed value */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_REQUEST_AUTHORIZATION</span><span class="p">,</span><span class="w">    </span><span class="cm">/**&lt; APP should authorize pairing */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_AUTHORIZE_SERVICE</span><span class="p">,</span><span class="w">        </span><span class="cm">/**&lt; APP should authorize a service UUID */</span>
+<span class="w">    </span><span class="n">HET_BT_PAIRING_EVENT_CLEARED</span><span class="w">                   </span><span class="cm">/**&lt; Current pairing request cleared */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_pairing_event_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>配对事件类型</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-pairing-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_pairing_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_pairing_event_type_t</span><span class="w"> </span><span class="n">type</span><span class="p">;</span><span class="w">      </span><span class="cm">/**&lt; Pairing event type */</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">                </span><span class="cm">/**&lt; Event status */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">request_id</span><span class="p">;</span><span class="w">                   </span><span class="cm">/**&lt; Process-local reply token */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">address</span><span class="p">[</span><span class="n">HET_BT_MAX_ADDR_LEN</span><span class="p">];</span><span class="w">     </span><span class="cm">/**&lt; Remote address */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">display_value</span><span class="p">[</span><span class="n">HET_BT_MAX_PIN_LEN</span><span class="p">];</span><span class="cm">/**&lt; PIN/passkey text to display when applicable */</span>
+<span class="w">    </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">passkey</span><span class="p">;</span><span class="w">                      </span><span class="cm">/**&lt; Numeric passkey when applicable */</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">entered</span><span class="p">;</span><span class="w">                      </span><span class="cm">/**&lt; Entered digits count for display passkey */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">service_uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="cm">/**&lt; Service UUID for authorization */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_pairing_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>配对事件载荷</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.pairing 传递。het_bt_pairing_*() 应答 API 需要 request_id。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-attr-handle-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_attr_handle_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">uint32_t</span><span class="w"> </span><span class="n">het_bt_gatt_attr_handle_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>面向应用的 GATT 属性句柄</p>
+</div>
+<div class="hetos-api-section hetos-api-section-warning docutils container">
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>句柄仅对当前缓存的 GATT 数据库有效。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-service-info-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_service_info_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_gatt_attr_handle_t</span><span class="w"> </span><span class="n">handle</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Service handle */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="w">   </span><span class="cm">/**&lt; Service UUID */</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">primary</span><span class="p">;</span><span class="w">                     </span><span class="cm">/**&lt; Primary service flag */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_service_info_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 服务信息</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-characteristic-info-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_characteristic_info_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_gatt_attr_handle_t</span><span class="w"> </span><span class="n">handle</span><span class="p">;</span><span class="w">        </span><span class="cm">/**&lt; Characteristic handle */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">service_uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="w">  </span><span class="cm">/**&lt; Parent service UUID */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="w">          </span><span class="cm">/**&lt; Characteristic UUID */</span>
+<span class="w">    </span><span class="n">het_bt_gatt_property_mask_t</span><span class="w"> </span><span class="n">properties</span><span class="p">;</span><span class="w">  </span><span class="cm">/**&lt; Property mask */</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">notifying</span><span class="p">;</span><span class="w">                          </span><span class="cm">/**&lt; Current notify state */</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">value_cached</span><span class="p">;</span><span class="w">                       </span><span class="cm">/**&lt; Service has cached value */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_characteristic_info_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 特征信息</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-list-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_list_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">count</span><span class="p">;</span><span class="w">                                      </span><span class="cm">/**&lt; Number of valid entries */</span>
+<span class="w">    </span><span class="n">het_bt_device_t</span><span class="w"> </span><span class="n">devices</span><span class="p">[</span><span class="n">HET_BT_MAX_DEVICE_NUM</span><span class="p">];</span><span class="w">      </span><span class="cm">/**&lt; Device entries */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_device_list_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>固定容量的设备列表快照</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-service-list-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_service_list_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">count</span><span class="p">;</span><span class="w">                                              </span><span class="cm">/**&lt; Number of valid entries */</span>
+<span class="w">    </span><span class="n">het_bt_gatt_service_info_t</span><span class="w"> </span><span class="n">services</span><span class="p">[</span><span class="n">HET_BT_MAX_GATT_SERVICE_NUM</span><span class="p">];</span><span class="w"> </span><span class="cm">/**&lt; Service entries */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_service_list_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>固定容量的 GATT 服务列表快照</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-characteristic-list-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_characteristic_list_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="kt">uint16_t</span><span class="w"> </span><span class="n">count</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Number of valid entries */</span>
+<span class="w">    </span><span class="n">het_bt_gatt_characteristic_info_t</span><span class="w"> </span><span class="n">characteristics</span><span class="p">[</span><span class="n">HET_BT_MAX_GATT_CHARACTERISTIC_NUM</span><span class="p">];</span><span class="w"> </span><span class="cm">/**&lt; Characteristic entries */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_characteristic_list_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>固定容量的 GATT 特征列表快照</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-event-type-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_event_type_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_EVENT_SERVICES_READY</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="cm">/**&lt; Services resolved after connect */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_EVENT_READ_COMPLETE</span><span class="p">,</span><span class="w">      </span><span class="cm">/**&lt; Read request completed */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_EVENT_WRITE_COMPLETE</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; Write request completed */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_EVENT_NOTIFY_CHANGED</span><span class="p">,</span><span class="w">     </span><span class="cm">/**&lt; Notify state changed */</span>
+<span class="w">    </span><span class="n">HET_BT_GATT_EVENT_VALUE_CHANGED</span><span class="w">       </span><span class="cm">/**&lt; Remote value notification/indication */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_event_type_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 事件类型</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="n">het_bt_gatt_event_type_t</span><span class="w"> </span><span class="n">type</span><span class="p">;</span><span class="w">                 </span><span class="cm">/**&lt; GATT event type */</span>
+<span class="w">    </span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">;</span><span class="w">                        </span><span class="cm">/**&lt; Event status */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">address</span><span class="p">[</span><span class="n">HET_BT_MAX_ADDR_LEN</span><span class="p">];</span><span class="w">             </span><span class="cm">/**&lt; Remote address */</span>
+<span class="w">    </span><span class="n">het_bt_gatt_attr_handle_t</span><span class="w"> </span><span class="n">characteristic_handle</span><span class="p">;</span><span class="w"> </span><span class="cm">/**&lt; Characteristic handle when applicable */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">service_uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="w">        </span><span class="cm">/**&lt; Service UUID when known */</span>
+<span class="w">    </span><span class="kt">char</span><span class="w"> </span><span class="n">characteristic_uuid</span><span class="p">[</span><span class="n">HET_BT_MAX_UUID_LEN</span><span class="p">];</span><span class="w"> </span><span class="cm">/**&lt; Characteristic UUID when known */</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">value_present</span><span class="p">;</span><span class="w">                            </span><span class="cm">/**&lt; true when value is present, even if len is 0 */</span>
+<span class="w">    </span><span class="n">het_bt_byte_view_t</span><span class="w"> </span><span class="n">value</span><span class="p">;</span><span class="w">                      </span><span class="cm">/**&lt; Value bytes, valid only during callback */</span>
+<span class="w">    </span><span class="kt">bool</span><span class="w"> </span><span class="n">notify_enabled</span><span class="p">;</span><span class="w">                           </span><span class="cm">/**&lt; Notify state for NOTIFY_CHANGED */</span>
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_gatt_event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 事件载荷</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>由 callbacks.gatt 传递。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-ready-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_ready_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_ready_callback_t</span><span class="p">)(</span><span class="n">het_bt_status_t</span><span class="w"> </span><span class="n">status</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>就绪回调</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>事件订阅激活后，由 het_bt_init() 触发。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-state-changed-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_state_changed_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_adapter_state_changed_callback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_adapter_state_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span>
+<span class="w">                                                        </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器生命周期回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-adapter-properties-changed-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_adapter_properties_changed_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_adapter_properties_changed_callback_t</span><span class="p">)(</span>
+<span class="w">    </span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_adapter_properties_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span>
+<span class="w">    </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>适配器属性回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-discovery-state-changed-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_discovery_state_changed_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_discovery_state_changed_callback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_discovery_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span>
+<span class="w">                                                          </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>发现状态回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-device-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_device_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_device_callback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_device_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>设备事件回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-pairing-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_pairing_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_pairing_callback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_pairing_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>配对事件回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-gatt-callback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_gatt_callback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">het_bt_gatt_callback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">het_bt_gatt_event_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>GATT 事件回调</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-bt-data-type-het-bt-callbacks-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">het_bt_callbacks_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief hetosbtd became reachable and event subscription is active.</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_ready_callback_t</span><span class="w"> </span><span class="n">ready</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief Adapter lifecycle state changed</span>
+<span class="cm">     *</span>
+<span class="cm">     * Usually triggered by het_bt_set_enabled() or service-owned adapter state</span>
+<span class="cm">     * changes. Carries het_bt_adapter_state_event_t.</span>
+<span class="cm">     *</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_adapter_state_changed_callback_t</span><span class="w"> </span><span class="n">adapter_state_changed</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief Adapter public properties changed</span>
+<span class="cm">     *</span>
+<span class="cm">     * Reports scan mode, local address or local name changes. Check</span>
+<span class="cm">     * event-&gt;changed_fields.</span>
+<span class="cm">     *</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_adapter_properties_changed_callback_t</span><span class="w"> </span><span class="n">adapter_properties_changed</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief Discovery started or finished</span>
+<span class="cm">     *</span>
+<span class="cm">     * Device results are delivered by device callback.</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_discovery_state_changed_callback_t</span><span class="w"> </span><span class="n">discovery_state_changed</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief Device found/removed, bond changed or profile changed.</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_device_callback_t</span><span class="w"> </span><span class="n">device</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief Pairing UI request/display/clear</span>
+<span class="cm">     *</span>
+<span class="cm">     * Pair completion is reported by device callback with</span>
+<span class="cm">     * HET_BT_DEVICE_EVENT_BOND_CHANGED.</span>
+<span class="cm">     *</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_pairing_callback_t</span><span class="w"> </span><span class="n">pairing</span><span class="p">;</span>
+
+<span class="w">    </span><span class="cm">/**</span>
+<span class="cm">     * @brief GATT services/read/write/notify/value events.</span>
+<span class="cm">     */</span>
+<span class="w">    </span><span class="n">het_bt_gatt_callback_t</span><span class="w"> </span><span class="n">gatt</span><span class="p">;</span>
+
+<span class="p">}</span><span class="w"> </span><span class="n">het_bt_callbacks_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>APP 回调表</p>
+</div>
+<div class="hetos-api-section hetos-api-section-details docutils container">
+<p class="rubric">详细信息</p>
+<p>所有回调均为可选项。仅注册 APP 所需的回调。回调在 Bluetooth 客户端事件线程中调用，而不是在 APP 主线程中调用。</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="backlight.html" class="btn btn-neutral float-left" title="背光" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="camera.html" class="btn btn-neutral float-right" title="摄像头" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

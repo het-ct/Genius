@@ -1,0 +1,1662 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="zh-CN" data-content_root="../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WLAN &mdash; Genius SDK开发手册</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../zh-cn/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../zh-cn/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../zh-cn/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../_static/documentation_options.js?v=6878f8f7"></script>
+      <script src="../../../../../zh-cn/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../zh-cn/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../zh-cn/_static/translations.js?v=beaddf03"></script>
+      <script src="../../../../../zh-cn/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../zh-cn/_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../../genindex.html" />
+    <link rel="search" title="搜索" href="../../../search.html" />
+    <link rel="next" title="集成示例" href="../examples.html" />
+    <link rel="prev" title="传感器" href="sensor.html" />
+  <link rel="stylesheet" href="../../../../../_shared/genius.css">
+  <script src="../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../index.html" class="icon icon-home">
+            Genius SDK开发手册
+              <img src="../../../../../zh-cn/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../../../zh-cn/linux/application_sdk/modules/wlan.html">v2.0</option><option value="0.1" data-href="../../../../zh-cn/linux/application_sdk/modules/wlan.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../get_started/environment_setup/index.html">环境配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">建议准备事项</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Android 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Linux 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">验证检查清单</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html">配置工具环境（Windows）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot 和 ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART 配置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">安装串口终端模拟器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/overview.html#delivery-model">交付模式</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/android_development.html">Android 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/android_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html">MediaTek 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html">Rockchip 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/faq.html">FAQ</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#boot-flow">启动流程</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html">MT8365 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-sequence">启动顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#power-on">上电</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#linux-kernel">Linux 内核</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/mt8365_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html">RK3566 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/rk3566_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html">i.MX8MM 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/boot_flow/imx8mm_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#partition-layout">分区布局</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8365_partition_layout.html">MT8365 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/mt8385_partition_layout.html">MT8385 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/partition_layout/rk3566_partition_layout.html">RK3566 分区布局</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html">MT8365 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8365_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html">MT8385 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/secure_boot/mt8385_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html">AVB 概述</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#vbmeta-image-layout">vbmeta 镜像布局</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#header">头部</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#authentication-data">认证数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#auxiliary-data">辅助数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#descriptor-types">Descriptor 类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#rsa-public-key">RSA 公钥</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#runtime-verification-sequence">运行时验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#validation-notes">验证说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android/boot_architecture/avb/overview.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/kernel_development.html">内核开发</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/mt8365.html">MT8365 板级适配</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_bring_up/rk3566.html">RK3566 板级适配</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#product-assets">产品资源</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/modifying_board_assets.html#validation">验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/display.html">显示</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/audio.html">音频</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/camera.html">摄像头</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/touch.html">触摸</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/board_porting_guide/wireless.html">无线连接</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android/board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/application_sdk/index.html">Android 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/application_sdk/index.html#planned-structure">规划结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#android-images">Android 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../android/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../overview.html#delivery-model">传递模型</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../linux_development.html">Linux 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../linux_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">下载 NXP Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">添加 HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">下载 MTK Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">下载 RK Buildroot 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot 和内核构建</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">烧录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../faq.html">常见问题</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#build">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#runtime">运行时</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#boot-flow">启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#image-layout">镜像布局</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">启动链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">安全存储</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">固件签名模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../boot_architecture.html#update-strategy">更新策略</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../kernel_development.html">内核开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#kernel-configuration">内核配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#device-tree">设备树</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../kernel_development.html#driver-validation">驱动验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#bring-up-order">板级适配顺序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_bring_up.html#required-evidence">所需证据</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../modifying_board_assets.html#build-the-modified-component">构建修改后的组件</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#porting-checklist">移植检查清单</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../board_porting_guide.html#acceptance-criteria">验收标准</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="../index.html">HETOS Linux 应用 SDK</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../hetosapi.html">SDK 概述</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../hetosapi.html#sdk-documentation-scope">SDK 文档范围</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../layout.html">SDK 软件包结构</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../layout.html#packaging-principles">打包原则</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../sdk_headers_manifest.html">SDK 头文件参考</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="index.html">模块 API 参考</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="backlight.html">背光</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="camera.html">摄像头</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="common.html">通用类型和定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="common.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="communication.html">通信</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="crypto.html">加密</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="deviceinfo.html">设备信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="power.html">电源管理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="power.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="sensor.html">传感器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="current reference internal" href="#">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../examples.html">集成示例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../examples.html#example-directory">示例目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#linux-images">Linux 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">硬件平台</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../hardware_platforms/index.html">硬件平台</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html">RK3566 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-edp">eDP 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#display-lvds">LVDS 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/rk3566_osm.html#bring-up-notes">板级适配说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../hardware_platforms/imx8mm_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html">MT8365 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">相关 EVK 和文档</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../hardware_platforms/mt8365_osm.html#pin-definition">引脚定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../tools/index.html">工具</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../tools/index.html#tool-categories">工具分类</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">支持与许可</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../support_license/index.html">支持与许可</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#support-workflow">支持流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../support_license/index.html#license">许可</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../index.html">Genius SDK开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../index.html">HETOS Linux 应用 SDK</a></li>
+      <li class="breadcrumb-item"><a href="index.html">模块 API 参考</a></li>
+    <li class="breadcrumb-item active">WLAN</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="选择语言" title="选择语言">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>简体中文</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../en/linux/application_sdk/modules/wlan.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class=""
+       >
+      <span>English</span>
+    </a>
+    <a href="../../../../zh-cn/linux/application_sdk/modules/wlan.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>简体中文</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="wlan">
+<h1>WLAN<a class="headerlink" href="#wlan" title="Link to this heading"></a></h1>
+<p>WLAN SDK 提供 Wi-Fi 客户端接口，用于适配器初始化、状态查询、扫描、连接管理和无线配置。</p>
+<p>应用通过此模块集成 Wi-Fi 功能，由 HETOS 网络服务屏蔽 supplicant、驱动和板级差异。</p>
+<section id="exported-headers">
+<h2>导出的头文件<a class="headerlink" href="#exported-headers" title="Link to this heading"></a></h2>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>SDK 头文件</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">wlan/het_wlan.h</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">wlan/het_wlan_datatype.h</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="wlan-het-wlan-h">
+<h2>wlan/het_wlan.h<a class="headerlink" href="#wlan-het-wlan-h" title="Link to this heading"></a></h2>
+<section id="functions">
+<h3>函数<a class="headerlink" href="#functions" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-init">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_init(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>初始化 Wi-Fi 客户端库。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-uninit">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_uninit(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>反初始化 Wi-Fi 客户端库。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-dhcp">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_dhcp(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>在当前 Wi-Fi 接口上运行 DHCP。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是旧版兼容 API。新应用代码应优先采用服务驱动流程并响应 `IP_ACQUIRED`。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-get-status">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_get_status(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-status-t"><span class="std std-ref">HET_WLAN_Status_t</span></a> *status);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>查询当前 Wi-Fi 连接状态。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">status</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-status-t"><span class="std std-ref">HET_WLAN_Status_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收当前状态快照。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-update-config">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_update_config(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>保存当前 Wi-Fi 后端配置。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是旧版兼容 API。新应用代码不应依赖后端持久化细节。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-list-check">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_list_check(const char *apName);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>检查指定 SSID 是否已存在于记忆网络中。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">apName</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标 SSID。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>找到时返回 1，未找到时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是旧版兼容 API。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-scan">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_scan(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-scanresult-t"><span class="std std-ref">HET_WLAN_ScanResult_t</span></a> *pstResult);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>执行同步 Wi-Fi 扫描并返回扫描列表。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pstResult</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-scanresult-t"><span class="std std-ref">HET_WLAN_ScanResult_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收扫描结果。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-get-scan-results">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_get_scan_results(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-scanresult-t"><span class="std std-ref">HET_WLAN_ScanResult_t</span></a> *pstResult);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取最新缓存的 Wi-Fi 扫描结果。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pstResult</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-scanresult-t"><span class="std std-ref">HET_WLAN_ScanResult_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收扫描结果。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-get-saved-networks">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_get_saved_networks(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-savednetworklist-t"><span class="std std-ref">HET_WLAN_SavedNetworkList_t</span></a> *pstResult);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>获取记忆的 Wi-Fi 网络列表。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pstResult</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-savednetworklist-t"><span class="std std-ref">HET_WLAN_SavedNetworkList_t</span></a> *</p></td>
+<td><p>out</p></td>
+<td><p>接收记忆网络列表。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>`het_wlan_forget()` 使用此列表返回的 SSID。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-connect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_connect(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-connectparam-t"><span class="std std-ref">HET_WLAN_ConnectParam_t</span></a> *pstConnParam);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>同步连接到指定的 Wi-Fi 网络。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pstConnParam</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-connectparam-t"><span class="std std-ref">HET_WLAN_ConnectParam_t</span></a> *</p></td>
+<td><p>in</p></td>
+<td><p>连接参数。新代码仅需提供 SSID 和密码。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>这是兼容性 API。服务会忽略 `pstConnParam-&gt;eSecurity`，并在内部根据扫描结果解析安全模式。新应用代码应优先使用 `het_wlan_connect_by_ssid()`。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-connect-by-ssid">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_connect_by_ssid(const char *ssid, const char *password);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>仅使用 SSID 和密码连接到指定的 Wi-Fi 网络。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ssid</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标 SSID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">password</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标密码；开放网络可传入 NULL/空值，重新连接记忆的 SSID 时也可传入 NULL/空值。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>Wi-Fi 服务在内部解析安全模式。如果已保存该 SSID，调用方可以传入 NULL 或空密码，直接复用已保存的网络配置。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-disconnect">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_disconnect(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>断开当前 Wi-Fi 网络连接。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-forget">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_forget(const char *apName);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>删除所有与指定 SSID 匹配的已保存网络配置。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">apName</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标 SSID。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-calc-signal-level">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_calc_signal_level(int rssi);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>将 RSSI 转换为适合 UI 显示的信号等级。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">rssi</span></code></p></td>
+<td><p>int</p></td>
+<td><p>in</p></td>
+<td><p>RSSI 值，单位为 dBm。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>信号格数。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>使用面向产品的固定 RSSI 阈值，而不是线性刻度，使 UI 信号格在常见的 `-60 dBm` 至 `-90 dBm` 工作范围内保持稳定。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-scan-async">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_scan_async(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>发起异步 Wi-Fi 扫描。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>回调报告 `SCAN_DONE` 后，应用应调用 `het_wlan_get_scan_results()`。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-connect-async">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_connect_async(const <a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-connectparam-t"><span class="std std-ref">HET_WLAN_ConnectParam_t</span></a> *pstConnParam);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>发起异步 Wi-Fi 连接。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">pstConnParam</span></code></p></td>
+<td><p>const <a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-connectparam-t"><span class="std std-ref">HET_WLAN_ConnectParam_t</span></a> *</p></td>
+<td><p>in</p></td>
+<td><p>连接参数。新代码仅需提供 SSID 和密码。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>回调仅报告状态变化。应用应通过 `het_wlan_get_status()` 查询详细信息。服务会忽略 `pstConnParam-&gt;eSecurity`。新应用代码应优先使用 `het_wlan_connect_async_by_ssid()`。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-connect-async-by-ssid">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_connect_async_by_ssid(const char *ssid, const char *password);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>仅使用 SSID 和密码发起异步 Wi-Fi 连接。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">ssid</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标 SSID。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">password</span></code></p></td>
+<td><p>const char *</p></td>
+<td><p>in</p></td>
+<td><p>目标密码；开放网络可传入 NULL/空值，重新连接记忆的 SSID 时也可传入 NULL/空值。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>Wi-Fi 服务在内部解析安全模式。如果已保存该 SSID，调用方可以传入 NULL 或空密码，直接复用已保存的网络配置。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-register-event-callback">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_register_event_callback(<a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-eventcallback-t"><span class="std std-ref">HET_WLAN_EventCallback_t</span></a> callback, void *user_data);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>注册 Wi-Fi 事件回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-parameters docutils container">
+<p class="rubric">参数</p>
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>参数</p></th>
+<th class="head"><p>类型</p></th>
+<th class="head"><p>方向</p></th>
+<th class="head"><p>说明</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">callback</span></code></p></td>
+<td><p><a class="reference internal" href="#hetos-sdk-wlan-data-type-het-wlan-eventcallback-t"><span class="std std-ref">HET_WLAN_EventCallback_t</span></a></p></td>
+<td><p>in</p></td>
+<td><p>回调函数。</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">user_data</span></code></p></td>
+<td><p>void *</p></td>
+<td><p>in</p></td>
+<td><p>传递给回调的用户上下文。</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>此设计遵循 Android 风格的“轻通知 + 查询详情”模型。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-function docutils container" id="hetos-sdk-wlan-function-het-wlan-unregister-event-callback">
+<div class="hetos-api-signature-title docutils container">
+<pre class="literal-block">int het_wlan_unregister_event_callback(void);</pre>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>注销 Wi-Fi 事件回调。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-return-value docutils container">
+<p class="rubric">返回值</p>
+<ul class="simple">
+<li><p>成功时返回 0，失败时返回负值。</p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="wlan-het-wlan-datatype-h">
+<h2>wlan/het_wlan_datatype.h<a class="headerlink" href="#wlan-het-wlan-datatype-h" title="Link to this heading"></a></h2>
+<section id="macros">
+<h3>宏<a class="headerlink" href="#macros" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-macro docutils container" id="hetos-sdk-wlan-macro-het-wlan-flags-len">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_FLAGS_LEN</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="cp">#define HET_WLAN_FLAGS_LEN 256</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>扫描 flags 字符串的最大长度。</p>
+</div>
+</div>
+</div>
+</section>
+<section id="data-types">
+<h3>数据类型<a class="headerlink" href="#data-types" title="Link to this heading"></a></h3>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-security-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Security_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_UNKNOWTYPE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">1</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_WEP</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">2</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_WPA</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">3</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_WPA2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="mi">4</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_SECURITY_MAX</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mh">0xff</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_Security_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-networktype-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_NetworkType_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_NETWORKTYPE_STA</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_NETWORKTYPE_MAX</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_NetworkType_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-wpastatus-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_WPAStatus_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">WPA_DISCONNECTED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_INTERFACE_DISABLED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_INACTIVE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_SCANNING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_AUTHENTICATING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_ASSOCIATING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_ASSOCIATED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_4WAY_HANDSHAKE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_GROUP_HANDSHAKE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">WPA_COMPLETED</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_WPAStatus_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-apinfo-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_APInfo_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">HET_WLAN_APInfo_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">signal</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">bssid</span><span class="p">[</span><span class="n">HET_WLAN_BSSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">frequency</span><span class="p">[</span><span class="n">HET_WLAN_FREQ_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">ssid</span><span class="p">[</span><span class="n">HET_WLAN_MAX_SSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="n">HET_WLAN_Security_e</span><span class="w"> </span><span class="n">eSecurity</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_APInfo_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Wi-Fi 接入点扫描项。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-scanresult-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_ScanResult_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">HET_WLAN_ScanResult_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">u8APNumber</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_WLAN_APInfo_t</span><span class="w"> </span><span class="n">stAPInfo</span><span class="p">[</span><span class="n">HET_WLAN_MAX_APINFO_NUM</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_ScanResult_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Wi-Fi 扫描结果列表。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-savednetworkinfo-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_SavedNetworkInfo_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">HET_WLAN_SavedNetworkInfo_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">ssid</span><span class="p">[</span><span class="n">HET_WLAN_MAX_SSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">bssid</span><span class="p">[</span><span class="n">HET_WLAN_BSSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">u8IsCurrent</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">u8IsDisabled</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_SavedNetworkInfo_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>记忆的 Wi-Fi 网络项。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-savednetworklist-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_SavedNetworkList_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">HET_WLAN_SavedNetworkList_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">u8NetworkNumber</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_WLAN_SavedNetworkInfo_t</span>
+<span class="w">        </span><span class="n">stNetworkInfo</span><span class="p">[</span><span class="n">HET_WLAN_MAX_SAVED_NETWORK_NUM</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_SavedNetworkList_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>记忆的 Wi-Fi 网络列表。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-status-sta-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Status_sta_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span><span class="w"> </span><span class="nc">HET_WLAN_Status_sta_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">int</span><span class="w"> </span><span class="n">id</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">bssid</span><span class="p">[</span><span class="n">HET_WLAN_BSSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">freq</span><span class="p">[</span><span class="n">HET_WLAN_FREQ_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">ssid</span><span class="p">[</span><span class="n">HET_WLAN_MAX_SSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">key_mgmt</span><span class="p">[</span><span class="mi">32</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">address</span><span class="p">[</span><span class="n">HET_WLAN_BSSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">ip_address</span><span class="p">[</span><span class="mi">64</span><span class="p">];</span>
+<span class="w">    </span><span class="n">HET_WLAN_WPAStatus_e</span><span class="w"> </span><span class="n">state</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_WLAN_NetworkType_e</span><span class="w"> </span><span class="n">mode</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_Status_sta_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Station 模式 Wi-Fi 状态。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-status-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Status_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">union</span><span class="w"> </span><span class="nc">HET_WLAN_Status_s</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_WLAN_Status_sta_t</span><span class="w"> </span><span class="n">stStaStatus</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_Status_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>公共 Wi-Fi 状态容器。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-connectparam-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_ConnectParam_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_WLAN_Security_e</span><span class="w"> </span><span class="n">eSecurity</span><span class="p">;</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">au8SSId</span><span class="p">[</span><span class="n">HET_WLAN_MAX_SSID_LEN</span><span class="p">];</span>
+<span class="w">    </span><span class="kt">unsigned</span><span class="w"> </span><span class="kt">char</span><span class="w"> </span><span class="n">au8Password</span><span class="p">[</span><span class="n">HET_WLAN_MAX_PASSWD_LEN</span><span class="p">];</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_ConnectParam_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>Wi-Fi 连接参数。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>保留 `eSecurity` 仅用于兼容旧应用代码的源代码。新的 Wi-Fi 服务会在内部根据扫描结果或服务端回退规则解析实际安全类型。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-eventtype-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_EventType_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_READY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_STATE_CHANGED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_SCAN_DONE</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_CONNECTING</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_CONNECTED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_DISCONNECTED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_IP_ACQUIRED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_EVENT_ERROR</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_EventType_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-reason-e">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Reason_e</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">enum</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_NONE</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="mi">0</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_UNKNOWN</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_AUTH_FAILED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_AP_NOT_FOUND</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_DHCP_FAILED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_TIMEOUT</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_BUSY</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_SCAN_FAILED</span><span class="p">,</span>
+<span class="w">    </span><span class="n">E_HET_WLAN_REASON_SYSTEM_ERROR</span><span class="p">,</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_Reason_e</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-notify-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Notify_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="k">struct</span>
+<span class="p">{</span>
+<span class="w">    </span><span class="n">HET_WLAN_EventType_e</span><span class="w"> </span><span class="n">eEventType</span><span class="p">;</span>
+<span class="w">    </span><span class="n">HET_WLAN_Reason_e</span><span class="w"> </span><span class="n">eReason</span><span class="p">;</span>
+<span class="p">}</span><span class="w"> </span><span class="n">HET_WLAN_Notify_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>轻量级的面向应用的 Wi-Fi 事件通知。</p>
+</div>
+<div class="hetos-api-section hetos-api-section-note docutils container">
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>与 Android broadcast/callback 类似，此处仅报告发生的变化。详细状态应单独查询。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-event-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_Event_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="n">HET_WLAN_Notify_t</span><span class="w"> </span><span class="n">HET_WLAN_Event_t</span><span class="p">;</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+<div class="hetos-api-item hetos-api-kind-data-type docutils container" id="hetos-sdk-wlan-data-type-het-wlan-eventcallback-t">
+<div class="hetos-api-signature-title docutils container">
+<p class="rubric">HET_WLAN_EventCallback_t</p>
+</div>
+<div class="hetos-api-declaration docutils container">
+<div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">typedef</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="p">(</span><span class="o">*</span><span class="n">HET_WLAN_EventCallback_t</span><span class="p">)(</span><span class="k">const</span><span class="w"> </span><span class="n">HET_WLAN_Notify_t</span><span class="w"> </span><span class="o">*</span><span class="n">event</span><span class="p">,</span>
+<span class="w">                                         </span><span class="kt">void</span><span class="w"> </span><span class="o">*</span><span class="n">user_data</span><span class="p">);</span>
+</pre></div>
+</div>
+</div>
+<div class="hetos-api-body docutils container">
+<div class="hetos-api-section hetos-api-section-description docutils container">
+<p class="rubric">说明</p>
+<p>导出的 SDK 头文件中没有可用的公共说明。</p>
+</div>
+</div>
+</div>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="sensor.html" class="btn btn-neutral float-left" title="传感器" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="../examples.html" class="btn btn-neutral float-right" title="集成示例" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>

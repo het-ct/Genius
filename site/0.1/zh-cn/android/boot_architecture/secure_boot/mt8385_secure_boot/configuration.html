@@ -1,0 +1,1049 @@
+
+
+<!DOCTYPE html>
+<html data-chip="rk3566" data-release="0.1" class="writer-html5" lang="zh-CN" data-content_root="../../../../">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MT8385 Secure Boot 配置 &mdash; Genius SDK开发手册</title>
+      <link rel="stylesheet" type="text/css" href="../../../../../../zh-cn/_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="../../../../../../zh-cn/_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="../../../../../../zh-cn/_static/sphinx-design.min.css?v=95c83b7e" />
+      <link rel="stylesheet" type="text/css" href="../../../../../../zh-cn/_static/css/custom.css?v=139d83e4" />
+      <link rel="stylesheet" type="text/css" href="../../../../../../zh-cn/_static/css/brand.css?v=67527d5a" />
+
+
+      <script src="../../../../../../zh-cn/_static/jquery.js?v=5d32c60e"></script>
+      <script src="../../../../../../zh-cn/_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="../../../../_static/documentation_options.js?v=6878f8f7"></script>
+      <script src="../../../../../../zh-cn/_static/doctools.js?v=9bcbadda"></script>
+      <script src="../../../../../../zh-cn/_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../../../../../../zh-cn/_static/translations.js?v=beaddf03"></script>
+      <script src="../../../../../../zh-cn/_static/design-tabs.js?v=f930bc37"></script>
+    <script src="../../../../../../zh-cn/_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="../../../../genindex.html" />
+    <link rel="search" title="搜索" href="../../../../search.html" />
+    <link rel="next" title="AVB 概述" href="../../avb/overview.html" />
+    <link rel="prev" title="MT8385 安全启动" href="index.html" />
+  <link rel="stylesheet" href="../../../../../../_shared/genius.css">
+  <script src="../../../../../../_shared/genius.js"></script>
+</head>
+
+<body class="wy-body-for-nav">
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+
+
+          <a href="../../../../index.html" class="icon icon-home">
+            Genius SDK开发手册
+              <img src="../../../../../../zh-cn/_static/het_logo.png" class="logo" alt="Logo"/>
+          </a>
+<div class="sdk-doc-selectors"><label class="sdk-chip-switch sdk-navigation-select"><span class="fa fa-cube" aria-hidden="true"></span><select id="sdk-chip" aria-label="选择芯片"><option value="rk3566" selected>RK3566</option><option value="mt8365">MT8365</option><option value="imx8mm">i.MX8MM</option></select></label><label class="sdk-version-switch sdk-navigation-select"><span class="fa fa-code-fork" aria-hidden="true"></span><select id="sdk-version" aria-label="选择文档版本"><option value="2.0" data-href="../../../../../../zh-cn/android/boot_architecture/secure_boot/mt8385_secure_boot/configuration.html">v2.0</option><option value="0.1" data-href="../../../../../zh-cn/android/boot_architecture/secure_boot/mt8385_secure_boot/configuration.html" selected>v0.1</option></select></label></div>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="../../../../search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">快速入门指南</span></p>
+<ul>
+<li class="toctree-l1" data-kit="mt8365"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk.html">MT8365 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html">MT8365 EVK Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/mt8365_evk/mt8365_evk_android_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="rk3566"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk.html">RK3566 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html">RK3566 EVK Android 11 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/rk3566_evk/rk3566_evk_androidq_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+<li class="toctree-l1" data-kit="imx8mm"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk.html">i.MX8MM 评估套件</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html">i.MX8MM 评估套件 Android 演示</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#setup-pc-environment">配置 PC 环境</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#kit-hardware-installation">套件硬件安装</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#connect-to-the-serial-console">连接串口控制台</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../quick_start_guides/imx8mm_evk/imx8mm_evk_androids_demo.html#flash-the-image">烧录镜像</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">开始使用</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../get_started/environment_setup/index.html">环境配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html">配置编译环境（Linux）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html#host-requirements">主机要求</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html#recommended-preparation">建议准备事项</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html#example-android-build-flow">Android 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html#example-linux-build-flow">Linux 构建流程示例</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_build_environment_linux.html#validation-checklist">验证检查清单</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../get_started/environment_setup/setup_tool_environment_windows.html">配置工具环境（Windows）</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_tool_environment_windows.html#fastboot-and-adb">Fastboot 和 ADB</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_tool_environment_windows.html#uart-setup">UART 配置</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../get_started/environment_setup/setup_tool_environment_windows.html#install-a-serial-terminal-emulator">安装串口终端模拟器</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Android</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="../../../overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../overview.html#delivery-model">交付模式</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../android_development.html">Android 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../android_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html">MediaTek 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/mediatek_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html">Rockchip 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#command-format">命令格式</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#project">项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#build-type">构建类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#module">模块</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#variant">Variant</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#package-option">打包选项</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#common-build-commands">常用构建命令</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#typical-development-flow">典型开发流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#output-files">输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#important-output-files">重要输出文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#failure-handling">失败处理</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#usage-notes">使用说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../android_development/platform_build_guides/rockchip_build_guide.html#command-quick-reference">命令速查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../faq.html">FAQ</a></li>
+<li class="toctree-l1 current"><a class="reference internal" href="../../../boot_architecture.html">启动架构</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="../../../boot_architecture.html#boot-flow">启动流程</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html">MT8365 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#boot-sequence">启动顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#power-on">上电</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#boot-rom">Boot ROM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#preloader">Preloader</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#little-kernel">Little Kernel</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#linux-kernel">Linux 内核</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#android-init">Android Init</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#android-framework">Android Framework</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/mt8365_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html">RK3566 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/rk3566_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html">i.MX8MM 启动流程</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html#overview">概述</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html#boot-stages">启动阶段</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html#image-responsibilities">镜像职责</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html#validation-checklist">验证检查清单</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../boot_flow/imx8mm_boot_flow.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../boot_architecture.html#partition-layout">分区布局</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../partition_layout/mt8365_partition_layout.html">MT8365 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../partition_layout/mt8385_partition_layout.html">MT8385 分区布局</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../partition_layout/rk3566_partition_layout.html">RK3566 分区布局</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="reference internal" href="../../../boot_architecture.html#secure-boot">安全启动</a><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="../mt8365_secure_boot/index.html">MT8365 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../mt8365_secure_boot/index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../mt8365_secure_boot/index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../mt8365_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+<li class="toctree-l3 current"><a class="reference internal" href="index.html">MT8385 安全启动</a><ul class="current">
+<li class="toctree-l4"><a class="reference internal" href="index.html#certificate-chain">证书链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="index.html#verification-sequence">验证顺序</a></li>
+<li class="toctree-l4 current"><a class="reference internal" href="index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../boot_architecture.html#avb">AVB</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../avb/overview.html">AVB 概述</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#vbmeta-image-layout">vbmeta 镜像布局</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#header">头部</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#authentication-data">认证数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#auxiliary-data">辅助数据</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#descriptor-types">Descriptor 类型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#rsa-public-key">RSA 公钥</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#runtime-verification-sequence">运行时验证顺序</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#validation-notes">验证说明</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../avb/overview.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../kernel_development.html">内核开发</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_bring_up/mt8365.html">MT8365 板级适配</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_bring_up/rk3566.html">RK3566 板级适配</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../modifying_board_assets.html#product-assets">产品资源</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../modifying_board_assets.html#validation">验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_porting_guide/display.html">显示</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/display/mt8365_lcm_porting.html">MT8365</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/display/rk3566_multi_screen_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_porting_guide/audio.html">音频</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/audio/rk3566_codec_porting.html">RK3566</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_porting_guide/camera.html">摄像头</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/camera/mt8365_camera_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_porting_guide/touch.html">触摸</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/touch/mt8365_touch_porting.html">MT8365</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../board_porting_guide/wireless.html">无线连接</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../board_porting_guide/wireless/rk3566_cyw43438_porting.html">RK3566</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../application_sdk/index.html">Android 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../application_sdk/index.html#planned-structure">规划结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../releases.html#android-images">Android 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Linux</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/overview.html">概述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/overview.html#platform-scope">平台范围</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/overview.html#delivery-model">传递模型</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/linux_development.html">Linux 开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/index.html">平台编译指南</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html">NXP i.MX Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#download-the-nxp-yocto-project">下载 NXP Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#add-the-hetos-layer">添加 HETOS Layer</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/nxp_imx_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html">MediaTek Yocto 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-host">构建主机</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#download-the-mtk-yocto-project">下载 MTK Yocto 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/mediatek_yocto_build_guide.html#standalone-build-and-flashing">独立构建和烧录</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html">Rockchip Buildroot 编译指南</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#repository-baseline">仓库基线</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#download-the-rk-buildroot-project">下载 RK Buildroot 项目</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#build-the-system-image">构建系统镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#generate-the-sdk">生成 SDK</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#u-boot-and-kernel-builds">U-Boot 和内核构建</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/linux_development/platform_build_guides/rockchip_buildroot_build_guide.html#flashing">烧录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/faq.html">常见问题</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/faq.html#build">构建</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/faq.html#runtime">运行时</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/faq.html#sdk">SDK</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/boot_architecture.html">启动架构</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/boot_architecture.html#boot-flow">启动流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/boot_architecture.html#image-layout">镜像布局</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/boot_architecture.html#secure-boot">安全启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html">RK3506 安全启动</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#boot-chain">启动链</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#secure-storage">安全存储</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#verification-flow">验证流程</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#firmware-signing-model">固件签名模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/boot_architecture/secure_boot/rk3506_secure_boot/index.html#enablement-workflow">启用流程</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/boot_architecture.html#update-strategy">更新策略</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/kernel_development.html">内核开发</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/kernel_development.html#kernel-configuration">内核配置</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/kernel_development.html#device-tree">设备树</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/kernel_development.html#driver-validation">驱动验证</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/board_bring_up.html">板级适配</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/board_bring_up.html#bring-up-order">板级适配顺序</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/board_bring_up.html#required-evidence">所需证据</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/modifying_board_assets.html">板级资源配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/modifying_board_assets.html#build-the-modified-component">构建修改后的组件</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/bsp_user_guide.html">BSP 用户指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/bsp_user_guide.html#recommended-topics">推荐主题</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/board_porting_guide.html">板级移植指南</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/board_porting_guide.html#porting-checklist">移植检查清单</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/board_porting_guide.html#acceptance-criteria">验收标准</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/application_sdk/index.html">HETOS Linux 应用 SDK</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/application_sdk/hetosapi.html">SDK 概述</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/hetosapi.html#sdk-documentation-scope">SDK 文档范围</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/application_sdk/layout.html">SDK 软件包结构</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/layout.html#packaging-principles">打包原则</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/application_sdk/sdk_headers_manifest.html">SDK 头文件参考</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/application_sdk/modules/index.html">模块 API 参考</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/backlight.html">背光</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/backlight.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/backlight.html#backlight-hetbacklight-h">backlight/hetbacklight.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/bt.html">Bluetooth</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/bt.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/bt.html#bt-het-bt-h">bt/het_bt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/bt.html#bt-het-bt-gatt-h">bt/het_bt_gatt.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/bt.html#bt-het-bt-types-h">bt/het_bt_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html">摄像头</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#camera-het-camera-app-h">camera/het_camera_app.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#camera-het-camera-datatype-h">camera/het_camera_datatype.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#camera-het-camera-h">camera/het_camera.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#camera-het-camera-internal-h">camera/het_camera_internal.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/camera.html#camera-hetv4l2-h">camera/hetv4l2.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/common.html">通用类型和定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/common.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/common.html#common-hetos-errno-h">common/hetos_errno.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/common.html#common-hetos-proto-h">common/hetos_proto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html">通信</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html#communication-het-comm-client-h">communication/het_comm_client.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html#communication-het-comm-types-h">communication/het_comm_types.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html#communication-het-comm-coffee-h">communication/het_comm_coffee.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/communication.html#communication-het-comm-oven-h">communication/het_comm_oven.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/crypto.html">加密</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/crypto.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/crypto.html#crypto-hetcrypto-h">crypto/hetcrypto.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/deviceinfo.html">设备信息</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/deviceinfo.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/deviceinfo.html#deviceinfo-hetdeviceinfo-h">deviceinfo/hetdeviceinfo.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/ota.html">OTA</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/ota.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/ota.html#ota-het-ota-h">ota/het_ota.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/power.html">电源管理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/power.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/power.html#power-het-power-h">power/het_power.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/power.html#power-het-power-types-h">power/het_power_types.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/sensor.html">传感器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/sensor.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-h">sensor/het_sensor.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/sensor.html#sensor-het-sensor-datatype-h">sensor/het_sensor_datatype.h</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/modules/wlan.html">WLAN</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/wlan.html#exported-headers">导出的头文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-h">wlan/het_wlan.h</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../linux/application_sdk/modules/wlan.html#wlan-het-wlan-datatype-h">wlan/het_wlan_datatype.h</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/application_sdk/examples.html">集成示例</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../linux/application_sdk/examples.html#example-directory">示例目录</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/download.html">下载</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../../../../linux/releases.html">发布版本</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/releases.html#linux-images">Linux 镜像</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../linux/releases.html#related-pages">相关页面</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">硬件平台</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../hardware_platforms/index.html">硬件平台</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html">RK3566 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#rk3566-soc-functional-block-diagram">RK3566 SoC 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#osm-rk3566-module-block-diagram">OSM-RK3566 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#adc">ADC</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#can">CAN</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#display-edp">eDP 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#display-lvds">LVDS 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/rk3566_osm.html#bring-up-notes">板级适配说明</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html">IMX8MM OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#document-figures">文档图示</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#module-outline-and-footprint-overview">模块外形与封装概览</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#osm-l-mechanical-dimensions">OSM-L 机械尺寸</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#i-mx-8m-mini-functional-block-diagram">i.MX 8M Mini 功能框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#osm-imx8mm-module-block-diagram">OSM-IMX8MM 模块框图</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#lga662-ball-map">LGA662 焊球图</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#pin-definition">引脚定义</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#pwr-gnd-ctrl">电源、GND 和控制</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#jtag">JTAG</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#pwm">PWM</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#uart">UART</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#ethernet">以太网</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#pcie">PCIE</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#gpio">GPIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#sdio">SDIO</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#spi">SPI</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#i2c">I2C</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#i2s">I2S</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#usb">USB</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#display-common">显示通用信号</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#display-mipi-dsi">MIPI DSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#display-mipi-csi">MIPI CSI 显示</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#reserved">预留</a></li>
+<li class="toctree-l4"><a class="reference internal" href="../../../../hardware_platforms/imx8mm_osm.html#vendor-defined">厂商定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../hardware_platforms/mt8365_osm.html">MT8365 OSM 板卡</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/mt8365_osm.html#product-overview">产品概述</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/mt8365_osm.html#related-evk-and-documents">相关 EVK 和文档</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/mt8365_osm.html#technical-specifications">技术规格</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../../../hardware_platforms/mt8365_osm.html#pin-definition">引脚定义</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">工具</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../tools/index.html">工具</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../tools/index.html#tool-categories">工具分类</a></li>
+</ul>
+</li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">支持与许可</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../../../../support_license/index.html">支持与许可</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="../../../../support_license/index.html#support-workflow">支持流程</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../../../../support_license/index.html#license">许可</a></li>
+</ul>
+</li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="../../../../index.html">Genius SDK开发手册</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+    <li><a href="../../../../index.html" class="icon icon-home" aria-label="Home"></a></li>
+      <li class="breadcrumb-item"><a href="../../../boot_architecture.html">启动架构</a></li>
+      <li class="breadcrumb-item"><a href="index.html">MT8385 安全启动</a></li>
+    <li class="breadcrumb-item active">MT8385 Secure Boot 配置</li>
+    <li class="wy-breadcrumbs-aside hetos-breadcrumb-actions">
+
+<details class="hetos-language-switcher">
+  <summary aria-label="选择语言" title="选择语言">
+    <span class="fa fa-globe" aria-hidden="true"></span>
+    <span>简体中文</span>
+    <span class="fa fa-caret-down" aria-hidden="true"></span>
+  </summary>
+  <div class="hetos-language-menu" role="menu">
+    <a href="../../../../../en/android/boot_architecture/secure_boot/mt8385_secure_boot/configuration.html"
+       lang="en"
+       hreflang="en"
+       role="menuitem"
+       class=""
+       >
+      <span>English</span>
+    </a>
+    <a href="../../../../../zh-cn/android/boot_architecture/secure_boot/mt8385_secure_boot/configuration.html"
+       lang="zh-CN"
+       hreflang="zh-CN"
+       role="menuitem"
+       class="is-active"
+       aria-current="page">
+      <span>简体中文</span>
+      <span class="fa fa-check" aria-hidden="true"></span>
+    </a>
+  </div>
+</details>
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+
+  <section id="mt8385-secure-boot-configuration">
+<h1>MT8385 Secure Boot 配置<a class="headerlink" href="#mt8385-secure-boot-configuration" title="Link to this heading"></a></h1>
+<p>本页面记录 Android 软件交付的 MT8385 secure boot 配置流程，包括密钥生成、密钥头文件部署、secure boot 构建开关、preloader 签名、镜像签名、download agent 签名、认证文件生成、eFuse 烧录和烧录后验证。</p>
+<div class="admonition important">
+<p class="admonition-title">重要</p>
+<p>请在受控签名环境中保管私钥。以下路径和命令描述工程流程；生产签名应与项目密钥管理策略集成。</p>
+</div>
+<section id="secure-features-configurations">
+<h2>安全功能配置<a class="headerlink" href="#secure-features-configurations" title="Link to this heading"></a></h2>
+<p>生成一对密钥（包括私钥和公钥）。使用 vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/ 下的 pem_to_der.py，将密钥格式转换为 der。</p>
+<section id="generate-key-pair">
+<h3>生成密钥对<a class="headerlink" href="#generate-key-pair" title="Link to this heading"></a></h3>
+<section id="generate-root-key-command">
+<h4>生成根密钥的命令<a class="headerlink" href="#generate-root-key-command" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>openssl genrsa -out root_prvk.pem 2048
+python pem_to_der.py root_prvk.pem root_prvk.der
+openssl rsa -in root_prvk.pem -pubout &gt; root_pubk.pem
+python pem_to_der.py root_pubk.pem root_pubk.der
+</pre></div>
+</div>
+</section>
+<section id="generate-image-key-command">
+<h4>生成镜像密钥的命令<a class="headerlink" href="#generate-image-key-command" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>openssl genrsa -out img_prvk.pem 2048
+python pem_to_der.py img_prvk.pem img_prvk.der
+openssl rsa -in img_prvk.pem -pubout &gt; img_pubk.pem
+python pem_to_der.py img_pubk.pem img_pubk.der
+</pre></div>
+</div>
+</section>
+<section id="generate-da-key-command">
+<h4>生成 DA 密钥的命令<a class="headerlink" href="#generate-da-key-command" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>openssl genrsa -out da_prvk.pem 2048
+python pem_to_der.py da_prvk.pem da_prvk.der
+openssl rsa -in da_prvk.pem -pubout &gt; da_pubk.pem
+python pem_to_der.py da_pubk.pem da_pubk.der
+</pre></div>
+</div>
+</section>
+</section>
+<section id="generate-oemkey-h">
+<h3>生成 oemkey.h<a class="headerlink" href="#generate-oemkey-h" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Export root key(root_pubk.der) to generate oemkey.h by der_extractor, under
+vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/. Please put oemkey.h to the following path:
+[DA] ${DA_Kit}/Raphael-da/custom/${PLATFORM}/oemkey.h
+[PL] ${PL}/custom/${PROJECT}/inc/oemkey.h
+[LK] ${LK}/target/${PROJECT}/inc/oemkey.h
+Generate oemkey.h command:
+chmod 0777 der_extractor
+./der_extractor root_pubk.der oemkey.h ANDROID_SBC
+</pre></div>
+</div>
+</section>
+<section id="generate-dakey-h">
+<h3>生成 dakey.h<a class="headerlink" href="#generate-dakey-h" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>dakey.h includes DA_PL public key used to verify DA_PL.bin by preloader. And use corresponding private key to sign DA_PL.bin.
+Generate oemkey.h command:
+chmod 0777 der_extractor
+./der_extractor da_pubk.der dakey.h ANDROID_SBC
+Put dakey.h under the path:
+[PL] ${PL}/custom/${PROJECT}/inc/dakey.h
+</pre></div>
+</div>
+<p>执行命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/dakey.h
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/inc/
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>生成 dakey.h 后，请将 “OEM” 替换为 “DA”。</p>
+</div>
+</section>
+<section id="enable-secure-boot">
+<h3>启用 Secure boot<a class="headerlink" href="#enable-secure-boot" title="Link to this heading"></a></h3>
+<section id="preloader-settings">
+<h4>preloader 设置<a class="headerlink" href="#preloader-settings" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/${project}.mk
+MTK_SECURITY_SW_SUPPORT=yes
+MTK_SEC_BOOT=ATTR_SBOOT_ONLY_ENABLE_ON_SCHIP
+MTK_SEC_USBDL=ATTR_SUSBDL_ONLY_ENABLE_ON_SCHIP
+</pre></div>
+</div>
+<p>ATTR_SBOOT_ONLY_ENABLE_ON_SCHIP 表示根据 efuse SBC 字段启用 secure boot 和 secure download。</p>
+<p>但是，在项目早期阶段，可能暂不希望对设备烧录 efuse。因此，可以强制启用 secure boot 和 secure download，而无需先验证软件 secure boot 流程。</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>MTK_SEC_BOOT=ATTR_SBOOT_ENABLE
+MTK_SEC_USBDL=ATTR_SUSBDL_ENABLE
+</pre></div>
+</div>
+</section>
+<section id="lk-settings">
+<h4>lk 设置<a class="headerlink" href="#lk-settings" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediatek/proprietary/bootable/bootloader/lk/project/${project}.mk
+MTK_SECURITY_SW_SUPPORT=yes
+</pre></div>
+</div>
+</section>
+<section id="kernel-settings">
+<h4>kernel 设置<a class="headerlink" href="#kernel-settings" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>&lt;kernel_path&gt;/arch/arm64/configs/${project}_debug_config
+&lt;kernel_path&gt;/arch/arm64/configs/${project}_config
+CONFIG_MTK_SECURITY_SW_SUPPORT=y
+</pre></div>
+</div>
+</section>
+</section>
+<section id="sign-preloader">
+<h3>签名 preloader<a class="headerlink" href="#sign-preloader" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Copy the root_prvkey.pem and img_prvkey.pem to the below path:
+cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/root_prvk.pem
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/key/
+cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/img_prvk.pem
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/key/
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_011.png"><img alt="MT8385 secure boot 配置截图 1" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_011.png" style="width: 100%;" />
+</a>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>In the pl_key.ini file, configure the paths for the root key and image key used to sign the preloader.
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/key/pl_key.ini
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_021.png"><img alt="MT8385 secure boot 配置截图 2" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_021.png" style="width: 100%;" />
+</a>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>In the pl_content.ini file, configure the path for the image key (imgkey).
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/key/pl_content.ini
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_031.png"><img alt="MT8385 secure boot 配置截图 3" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_031.png" style="width: 100%;" />
+</a>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Check pl_gfh_config_cert_chain.ini
+vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/gfh/ pl_gfh_config_cert_chain.ini
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_041.png"><img alt="MT8385 secure boot 配置截图 4" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_041.png" style="width: 100%;" />
+</a>
+<p>使用 Python 版签名工具</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/cfg/PBP_PY_SUPPORT
+</pre></div>
+</div>
+<p>请检查 PBP_PY_SUPPORT 是否存在。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_051.png"><img alt="MT8385 secure boot 配置截图 5" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_051.png" style="width: 100%;" />
+</a>
+<p>Padding 类型设置</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediatek/proprietary/bootable/bootloader/preloader/custom/${project}/security/chip_config/s/cfg/PADDING_TYPE.ini
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_061.png"><img alt="MT8385 secure boot 配置截图 6" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_061.png" style="width: 100%;" />
+</a>
+<p>构建 preloader [可选步骤]</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>make clean-preloader &amp;&amp; make preloader -j48 2&gt;&amp;1 | tee build.log
+</pre></div>
+</div>
+</section>
+</section>
+<section id="image-signing-flow">
+<h2>镜像签名流程<a class="headerlink" href="#image-signing-flow" title="Link to this heading"></a></h2>
+<section id="cert1-and-cert2-key-generation">
+<h3>生成 Cert1 和 Cert2 密钥<a class="headerlink" href="#cert1-and-cert2-key-generation" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Use root_prvk.pem and img_prvk.pem to generate cert2 keys an cert1
+</pre></div>
+</div>
+<p>执行以下命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>python vendor/mediatek/proprietary/scripts/sign-image_v2/img_key_deploy.py mt6771
+${PROJECT} cert1_key_path=${KEY_PATH}/root_prvk.pem cert2_key_path=${KEY_PATH}/img_prvk.pem
+root_key_padding=pss | tee SecureGen.log
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>KEY_PATH := vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/</p>
+</div>
+<p>“tee” 命令用于在执行命令时输出并记录日志。</p>
+<p>请勿在以下位置执行 img_key_deploy.py</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediate/proprietary/scripts/sign-image_v2/der_extractor/, but under the root directory of codebase to execute the upper command.
+</pre></div>
+</div>
+<p>所有镜像的 cert1 生成在</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediate/proprietary/custom/mt6771/security/cert_config/cert1/
+</pre></div>
+</div>
+<p>所有镜像的 Cert2 密钥生成在</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediate/proprietary/custom/mt6771/security/cert_config/cert2_key
+</pre></div>
+</div>
+<p>运行 img_key_deploy.py 后，请检查以下路径中的文件是否已更新</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediate/proprietary/custom/mt6771/security/cert_config/cert1/
+</pre></div>
+</div>
+<p>以及 vendor/mediate/proprietary/custom/mt6771/security/cert_config/cert2_key/</p>
+</section>
+</section>
+<section id="build-sw-load">
+<h2>构建 SW Load<a class="headerlink" href="#build-sw-load" title="Link to this heading"></a></h2>
+<p>完整构建命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>source build/envsetup.sh
+lunch full_${project}-userdebug
+make –j48 &amp;&amp; 2&gt;&amp;1 | tee build.log
+</pre></div>
+</div>
+</section>
+<section id="build-and-sign-da">
+<h2>构建并签名 DA<a class="headerlink" href="#build-and-sign-da" title="Link to this heading"></a></h2>
+<section id="environment-configuration-for-building-da">
+<h3>DA 构建环境配置<a class="headerlink" href="#environment-configuration-for-building-da" title="Link to this heading"></a></h3>
+<p>DA customization Kit 使用 GCC 作为编译器</p>
+<p>Windows 版 GCC：<a class="reference external" href="https://launchpad.net/gcc-arm-embedded/+download">https://launchpad.net/gcc-arm-embedded/+download</a></p>
+<p>推荐版本：gcc-arm-none-eabi-4_9-2015q1-20150306-win32.exe</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>GCC install path :Customization_Kit_buildspec\Raphael-da\make\base.mk
+-GCCDIR := C:\Program Files\GCC\arm-2015q1\bin
+</pre></div>
+</div>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>GCCDIR 的默认路径为 C:Program FilesGCCarm-2015q1bin。如果将 gcc 安装到其他路径（例如 C:Program Files(x86)GCCarm-2015q1bin），构建 DA 时可能无法识别并弹出以下错误：</p>
+</div>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Make/main.mk:10:*** compiler version error,please install C:\Program Files\GCC\arm-2015q1\bin.
+</pre></div>
+</div>
+</section>
+<section id="da-building-comand">
+<h3>DA 构建命令<a class="headerlink" href="#da-building-comand" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Build DA_BR(MTK_AllInOne_DA.bin)
+cd FLASHLIB_DA_EXE_v5.2444.00.000\bin\Customization_Kit_buildspec
+Build command: make BBCHIP=MT6771
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_071.png"><img alt="MT8385 secure boot 配置截图 7" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_071.png" style="width: 100%;" />
+</a>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Binary output path: Customization_Kit_buildspec\bin\MTK_AllInOne_DA.bin
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_081.png"><img alt="MT8385 secure boot 配置截图 8" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_081.png" style="width: 100%;" />
+</a>
+<div class="admonition note">
+<p class="admonition-title">备注</p>
+<p>构建 DA 前，请确保已按照第 1.2 章配置 oemkey.h：[DA] ${DA_Kit}Raphael-dacustomMT6771oemkey.h。</p>
+</div>
+</section>
+<section id="sign-da">
+<h3>签名 DA<a class="headerlink" href="#sign-da" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Python script can be used to sign DA_BR
+- Key configuration (da_prvk.pem and epp_prvk.pem use RSA2048)
+- Put da_prvk.pem and epp_prvk.pem at
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/resignda/
+</pre></div>
+</div>
+<ul class="simple">
+<li><p>执行命令：</p></li>
+</ul>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/da_prvk.pem
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/resignda/
+cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/da_prvk.pem
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/resignda/epp_prvk.pem
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_091.png"><img alt="MT8385 secure boot 配置截图 9" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_091.png" style="width: 100%;" />
+</a>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>-bbchips_pss.ini settings
+path:vendor/mediatek/proprietary/scripts/secure_chip_tools/settings/resignda/bbchips_pss.inip
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_101.png"><img alt="MT8385 secure boot 配置截图 10" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_101.png" style="width: 100%;" />
+</a>
+<ul class="simple">
+<li><p>将待签名的 DA 放在 vendor/mediatek/proprietary/scripts/secure_chip_tools/prebuilt/resignda/，执行以下命令对 DA 进行签名/重新签名：</p></li>
+</ul>
+<p>执行命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cd vendor/mediatek/proprietary/scripts/secure_chip_tools/
+python resign_da.py prebuilt/resignda/MTK_AllInOne_DA.bin MT6771
+settings/resignda/bbchips_pss.ini all out/resignda/MTK_AllInOne_DA-resign.bin
+</pre></div>
+</div>
+<p>已签名/重新签名的 DA 将生成在 out/resignda。</p>
+</section>
+</section>
+<section id="authentication-file-generation">
+<h2>生成认证文件<a class="headerlink" href="#authentication-file-generation" title="Link to this heading"></a></h2>
+<p>如果设备已启用 DAA，下载镜像或连接其他工具（例如 meta tool）时需要 Auth 文件。本节介绍如何通过 Python 脚本生成 Auth 文件。</p>
+<section id="auth-file-key-configuration">
+<h3>Auth 文件密钥配置<a class="headerlink" href="#auth-file-key-configuration" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Set rootkey path in vendor/mediatek/proprietary/scripts/secure_chip_tools/settings/toolauth/toolauth_key.ini
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_111.png"><img alt="MT8385 secure boot 配置截图 11" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_111.png" style="width: 100%;" />
+</a>
+</section>
+<section id="daa-and-sla-prvk-configuration-rsa2048">
+<h3>DAA 和 SLA prvk 配置 (RSA2048)<a class="headerlink" href="#daa-and-sla-prvk-configuration-rsa2048" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Put root_prvk.pem, da_prvk.pem and epp_prvk.pem at
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/toolauth/
+</pre></div>
+</div>
+<p>执行命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/da_prvk.pem
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/toolauth
+cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/da_prvk.pem
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/toolauth/epp_prvk.pem
+cp -r vendor/mediatek/proprietary/scripts/sign-image_v2/der_extractor/root_prvk.pem
+vendor/mediatek/proprietary/scripts/secure_chip_tools/keys/toolauth/
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_121.png"><img alt="MT8385 secure boot 配置截图 12" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_121.png" style="width: 100%;" />
+</a>
+</section>
+<section id="toolauth-gfh-config-pss-ini-configuration">
+<h3>toolauth_gfh_config_pss.ini 配置<a class="headerlink" href="#toolauth-gfh-config-pss-ini-configuration" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>vendor/mediatek/proprietary/scripts/secure_chip_tools/settings/toolauth/toolauth_gfh_config_pss.ini
+</pre></div>
+</div>
+<p>请替换 sla_public_key 和 daa_public_key。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_131.png"><img alt="MT8385 secure boot 配置截图 13" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_131.png" style="width: 100%;" />
+</a>
+</section>
+<section id="auth-file-with-pss-padding-type-generation">
+<h3>生成采用 PSS padding 类型的 Auth 文件<a class="headerlink" href="#auth-file-with-pss-padding-type-generation" title="Link to this heading"></a></h3>
+<p>执行命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cd vendor/mediatek/proprietary/scripts/secure_chip_tools
+python toolauth.py -i settings/toolauth/toolauth_key.ini
+-g settings/toolauth/toolauth_gfh_config_pss.ini out/toolauth/auth_sv5.auth
+</pre></div>
+</div>
+</section>
+</section>
+<section id="update-firmware">
+<h2>更新固件<a class="headerlink" href="#update-firmware" title="Link to this heading"></a></h2>
+<p>分别对应签名后导出来的三个文件</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>MTK_AllInOne_DA-resign.bin
+MT6771_Android_scatter.txt
+auth_sv5.auth
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_141.png"><img alt="MT8385 secure boot 配置截图 14" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_141.png" style="width: 100%;" />
+</a>
+<div class="admonition warning">
+<p class="admonition-title">警告</p>
+<p>烧录 eFuse 前，确认已签名镜像、已签名 DA、auth 文件和 recovery 下载流程均验证通过。生产硬件上的 eFuse 编程不可回滚。</p>
+</div>
+</section>
+<section id="efuse">
+<h2>eFuse<a class="headerlink" href="#efuse" title="Link to this heading"></a></h2>
+<section id="efuse-configuration">
+<h3>eFuse 配置<a class="headerlink" href="#efuse-configuration" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>For Security 2.1, efuse.xml needs to configure key-type. Please set pss here, if you do not configure it, it will legacy padding by default.
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_151.png"><img alt="MT8385 secure boot 配置截图 15" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_151.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_161.png"><img alt="MT8385 secure boot 配置截图 16" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_161.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_171.png"><img alt="MT8385 secure boot 配置截图 17" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_171.png" style="width: 100%;" />
+</a>
+<section id="key-configuration">
+<h4>密钥配置<a class="headerlink" href="#key-configuration" title="Link to this heading"></a></h4>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>key_type should be set to “pss”.
+set pub-key-e as “010001”.
+Modify the efuse.xml manually according to the oemkey.h generated in section 1.2, specifically updating the pub-key-n field by removing the 0x prefix and any separators, retaining only the
+</pre></div>
+</div>
+<p>十六进制数据，如下例所示。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_181.png"><img alt="MT8385 secure boot 配置截图 18" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_181.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_191.png"><img alt="MT8385 secure boot 配置截图 19" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_191.png" style="width: 100%;" />
+</a>
+</section>
+</section>
+<section id="blowing-efuse">
+<h3>烧录 efuse<a class="headerlink" href="#blowing-efuse" title="Link to this heading"></a></h3>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Put efuse.xml, MTK_AllInOne_DA-resign.bin, MT6771_Android_scatter.txt,
+preloader_${PROJECT}.bin at
+SP_Flash_Tool_Selector_exe_Windows_v1.2444.00.000\SP_Flash_Tool_V5
+</pre></div>
+</div>
+<p>执行命令：</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>cd SP_Flash_Tool_Selector_exe_Windows_v1.2444.00.000\SP_Flash_Tool_V5
+flash_tool.exe –i efuse.xml
+</pre></div>
+</div>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_201.png"><img alt="MT8385 secure boot 配置截图 20" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_201.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_211.png"><img alt="MT8385 secure boot 配置截图 21" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_211.png" style="width: 100%;" />
+</a>
+</section>
+</section>
+<section id="verify-test">
+<h2>验证测试<a class="headerlink" href="#verify-test" title="Link to this heading"></a></h2>
+<section id="verify-by-serial-log">
+<h3>通过串口日志验证<a class="headerlink" href="#verify-by-serial-log" title="Link to this heading"></a></h3>
+<p>如果“烧录 efuse”和“更新固件”操作成功，设备启动后，可在串口日志中搜索关键字 &quot;sboot_state,&quot;、&quot;sbc_en,&quot; 和 &quot;img_auth_required&quot;。如果这些关键字的值均为 &quot;1,&quot;，则表示“启用 secure boot”成功。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_221.png"><img alt="MT8385 secure boot 配置截图 22" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_221.png" style="width: 100%;" />
+</a>
+</section>
+<section id="verify-by-error-private-key">
+<h3>使用错误私钥进行验证<a class="headerlink" href="#verify-by-error-private-key" title="Link to this heading"></a></h3>
+<p>如果使用其他密钥签名或未进行签名，更新固件时会出现以下错误。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_231.png"><img alt="MT8385 secure boot 配置截图 23" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_231.png" style="width: 100%;" />
+</a>
+</section>
+<section id="verify-auth-file">
+<h3>验证 auth 文件<a class="headerlink" href="#verify-auth-file" title="Link to this heading"></a></h3>
+<p>如果设备变砖，必须使用强制烧录模式。强制烧录需要 auth 文件。如果缺少 auth 文件，将出现下图所示的错误。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_241.png"><img alt="MT8385 secure boot 配置截图 24" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_241.png" style="width: 100%;" />
+</a>
+</section>
+</section>
+<section id="efuse-enable-flag">
+<h2>efuse 使能标志<a class="headerlink" href="#efuse-enable-flag" title="Link to this heading"></a></h2>
+<p>添加 cmdline 标志以指示是否已启用 efuse。示例代码如下。</p>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_251.png"><img alt="MT8385 secure boot 配置截图 25" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_251.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_261.png"><img alt="MT8385 secure boot 配置截图 26" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_261.png" style="width: 100%;" />
+</a>
+<a class="secure-boot-image reference internal image-reference" href="../../../../../../zh-cn/_images/secure_boot_config_271.png"><img alt="MT8385 secure boot 配置截图 27" class="secure-boot-image" src="../../../../../../zh-cn/_images/secure_boot_config_271.png" style="width: 100%;" />
+</a>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="页脚">
+        <a href="index.html" class="btn btn-neutral float-left" title="MT8385 安全启动" accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> 上一页</a>
+        <a href="../../avb/overview.html" class="btn btn-neutral float-right" title="AVB 概述" accesskey="n" rel="next">下一页 <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <p>
+      &#169; Copyright 2026, Shenzhen H&T Intelligent Control Co., Ltd. Eletronic Control Technology Research Institute.</p>
+  </div>
+
+
+
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script>
+
+</body>
+</html>
